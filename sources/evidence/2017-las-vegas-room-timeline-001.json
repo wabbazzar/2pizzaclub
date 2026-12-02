@@ -1,0 +1,38 @@
+{
+    "id": "2017-las-vegas-room-timeline-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "fbi"
+    ],
+    "claim": "The minute-by-minute timeline in the final report of the Las Vegas Metropolitan Police Department (LVMPD) puts room 32-135 on hotel radio one minute into the shooting. At 10:06 p.m. Mandalay Bay security officer Jesus Campos, struck in the calf in the 32nd-floor hallway, radioed \"Hey, there's shots fired in, uh, 32-135.\" At 10:12 p.m. LVMPD officers and hotel security on the 31st floor radioed that they could hear rapid gunfire above them. The report logs the last volleys at 10:15 p.m. and two officers reaching the 32nd floor at 10:17 p.m. who heard no further gunfire. A strike team breached the barricaded stairwell door at 10:57 p.m. and blew open the door of room 32-135 at 11:20 p.m., 74 minutes after the radio call and about an hour after the last volley. The team reported Paddock \"down from an apparent self-inflicted gunshot wound to the head.\"",
+    "sources": [
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 34 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=34",
+            "quote": "Security Officer Campos told his dispatcher via his radio, “Hey, there’s shots fired in, uh, 32-135.”",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-room-timeline-001-00.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 36 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=36",
+            "quote": "Officer Hendrex and a Mandalay Bay security officer advised over their respective radios they were on the 31st floor and could hear rapid gunfire above them.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-room-timeline-001-01.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 37 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=37",
+            "quote": "The Strike Team conducted an explosive breach into Room 32-135 and made entry. The Strike Team reported Paddock was down from an apparent self-inflicted gunshot wound to the head.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-room-timeline-001-02.png"
+        }
+    ],
+    "status": "verified",
+    "notes": "Timeline pp.34-37: 2205 first shots; 2206 Campos radio with room number + 169SE automatic-firearm call; 2210 Schuck radio; 2211 Varsin/Hendrex reach 31st floor center core; 2212 31st-floor radio of rapid gunfire above; 2215 last two volleys; 2216 31st-floor stairwell entry; 2217 two officers reach 32nd, no gunfire; 2218 heat detection indicator in 32-135 reads nothing further; 2241 strike team ascends from 30th; 2257 manual breach of L-bracket-barricaded stairwell door; 2320 explosive breach of 32-135; 2326 breach into 32-134 (SWAT officer negligent 3-round burst). 74 min = 2206 to 2320; 65 min = 2215 to 2320. Lock interrogation (p.107): 32-135 shows 'opened from the inside' at 2320. Campos first name from public reporting; the report uses surname only. Autopsy (p.124): cause intraoral gunshot wound, manner ruled suicide; time of death not given in the report text (appendix C scans not OCR'd). Reel caption frames the wait as possibly '63 minutes too long' (Group B)."
+}

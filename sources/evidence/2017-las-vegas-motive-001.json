@@ -1,0 +1,47 @@
+{
+    "id": "2017-las-vegas-motive-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "fbi",
+        "intelligence"
+    ],
+    "claim": "Three days after the shooting, Clark County Sheriff Joseph Lombardo told reporters, \"you got to make the assumption that he had to have had some help at some point.\" On October 2, 2017, the Islamic State (ISIS) claimed the gunman as one of its soldiers who had converted to Islam months earlier, offering no proof. The same day the FBI's special agent in charge in Las Vegas, Aaron Rouse, said the gunman had no connection to an international terrorist group. In its August 2018 final report, the Las Vegas Metropolitan Police Department (LVMPD) concluded that Paddock acted alone and that 2,000 leads, 22,000 hours of video and 252,000 images turned up nothing indicating a motive. On January 29, 2019, the FBI's Behavioral Analysis Unit closed its review with a three-page summary that found \"no single or clear motivating factor.\"",
+    "sources": [
+        {
+            "label": "\"Las Vegas sheriff says he believes gunman 'had to have help at some point',\" CBS News, 5 October 2017",
+            "type": "secondary",
+            "url": "https://www.cbsnews.com/news/las-vegas-sheriff-says-stephen-paddock-had-to-have-help-at-some-point/",
+            "quote": "you got to make the assumption that he had to have had some help at some point",
+            "clip": "clips/2017-las-vegas-motive-001-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "\"ISIS claims Las Vegas shooting, offers no proof,\" CBS News, 2 October 2017",
+            "type": "secondary",
+            "url": "https://www.cbsnews.com/news/las-vegas-shooting-isis-claim-no-proof-stephen-paddock-linked-terror-group/",
+            "quote": "had no connection to an international terrorist group",
+            "clip": "clips/2017-las-vegas-motive-001-01.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 126 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=126",
+            "quote": "In reference to the 2,000 investigated leads, 22,000 hours of video, 252,000 images obtained and approximately 1,000 served legal processes, nothing was found to indicate motive on the part of Paddock or that he acted with anyone else.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-motive-001-02.png"
+        },
+        {
+            "label": "\"FBI finds no motive in Las Vegas shooting, closes investigation,\" Associated Press, 29 January 2019 (via GBH News)",
+            "type": "secondary",
+            "url": "https://www.wgbh.org/news/national/2019-01-29/fbi-finds-no-motive-in-las-vegas-shooting-closes-investigation",
+            "quote": "no single or clear motivating factor",
+            "clip": "clips/2017-las-vegas-motive-001-03.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "Lombardo remark: press conference Wed 4 Oct 2017, CBS article dated 5 Oct 2017 01:09 EDT. Lombardo acknowledged no concrete accomplice evidence at the time; Undersheriff McMahill later said police were confident there was no second shooter in the room (contemporaneous reporting, not pulled). ISIS claim via Amaq news agency (CBS); Rouse remark at Monday 2 Oct news conference. LVMPD report findings pp.126: (1) acted alone, (3) no radicalization/ideology, (5) no motive. FBI BAU 'Key Findings of the Behavioral Analysis Unit's Las Vegas Review Panel' (LVRP), released 29 Jan 2019; AP calls it a 'three-page synopsis'; DocumentCloud 5699435 mirror 403s to scripts, fbi.gov file-repository 403s; content verified via AP/NPR/Nevada Independent. Group split: the remarks/findings are A as statements of record; 'he had help' as a substantive claim is Group B."
+}

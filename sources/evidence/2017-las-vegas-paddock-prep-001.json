@@ -1,0 +1,54 @@
+{
+    "id": "2017-las-vegas-paddock-prep-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "weapons"
+    ],
+    "claim": "Paddock checked into Mandalay Bay room 32-135 on September 25, 2017, and into the connecting room 32-134 on September 29. The final report of the Las Vegas Metropolitan Police Department (LVMPD) records him moving multiple suitcases to the rooms on several occasions that week. On the first two days hotel bellmen escorted him up the service elevator, by his request, with his bags on a luggage cart. Twenty-four firearms were recovered from the two rooms. His brother Eric Paddock told reporters the day after the shooting that Stephen was \"not an avid gun guy at all,\" that \"He has no military background,\" and that \"There's no rhyme or reason here, it makes no sense.\"",
+    "sources": [
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 23 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=23",
+            "quote": "From September 25, through October 1, on several occasions, Paddock transported multiple suitcases to his room.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-paddock-prep-001-00.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 28 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=28",
+            "quote": "Paddock rolled one bag, and a bellman used a luggage cart for the other four bags.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-paddock-prep-001-01.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 29 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=29",
+            "quote": "six suitcases (located on a luggage cart) and one rolling suitcase (Paddock rolled the suitcase himself) up to Room 32-135 by way of the service elevator with help of a bellman.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-paddock-prep-001-02.png"
+        },
+        {
+            "label": "Elyse Wanshel, HuffPost, 2 October 2017 (Eric Paddock's remarks to CBS News)",
+            "type": "secondary",
+            "url": "https://www.huffpost.com/entry/brother-of-stephen-paddock-said-shooter-is-not-an-avid-gun-guy-at-all_us_59d25275e4b05f005d35b0dd",
+            "quote": "He has no military background",
+            "clip": "clips/2017-las-vegas-paddock-prep-001-03.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "\"Shooter's brother: 'He was just a guy ... He snapped or something',\" Sinclair Broadcast Group via CNY Central, 2 October 2017",
+            "type": "secondary",
+            "url": "https://cnycentral.com/news/nation-world/shooters-brother-he-was-just-a-guy-he-snapped-or-something",
+            "quote": "There's no rhyme or reason here, it makes no sense",
+            "clip": "clips/2017-las-vegas-paddock-prep-001-04.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "p.23 check-in dates + suitcases; p.28 (Sept 25, 1656 hrs): bellman escort via service elevator at Paddock's request (report: 'this request is not uncommon'), one bag rolled + four on cart; p.29 (Sept 26, 2245-2252): six suitcases on cart + one rolled, with a different bellman. 24 firearms recovered in rooms per p.107 DNA section and p.120. The reel says 'more than 20 rifles'; inventory has 23 rifles + 1 revolver (approx.; not separately itemized here). Brother quotes: HuffPost (from CBS interview) and Sinclair (CNY Central)."
+}

@@ -1,0 +1,48 @@
+{
+    "id": "2017-las-vegas-unresolved-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "fbi",
+        "weapons",
+        "forensics"
+    ],
+    "claim": "The final report of the Las Vegas Metropolitan Police Department (LVMPD) leaves two items unlocated. Of 67 firearms Paddock was known to have bought since the early 1980s, it accounts for 49: 24 in the Mandalay Bay rooms, 18 at his Mesquite home and 7 at his Reno home. It states that 18 are unaccounted for and that it is unknown whether they were sold or traded, citing the Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF). In room 32-135, investigators found a disassembled laptop missing its hard drive. A Dell laptop in the same room had searched \"Where is hard drive located on e5570\" on September 28, three days before the shooting, and Paddock's brother Eric told investigators Paddock had removed the hard drives of the computers in the room. The report does not say the drive was found.",
+    "sources": [
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 120 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=120",
+            "quote": "Of the firearms Paddock purchased, 18 are unaccounted for. It is unknown if these firearms were sold or traded.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-unresolved-001-00.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 103 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=103",
+            "quote": "Disassembled laptop computer missing hard drive (on floor).",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-unresolved-001-01.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 110 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=110",
+            "quote": "Where is hard drive located on e5570/ September 28, 2017",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-unresolved-001-02.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 116 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=116",
+            "quote": "Eric was upset with Paddock until he learned Paddock had removed the hard drives of the computers found in the hotel room.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-unresolved-001-03.png"
+        }
+    ],
+    "status": "verified",
+    "notes": "p.120 Firearms (footnote 39: 'Information obtained by the ATF'): at least 67 firearms known; 17 handguns 1982-2001; buying accelerated Oct 2016 (mainly rifles); 24 Mandalay Bay + 18 Mesquite + 7 Reno = 49; 18 unaccounted. 'Never accounted for' in the reel = unaccounted as of the Aug 2018 report; no later public accounting located. Hard drive: p.103 evidence list (32-135 bedroom suite: laptop on bed; disassembled laptop missing hard drive on floor); p.110 Dell E5570 search history; p.116 Eric Paddock interview (also says Eric feared the drives would implicate him and his mother for tax evasion). 'hard drive' appears on no other page; no recovery recorded."
+}

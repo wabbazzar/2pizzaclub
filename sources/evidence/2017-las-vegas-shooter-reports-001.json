@@ -1,0 +1,55 @@
+{
+    "id": "2017-las-vegas-shooter-reports-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "fbi",
+        "weapons"
+    ],
+    "claim": "Reports of more than one shooter came from inside the police response. At 10:06 p.m. a Las Vegas Metropolitan Police Department (LVMPD) officer at the festival radioed that the gunfire \"Sounded like an automatic firearm,\" and a concertgoer told MSNBC it \"sounded like a machine gun.\" LVMPD Detective Balonek, at the festival, told investigators the sound kept changing and he thought it could be from multiple shooters. Officers inside the Mandalay Bay received reports of shooters on the 29th and 62nd floors, and officers spent the night clearing other casinos for possible additional shooters. LVMPD's weapons inventory lists bump stocks, which use recoil to fire a semi-automatic rifle in rapid bursts, on 14 AR-15-style rifles in Paddock's rooms. The report's first finding states that no evidence substantiates any of the multiple-shooter reports.",
+    "sources": [
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 34 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=34",
+            "quote": "“169SE, we got shots fired, 415A at the Route 91. Sounded like an automatic firearm.”",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooter-reports-001-00.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 64 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=64",
+            "quote": "During the gunfire, Detective Balonek stated the sound kept changing, and he thought it could be from multiple shooters.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooter-reports-001-01.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 61 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=61",
+            "quote": "According to Umstott, there were also reports of other shooters on the 62nd and 29th floors.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooter-reports-001-02.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 126 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=126",
+            "quote": "Despite early reports of multiple shooters in different locations, no evidence exists to substantiate any of those reports.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooter-reports-001-03.png"
+        },
+        {
+            "label": "NBC News live coverage of the Las Vegas shooting, 2 October 2017 (witness Meghan Kearney, speaking to MSNBC)",
+            "type": "secondary",
+            "url": "https://www.nbcnews.com/news/us-news/las-vegas-police-investigating-shooting-mandalay-bay-n806461",
+            "quote": "Then all of a sudden we heard what sounded like a machine gun",
+            "clip": "clips/2017-las-vegas-shooter-reports-001-04.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "Radio unit is '169SE' in the report (p.34); the reel's overlay reads '1695E'. Other-floor reports p.61 (Umstott), clearing other casinos p.68-69 (Bunitsky, Cook). Bump-stock rifles counted from inventory pp.96-103: 14 AR-15s 'with a bump stock' (one, Colt CCR014544, is not in the fired list on pp.106-107). Report finding 1 (p.126) quoted. The report does not itself state that the bump stocks explain the automatic-fire sound; the record says only what the inventory lists. quote is Meghan Kearney to MSNBC. NPR (Oct 3 2017) audio analysis cited on the reel's overlay ('up to 90 shots in 10 sec') not pulled."
+}

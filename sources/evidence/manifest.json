@@ -456,6 +456,13 @@
         "2023-antarctic-pulse-claim-001.json",
         "2011-fukushima-magna-cameras-001.json",
         "2011-fukushima-pointing-worker-001.json",
-        "2014-magna-border-system-001.json"
+        "2014-magna-border-system-001.json",
+        "2017-las-vegas-shooting-001.json",
+        "2017-las-vegas-paddock-prep-001.json",
+        "2017-las-vegas-shooter-reports-001.json",
+        "2017-las-vegas-room-timeline-001.json",
+        "2017-las-vegas-ballistics-001.json",
+        "2017-las-vegas-unresolved-001.json",
+        "2017-las-vegas-motive-001.json"
     ]
 }

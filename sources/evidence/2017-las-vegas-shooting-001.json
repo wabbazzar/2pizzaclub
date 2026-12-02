@@ -1,0 +1,47 @@
+{
+    "id": "2017-las-vegas-shooting-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "fbi",
+        "weapons"
+    ],
+    "claim": "On the night of October 1, 2017, gunfire hit the crowd of about 22,000 at the Route 91 Harvest country music festival on the Las Vegas Strip. The Las Vegas Metropolitan Police Department (LVMPD) logs the shooting from 10:05 to 10:16 p.m. Its August 2018 final report counts 58 dead and about 869 injured, about 413 of them by gunshot or shrapnel. In October 2020 the department raised the death toll to 60 after coroners ruled that two more women had died of their injuries, making it the deadliest mass shooting in modern US history. The report attributes the shooting to Stephen Paddock, 64, of Mesquite, Nevada, firing from two connecting rooms on the 32nd floor of the Mandalay Bay hotel.",
+    "sources": [
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 24 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=24",
+            "quote": "Over 22,000 people were attending the final day of the festival.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooting-001-00.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 34 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=34",
+            "quote": "From 2205 to 2216 hours, Paddock committed a mass casualty shooting that left 58 people dead and over 800 hundred injured",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooting-001-01.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 19 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=19",
+            "quote": "Approximately 869 people sustained documented physical injuries. Of those who sustained injuries, FIT was able to confirm approximately 413 gunshot or shrapnel injury victims.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-shooting-001-02.png"
+        },
+        {
+            "label": "Ken Ritter, \"Las Vegas marks 3rd year since deadliest US mass shooting,\" Associated Press, 1 October 2020 (via KSL)",
+            "type": "secondary",
+            "url": "https://www.ksl.com/article/50023776/las-vegas-marks-3rd-year-since-deadliest-us-mass-shooting",
+            "quote": "Clark County Sheriff Joe Lombardo announced Thursday he was raising the department's death toll from the shooting to 60.",
+            "clip": "clips/2017-las-vegas-shooting-001-03.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "Anchor record for y2017-las-vegas. LVMPD final FIT report (187 pp., created 3 Aug 2018) pulled from the Wayback snapshot of lvmpd.com (live URL now 403s to scripts); sha256 8602e87d514270e2dd83890898add9d79239836a8bbc596f206b934bab0308b1; also mirrored at archive.org item LVMPDfinalFITreport. Printed page numbers match PDF page numbers. 'over 800 hundred' is the report's own typo, quoted verbatim. 60 = 58 + Kimberly Gervais and Samanta Arjune (KTNV 13 Investigates, Oct 2020). 'Deadliest in modern US history' per AP. Shooter identity and firing position are the report's attribution (LVMPD + FBI), stated as such. EFTA corpus: one DS9 hit (EFTA00045963, a news digest on ammunition seller Douglas Haig's guilty plea), not core; no Paddock primary in the release."
+}

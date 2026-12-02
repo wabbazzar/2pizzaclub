@@ -1,0 +1,40 @@
+{
+    "id": "2017-las-vegas-ballistics-001",
+    "anchor": "y2017-las-vegas",
+    "year": 2017,
+    "era": "iv",
+    "themes": [
+        "forensics",
+        "fbi",
+        "weapons"
+    ],
+    "claim": "The firearms section of the final report by the Las Vegas Metropolitan Police Department (LVMPD) on the October 1 shooting matches physical evidence to guns in two ways. All 1,057 shell casings recovered in rooms 32-134 and 32-135 were analyzed and attributed to 14 rifles found in those rooms, with a count of rounds fired from each. The round recovered from Paddock's head was matched to the Smith & Wesson revolver in room 32-135. The report lists \"bullets and bullet fragments\" collected from the festival grounds among the recovered evidence, but nowhere in its 187 pages does it report comparing those projectiles, or any recovered from the wounded or the dead, to a firearm. Its appendices hold only the room key-card logs and Paddock's autopsy, and it summarizes the FBI laboratory analysis it cites for the firearms results without reproducing it.",
+    "sources": [
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 106 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=106",
+            "quote": "Recovered in rooms 32-135 and 32-134 were 1057 shell casings. Forensic analysis was completed on all of the shell casings that were recovered. Of the rifles recovered from inside rooms 32-135 and 32-134, 14 were found to have been fired.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-ballistics-001-00.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 107 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=107",
+            "quote": "Scientists were able to determine the round recovered from Paddock’s head was fired from the revolver recovered in Room 32-135.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-ballistics-001-01.png"
+        },
+        {
+            "label": "Las Vegas Metropolitan Police Department (LVMPD) Force Investigation Team, \"Criminal Investigative Report of the 1 October Mass Casualty Shooting,\" 3 August 2018, p. 106 of 187 (Internet Archive copy)",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20230617114137/https://www.lvmpd.com/en-us/Documents/1-October-FIT-Criminal-Investigative-Report-FINAL_080318.pdf#page=106",
+            "quote": "Bullets and bullet fragments.",
+            "clip_status": "ok-pdftoppm",
+            "clip": "clips/2017-las-vegas-ballistics-001-02.png"
+        }
+    ],
+    "status": "verified",
+    "notes": "Tests the claim that no bullet or fragment from the venue is matched to Paddock's rifles and that the only ballistic match in the report is the round that killed him (citing p.107). Read all 187 pp. (pdftotext; appendix C autopsy pages are scans). Firearms Forensic Analysis (pp.106-107): 1,057 casings, 14 fired rifles, per-rifle table sums to exactly 1,057 (100+95+153+95+33+96+21+100+100+100+144+12+6+2). Footnote 32: 'Information was summarized from the analysis report completed by the FBI.' Footnote 31 (ammunition): summarized from FBI analysis report. Evidence Recovery list for 'Las Vegas Village' (p.106) = 'Bullets and bullet fragments.' only; no comparison result reported anywhere (grep projectile/fragment/bullet/ballistic/toolmark across all pages). Victim autopsies not in report (TOC: appendices A/B lock interrogations, C Paddock autopsy). Primary fact split: (a) report documents casing-to-rifle and head-round-to-revolver matches [true]; (b) report documents no venue/victim projectile-to-firearm comparison [true]; the reel's 'only ballistic match in the whole report' is overstated because it omits (a)'s casing matches (Group B). Whether the FBI lab compared venue projectiles is not public; absence from the report is a fact about the report, not a finding either way. Appendices A-C (pp.128-187) are scans; OCR'd with tesseract at 200dpi: the only projectile in them is the 'moderately deformed copper jacketed gray metal missile' recovered from Paddock's head (autopsy, pp.146/151/155). No venue or victim projectile comparison anywhere in the 187 pages."
+}
