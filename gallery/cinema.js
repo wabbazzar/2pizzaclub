@@ -419,10 +419,12 @@
             const id = it.dataset.captureId;
             const themes = themesByCapture.get(id) || [];
             const st = statsByCapture.get(id) || { substantive: 0, weight: 0 };
-            const video = it.querySelector('video source')?.getAttribute('src') || it.querySelector('video')?.getAttribute('src');
+            // every <source> in order: the release URL first, the local reel.webm as fallback
+            const videos = Array.from(it.querySelectorAll('video source')).map((s) => s.getAttribute('src')).filter(Boolean);
+            const video = videos[0] || it.querySelector('video')?.getAttribute('src');
             const handle = it.querySelector('.gallery-handle')?.textContent?.trim() || id;
             const posted = readPostedDate(it);
-            return { id, themes, themeSet: new Set(themes), primary: themes[0] || 'unsorted', video, handle, posted, substantive: st.substantive, weight: st.weight };
+            return { id, themes, themeSet: new Set(themes), primary: themes[0] || 'unsorted', video, videos, handle, posted, substantive: st.substantive, weight: st.weight };
         }).filter((e) => e.video);
     }
 
@@ -627,7 +629,7 @@
         video = overlay.querySelector('video');
         ensureAudioChain();
         video.addEventListener('ended', () => playAt(idx + 1));
-        video.addEventListener('error', () => playAt(idx + 1));
+        video.addEventListener('error', onVideoError);
         overlay.querySelector('.cinema-exit').addEventListener('click', exitCinema);
         overlay.querySelector('.cinema-prev').addEventListener('click', () => playAt(idx - 1));
         overlay.querySelector('.cinema-next').addEventListener('click', () => playAt(idx + 1));
@@ -968,7 +970,26 @@
         overlay.querySelector('.cinema-handle').textContent = cur.handle;
         overlay.querySelector('.cinema-theme').textContent = cur.primary;
         overlay.querySelector('.cinema-counter').textContent = `${idx + 1} / ${order.length}`;
+        srcTry = 0;
         video.src = cur.video;
+        startPlayback();
+    }
+
+    // A reel that fails to load tries its next <source> (local reel.webm) before skipping.
+    let srcTry = 0;
+    function onVideoError() {
+        const cur = order[idx];
+        const alts = (cur && cur.videos) || [];
+        if (srcTry + 1 < alts.length) {
+            srcTry++;
+            video.src = alts[srcTry];
+            startPlayback();
+        } else {
+            playAt(idx + 1);
+        }
+    }
+
+    function startPlayback() {
         // honor an FF-lock across reel transitions; otherwise normal speed
         video.playbackRate = ffLocked ? FF_SPEED : 1;
         const p = video.play();

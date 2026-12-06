@@ -27,7 +27,8 @@ Hosted on GitHub Pages. Custom domain via Porkbun.
 
 ## Media
 
-Reels are captured to `sources/captures/<id>/reel.webm` (vp9, ~720x1280)
+Reels are captured to `sources/captures/<id>/reel.webm` (vp9, ~720x1280;
+gitignored, served from the `media` GitHub release via `tools/publish-media.mjs`)
 via a headless-browser MediaRecorder pipeline (`tools/ingest-reel.mjs`).
 Transcripts come from `openai-whisper base.en`. The intermediate audio
 (`reel-audio.wav`, `.srt`, `.vtt`, `.tsv`) and per-frame PNG stacks beyond

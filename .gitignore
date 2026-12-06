@@ -57,8 +57,13 @@ tmp/
 # reel.orig.* is the PRISTINE downloaded original (yt-dlp, ~720p VP9 + source AAC)
 # and the source of truth that reel.webm is derived from. Kept LOCAL ONLY: it is
 # large and re-downloadable from the reel URL, and committing it would bloat the
-# public repo. The derived reel.webm is what ships.
+# public repo.
 sources/captures/*/reel.orig.*
+# The derived delivery reel.webm is LOCAL ONLY too: it is published as the asset
+# <id>.webm on the `media` GitHub release (tools/publish-media.mjs, run by ingest)
+# and the gallery/cinema stream it from there. 167 committed reels made the Pages
+# site 2.7 GB, past the 1 GB Pages limit, and deploys timed out.
+sources/captures/*/reel.webm
 sources/captures/*/reel.*.tmp.webm
 sources/captures/*/reel-audio.txt
 sources/captures/*/reel-audio.wav

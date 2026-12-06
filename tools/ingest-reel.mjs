@@ -9,13 +9,16 @@
 //   node tools/ingest-reel.mjs <SHORTCODE> --skip-capture     # reuse reel.orig.mkv
 //   node tools/ingest-reel.mjs <SHORTCODE> --force-download   # re-pull the original
 //   node tools/ingest-reel.mjs <SHORTCODE> --skip-transcribe
+//   node tools/ingest-reel.mjs <SHORTCODE> --no-publish       # don't upload reel.webm to the media release
 //   node tools/ingest-reel.mjs <SHORTCODE> --cookies-from-browser=chromium:<profile>
 //
 // Steps:
 //   1. yt-dlp → pristine original media (reel.orig.mkv: best ≤720 VP9 + source AAC)
 //      and complete metadata (caption, handle, display name, date, likes, comments)
 //   2. derive delivery reel.webm from the original ONCE — VP9 copied, audio
-//      normalized to -16 LUFS / -1.5 dBTP (single opus generation off the AAC)
+//      normalized to -16 LUFS / -1.5 dBTP (single opus generation off the AAC),
+//      then publish it to the `media` GitHub release (tools/publish-media.mjs);
+//      reel.webm is gitignored and the site streams it from the release
 //   3. ffmpeg → audio (wav, mono 16k for whisper) from the original
 //   4. ffmpeg → frames at 0.5fps under frames/ from the original
 //   5. whisper → transcript.{txt,srt,vtt,json}
@@ -42,6 +45,7 @@ import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 import { deriveDeliveryWebm } from "./normalize-audio.mjs";
 import { fetchMeta, downloadOriginal, ytDlpVersion } from "./reel-media.mjs";
+import { publishMedia } from "./publish-media.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CAPS_DIR = `${ROOT}/sources/captures`;
@@ -58,7 +62,7 @@ const flags = new Set(args.filter((a) => a.startsWith("--") && !a.includes("="))
 const positional = args.filter((a) => !a.startsWith("--"));
 const inputArg = positional[0];
 if (!inputArg) {
-    console.error("usage: ingest-reel.mjs <SHORTCODE|URL> [--skip-capture] [--force-download] [--skip-transcribe] [--model=base.en] [--cookies-from-browser=SPEC]");
+    console.error("usage: ingest-reel.mjs <SHORTCODE|URL> [--skip-capture] [--force-download] [--skip-transcribe] [--no-publish] [--model=base.en] [--cookies-from-browser=SPEC]");
     process.exit(1);
 }
 let shortcode;
@@ -211,6 +215,7 @@ async function main() {
     console.log("[2/6] derive delivery webm (video copy + single-pass loudness)…");
     const d = deriveDeliveryWebm(origPath, webmPath);
     console.log(`     video: ${d.videoMode}   audio: I ${d.input.I}→${d.output.I} LUFS, TP ${d.input.TP}→${d.output.TP} dBTP`);
+    if (!flags.has("--no-publish")) publishMedia([shortcode]);
     const status = `Original pulled via yt-dlp (~${MB(fs.statSync(origPath).size)} MB); delivery ~${MB(fs.statSync(webmPath).size)} MB webm`
         + (parsed.duration ? `, ${Math.round(parsed.duration)}s.` : ".");
 

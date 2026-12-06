@@ -16,12 +16,17 @@
 //   node tools/normalize-captures.mjs --redownload    # re-pull originals even if present
 //   node tools/normalize-captures.mjs --cookies-from-browser=SPEC
 //   node tools/normalize-captures.mjs --dry-run       # report plan, change nothing
+//   node tools/normalize-captures.mjs --no-publish    # skip re-uploading to the media release
+//
+// Each rebuilt reel.webm is re-published to the `media` GitHub release
+// (tools/publish-media.mjs), which is where the site streams it from.
 
 import * as fs from "node:fs";
 import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 import { deriveDeliveryWebm } from "./normalize-audio.mjs";
 import { downloadOriginal, ytDlpVersion } from "./reel-media.mjs";
+import { publishMedia } from "./publish-media.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CAPS_DIR = `${ROOT}/sources/captures`;
@@ -29,6 +34,7 @@ const CAPS_DIR = `${ROOT}/sources/captures`;
 const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
 const redownload = args.includes("--redownload");
+const publish = !args.includes("--no-publish");
 const cookiesHit = args.find((a) => a.startsWith("--cookies-from-browser="));
 const COOKIES = cookiesHit ? cookiesHit.slice("--cookies-from-browser=".length) : null;
 const explicit = args.filter((a) => !a.startsWith("--"));
@@ -66,6 +72,7 @@ for (const id of ids) {
         }
         const d = deriveDeliveryWebm(orig, webm);
         console.log(`derived (${d.videoMode}, audio TP ${d.input.TP}→${d.output.TP} dBTP)`);
+        if (publish) publishMedia([id]);
         ok++;
     } catch (e) {
         errs.push({ id, msg: e.message });

@@ -74,14 +74,21 @@
         return `<p class="gallery-section-h">Resulting evidence on the timeline</p><ol class="gallery-evidence">${items}</ol>`;
     }
 
+    // Delivery videos stream from the `media` GitHub release (tools/publish-media.mjs),
+    // not from Pages: 167 reels pushed the Pages site past its 1 GB limit. The local
+    // reel.webm stays as a second <source> for local dev and any reel not yet published.
+    const MEDIA_BASE = 'https://github.com/wabbazzar/2pizzaclub/releases/download/media';
+
     function renderMediaCell(meta) {
         const captureDir = `../sources/captures/${meta.id}`;
-        const webm = `${captureDir}/reel.webm`;
+        const remote = `${MEDIA_BASE}/${encodeURIComponent(meta.id)}.webm`;
+        const local = `${captureDir}/reel.webm`;
         const poster = `${captureDir}/frames/f001.webp`;
         return `<div class="gallery-item-media">
             <video controls preload="none" poster="${esc(poster)}" playsinline>
-                <source src="${esc(webm)}" type="video/webm">
-                Your browser cannot play this video. Download: <a href="${esc(webm)}">${esc(meta.id)}.webm</a>
+                <source src="${esc(remote)}" type="video/webm">
+                <source src="${esc(local)}" type="video/webm">
+                Your browser cannot play this video. Download: <a href="${esc(remote)}">${esc(meta.id)}.webm</a>
             </video>
         </div>`;
     }

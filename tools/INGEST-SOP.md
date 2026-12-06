@@ -42,7 +42,7 @@ Capture is `yt-dlp` now — no dev-browser/Playwright. Keep `~/.local/bin/yt-dlp
 
 What this writes:
 - `sources/captures/<SHORTCODE>/reel.orig.mkv` — pristine yt-dlp original (gitignored, local-only source of truth)
-- `sources/captures/<SHORTCODE>/reel.webm` — delivery, derived once from the original (vp9 copied, audio normalized off the source AAC)
+- `sources/captures/<SHORTCODE>/reel.webm` — delivery, derived once from the original (vp9 copied, audio normalized off the source AAC); gitignored, published to the `media` GitHub release as `<SHORTCODE>.webm` (`tools/publish-media.mjs`), which is where the site streams it from
 - `sources/captures/<SHORTCODE>/reel-audio.wav` — 16k mono for whisper
 - `sources/captures/<SHORTCODE>/reel-audio.{txt,srt,vtt,json}` — whisper output
 - `sources/captures/<SHORTCODE>/frames/f###.png` — frames @ 0.5fps for visual scan
