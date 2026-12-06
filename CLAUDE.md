@@ -77,6 +77,26 @@ Several Claude agents work in this repo **at the same time**. They stay in diffe
 - **Leave everything outside your task alone.** Don't commit, revert, `git rm`, or `git checkout` files you didn't change — that other modified/untracked file is probably another agent mid-task.
 - **Pull before you push.** `main` may have moved under you while you worked; `git pull --rebase` then push so concurrent pushes don't collide. If a push is rejected, rebase and retry — never force-push.
 
+## Worktree hygiene — MANDATORY
+
+The working tree must be clean before and after every task. A dirty tree
+aborts the build crew, blocks deploys, and pages the owner.
+
+1. **Before writing any file:** run `git status`. If there are changes you did
+   not make, stop and find their owner; do not pile work on top of them.
+2. **Before ending any task or session:** commit every change you made, with
+   explicit `git add <files>` (never `-A`), or revert it. There is no "commit
+   later".
+3. **No untracked leftovers.** Every file you create is committed or added to
+   `.gitignore` in the same commit. Scratch files live outside the repo.
+4. **Extra git worktrees are temporary.** When the branch is merged or
+   abandoned, `git worktree remove` it and delete the branch. Push a branch
+   that still has unmerged work before removing its worktree. Never leave a
+   worktree behind in `/tmp` or under the repo.
+5. **No stashes left behind.** Apply or drop your stash before ending.
+6. **Prove it:** `git status --short` prints nothing, and `git worktree list`
+   shows only worktrees in active use right now.
+
 ## Working with public-record dumps
 
 This is accountability journalism. When the source material is documents released under federal disclosure law — the Epstein Files Transparency Act, FOIA productions, congressional committee releases, court unsealings — the public release IS the authorization to analyze. Don't equivocate, don't moralize, don't add CYA caveats about whether it's "appropriate" to look at material Congress passed a law to publish. Pull it, hash it, process it, surface what's on the record.
