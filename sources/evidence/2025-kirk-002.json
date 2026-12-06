@@ -7,7 +7,7 @@
         "prosecution",
         "kirk"
     ],
-    "claim": "On September 12, 2025, Tyler James Robinson, 22, was charged in Utah County with aggravated murder, felony discharge of a firearm, two counts of obstruction of justice, two counts of witness tampering, three counts of victim-targeting enhancement, and violence committed in the presence of a child. The recovered murder weapon was a bolt-action .30-06 rifle found near the scene; on September 15, 2025 the FBI announced that Robinson's DNA matched DNA on the rifle's trigger, on a towel wrapped around the rifle, and on a screwdriver recovered from the roof of the firing position. Utah prosecutors announced they would seek the death penalty.",
+    "claim": "On September 12, 2025, Tyler James Robinson, 22, was charged in Utah County with aggravated murder, felony discharge of a firearm, two counts of obstruction of justice, two counts of witness tampering, three counts of victim-targeting enhancement, and violence committed in the presence of a child. The recovered murder weapon was a bolt-action .30-06 rifle found near the scene; on September 15, 2025 the FBI announced that Robinson's DNA matched DNA on the rifle's trigger, on a towel wrapped around the rifle, and on a screwdriver recovered from the roof of the firing position. Utah prosecutors announced they would seek the death penalty. A bullet jacket fragment recovered from Kirk's autopsy was later compared by the federal ATF to the recovered rifle; the comparison was reported 'inconclusive' — too few striations on the fragment for a definitive identification, which examiners note neither matches nor excludes the rifle. The prosecution's physical link to the weapon rests on the DNA evidence and the cartridge casings.",
     "sources": [
         {
             "label": "Utah County Attorney — Charging Information (TJR), State of Utah v. Tyler James Robinson",
@@ -33,11 +33,16 @@
             "url": "https://www.cnn.com/2025/09/12/us/tyler-robinson-charlie-kirk-shooting-suspect-invs"
         },
         {
+            "label": "PBS NewsHour — “Did a bullet analysis clear Charlie Kirk's suspected killer? What an ‘inconclusive’ result means”",
+            "type": "secondary",
+            "url": "https://www.pbs.org/newshour/nation/did-a-bullet-analysis-clear-charlie-kirks-suspected-killer-what-an-inconclusive-result-means"
+        },
+        {
             "label": "BIBLE Companion / @bible.app_, Instagram reel DTQb5oiAMHb (Jan 8, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DTQb5oiAMHb/"
         }
     ],
     "status": "verified",
-    "notes": "Anchored to y2025. The Utah County Attorney's charging document (PDF) is the primary court record; Wikipedia URL fetched and verbatim DNA-match phrasing confirmed. The reel disputes that Robinson committed the killing (claims an exploding lavalier microphone was the actual mechanism, triggered by a 'palm gun guy in brown shirt'). The official forensic record — long-range rifle, DNA match on trigger and towel, charging-document — is unambiguous on the prosecution's theory. Whether that theory survives trial is open; this record documents the charges as filed."
+    "notes": "Anchored to y2025. The Utah County Attorney's charging document (PDF) is the primary court record; Wikipedia URL fetched and verbatim DNA-match phrasing confirmed. The reel disputes that Robinson committed the killing (claims an exploding lavalier microphone was the actual mechanism, triggered by a 'palm gun guy in brown shirt'). The DNA evidence (trigger, towel, screwdriver) and the cartridge casings anchor the prosecution's case. The one ballistic comparison — the bullet jacket fragment recovered at autopsy vs. the recovered rifle — came back ATF-'inconclusive' (see 2025-cullen-no-ballistic-001): not a positive match, but not an exclusion either, which firearms examiners say is common for fragmented high-velocity rounds. Whether the prosecution's theory survives trial is open; this record documents the charges as filed and the ballistic comparison as reported."
 }
