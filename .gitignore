@@ -80,6 +80,10 @@ sources/captures/*/frames/*.png
 # from frames) — local-only working copies, all re-derivable. Records cite the
 # canonical public URLs; meta/record notes record the local paths.
 sources/captures/*/docs/
+# Scene-detection scratch (find-footage / scene splits): frame stacks + cut lists,
+# regenerable from reel.orig.mkv.
+sources/captures/*/frames_scene/
+sources/captures/*/scene_info.txt
 
 # ---------- efta curation ----------
 # Full pre-curation pipeline output (156 pages). Kept LOCAL ONLY: the repo is
