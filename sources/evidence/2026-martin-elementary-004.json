@@ -1,0 +1,56 @@
+{
+    "id": "2026-martin-elementary-004",
+    "anchor": "y2026-martin-elementary",
+    "year": 2026,
+    "era": "v",
+    "themes": [
+        "cia",
+        "mkultra",
+        "mind-control",
+        "intelligence"
+    ],
+    "claim": "MKULTRA was the CIA's behavioral-research program. Its Subproject 102, in the agency's released files, was approved in December 1959 at $5,750 for a one-year university study of \"naturally formed groups\" of boys aged 14 to 17. The approval memo says the project would be funded through another organization, its name redacted, and that \"no cleared or witting persons are concerned with the conduct of this project.\" Author John Marks identified the researchers as Muzafer and Carolyn Sherif of the University of Oklahoma and the conduit as the Society for the Investigation of Human Ecology. City names are redacted in the file and the Sherifs' published work says only \"urban areas of the southwestern United States,\" so the documents read do not place the study in San Antonio. Separately, Tom Slick founded the Mind Science Foundation in San Antonio in 1958. A 1986 report in the released Stargate archive, the government's psychic-research files, lists a $16,000 subcontract to the foundation from SRI International, a California contractor unrelated to San Antonio's Southwest Research Institute. The prime contract was run by the U.S. Army Medical Research Acquisition Agency with a Defense Intelligence Agency representative. A 1989 history in the same archive puts the CIA's own spending at $195,000 from 1971 to 1975.",
+    "sources": [
+        {
+            "label": "CIA — MKULTRA Subproject 102 file, document 00017358 (Memorandum for the Record, December 3, 1959), archive.org mirror of the CIA Reading Room scan.",
+            "type": "primary",
+            "url": "https://archive.org/details/cia-readingroom-document-00017358",
+            "quote": "No cleared or witting persons are concerned with the conduct of this project.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "U.S. Senate Select Committee on Intelligence — “Project MKULTRA, the CIA's Program of Research in Behavioral Modification,” Joint Hearing (August 3, 1977), testimony on the Society for the Investigation of Human Ecology.",
+            "type": "primary",
+            "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf",
+            "quote": "They had no knowledge that they were getting CIA money.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://www.intelligence.senate.gov/sites/default/files"
+        },
+        {
+            "label": "John D. Marks, The Search for the “Manchurian Candidate” (Times Books, 1979), chapter 9.",
+            "type": "secondary",
+            "url": "https://archive.org/details/pdfy-JSKQIeR_oYTgzSjl"
+        },
+        {
+            "label": "SRI International — Final Technical Report (December 1986), CIA-RDP96-00789R003800420001-4, subcontract table.",
+            "type": "primary",
+            "url": "https://documents3.theblackvault.com/documents/stargate/pdfs/CIA-RDP96-00789R003800420001-4.pdf",
+            "quote": "The Mind Science Foundation (MSF) examined possible remote action influences on biological systems.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://documents3.theblackvault.com/documents/stargate"
+        },
+        {
+            "label": "Contract DAMD17-85-C-5130, CIA-RDP96-00789R003000400005-0 (U.S. Army Medical Research Acquisition Agency, Fort Detrick).",
+            "type": "primary",
+            "url": "https://documents3.theblackvault.com/documents/stargate/pdfs/CIA-RDP96-00789R003000400005-0.pdf"
+        },
+        {
+            "label": "Mind Science Foundation — history page.",
+            "type": "doc",
+            "url": "https://mindscience.org/learn-explore/history/",
+            "quote": "Visionary philanthropist and entrepreneur Tom Slick founded the Mind Science Foundation in 1958.",
+            "clip": "clips/2026-martin-elementary-004-05.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "The funding-conduit sentence is OCR-damaged in the mirror ('will be funded through [garbled]'); a research pass reported it as 'for security and cover purposes' but that wording could not be confirmed in the OCR, so the claim paraphrases. Confirmed in OCR: $5,750.00, 'No cleared or witting persons', 'naturally formed groups', age range 14-17. cia.gov blocked fetching; Subproject 102 was read as OCR text from the archive.org mirror (page images not viewed), Stargate documents from Black Vault PDFs. The 1958 date in circulation has two sources, neither a CIA payment date: the attached report 'Description of Research Work on Natural Groups (1958-59)' covering Oct 1958-Aug 15 1959 (funder redacted), and Marks ('in 1958 the Society gave $5,570'), whose year and amount differ from the file ($5,750, Dec 1959; grant letter Dec 24, 1959). The file names neither Sherif nor Oklahoma (redacted). File describes 'Spanish'/'English speaking' school samples and a 'rapidly growing city'. Sherif & Sherif 'Reference Groups' (1964) is lending-locked and was not read; it may name the cities. Subcontract row: 'E 6 Mind Sci. Foundation / Services Contract / $16 K / yes / 23-Jun-86 / Hubbard'. FY1987 MSF experiments were planned (CIA-RDP96-00789R003800460001-0, Hubbard and Braud); no FY1987 payment record found. The 1986 program was titled 'Enhanced Human Performance Investigation'; 'Stargate' is the later umbrella name. 1989 history: CIA-RDP96-00789R002200440001-9. Documents carry CIA-RDP numbers because the CIA released the archive. Senate page numbers for the Gittinger testimony not pinned. Surfaced by capture Dgzple3uGVF."
+}

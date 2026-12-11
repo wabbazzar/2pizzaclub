@@ -1,0 +1,46 @@
+{
+    "id": "2026-martin-elementary-001",
+    "anchor": "y2026-martin-elementary",
+    "year": 2026,
+    "era": "v",
+    "themes": [
+        "prosecution",
+        "us-government"
+    ],
+    "claim": "On Sunday, December 6, 2026, a pickup was driven through the front entrance of Martin Elementary School at 730 Canterbury Drive, San Antonio, a Northside Independent School District (NISD) campus. District police arrested a 44-year-old man identified in reports as Jose Mendez, the father of a student there, on charges of burglary of a building and criminal mischief. The district police report, as quoted by MySA, records him saying there was an underground strip club on the premises and that he was there to expose it. Jail records show an illegal-entry charge added on December 7, and the Department of Homeland Security said Immigration and Customs Enforcement arrested him on December 8. NISD spokesperson Barry Perez called the allegation of illegal activity under the school \"absolutely not true.\" Interim Superintendent Jessica Palomares said the areas described as tunnels are crawl spaces used by maintenance staff, and that San Antonio police and district police searched them and found nothing. That search is the district's account; no police report of it, floor plan, or outside inspection has been published. No plea has been reported.",
+    "sources": [
+        {
+            "label": "KSAT — “ICE arrests driver who crashed into Martin Elementary as NISD disputes his claims against school” (December 8, 2026).",
+            "type": "secondary",
+            "url": "https://www.ksat.com/news/local/2026/12/08/nisd-addresses-allegations-made-by-driver-who-crashed-truck-through-martin-elementary/",
+            "quote": "The allegation that there is some kind of activity, illegal activity taking place underneath the school or in basements or tunnels under the school is absolutely not true.",
+            "clip": "clips/2026-martin-elementary-001-00.png",
+            "clip_status": "ok-head60"
+        },
+        {
+            "label": "MySA — report on the Martin Elementary crash, quoting the Northside ISD police report (December 2026).",
+            "type": "secondary",
+            "url": "https://mysanantonio.com/news/local/article/martin-elementary-school-san-antonio-22572405.php",
+            "quote": "there was an underground strip club on the premises and that he was there to expose them.",
+            "clip": "clips/2026-martin-elementary-001-01.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Texas Public Radio — “Northside ISD responds to allegations made by man who crashed into school” (December 8, 2026).",
+            "type": "secondary",
+            "url": "https://www.tpr.org/education/2026-12-08/northside-isd-responds-to-allegations-made-by-man-who-crashed-into-school"
+        },
+        {
+            "label": "News 4 San Antonio — “Suspect accused of driving through local school charged with illegal foreign entry.”",
+            "type": "secondary",
+            "url": "https://news4sanantonio.com/news/local/suspect-who-slammed-truck-through-elementary-school-charged-with-illegal-foreign-entry"
+        },
+        {
+            "label": "KENS 5 (via Yahoo News) — “Northside ISD addresses claims about Martin Elementary after two campus incidents.”",
+            "type": "secondary",
+            "url": "https://www.yahoo.com/news/articles/northside-isd-addresses-claims-martin-124653567.html"
+        }
+    ],
+    "status": "verified",
+    "notes": "Outlets differ on the name: Jose Mendez (KSAT, TPR), Jose Gilberto Mendez (News4, from the report), Jose Gilberto Martinez Mendez (MySA), Jose Martinez Mendez (KENS 5). 'Tunnels' is Perez's paraphrase of the man's videos; the police report wording is 'underground strip club'. Palomares crawl-space statement is a KENS 5 paraphrase, not a direct quote. Dec 8 parent email (quoted by MySA): 'police have even searched the building's crawl spaces and confirmed there is nothing there.' No SAPD statement or report of the search was found. KENS 5 said it is seeking more from the district about security and surveillance of the crawl spaces. No district statement was found saying a viral tunnel video was filmed elsewhere (KnowYourMeme says in its own voice the video was taken under a San Antonio high school; IBTimes UK says its location is not independently established). nisd.net was not readable. All charges are allegations. Surfaced by capture Dgzple3uGVF."
+}

@@ -1,0 +1,40 @@
+{
+    "id": "Dgzple3uGVF",
+    "url": "https://www.instagram.com/reel/Dgzple3uGVF/",
+    "platform": "instagram",
+    "captured_at": "2026-12-11",
+    "handle": "@kris___evans",
+    "author_display_name": "Kristin Evans",
+    "posted_at": "2026-12-11",
+    "engagement": {
+        "likes": 9958,
+        "comments": 549
+    },
+    "caption": "What’s really across the street from Martin Elementary? 👀\nRight across Callaghan Road sits a lab with Top Secret facilities, a patent for detecting underground voids and tunnels, and a founder whose foundation took CIA-funded money for psychic research.\nThen there’s the county. The county judge sits on this lab’s advisory board. The lab helped build the kids’ school internet. And the CEO of the company that designed the underground drainage project on that same road sits on the lab’s board.\nAdd the most kids taken from their homes in Texas and 107 kids missing from state care in one year, and I have questions.\nI’m not saying it’s all connected. I’m saying somebody should be asking. So I’m asking. 🔎\nWhat do you think is going on in Bexar County? Tell me below 👇\nPlease keep any children’s names and photos out of the comments.\nSources: CIA declassified files (MKUltra Subproject 102, Stargate), U.S. patent records, KENS 5, Texas DFPS data\n#SanAntonio #BexarCounty #SwRI #martinelementary",
+    "hashtags": [
+        "SanAntonio",
+        "BexarCounty",
+        "SwRI",
+        "martinelementary"
+    ],
+    "audio_track_actual": "Original spoken audio; single speaker to camera.",
+    "video_overlay_text_observed": "Cover: 'WHAT'S ACROSS THE STREET FROM MARTIN ELEMENTARY? 👀'. Word-by-word captions throughout. Red title cards: 'SOUTHWEST RESEARCH INSTITUTE'; 'TOP SECRET FACILITIES SINCE 1977'; 'UNDERGROUND VOID DETECTION PATENT'; 'FOUNDER: TOM SLICK'; 'CIA-FUNDED STARGATE (1980s)'; 'CIA STUDY OF TEEN BOYS SAN ANTONIO, 1958'; 'COUNTY HIRED THE LAB FOR SCHOOL WI-FI (2020)'; '#1 IN TEXAS FOR KIDS REMOVED FROM HOMES'; '107 KIDS MISSING FROM CARE (FY25)'; 'WHAT'S GOING ON IN BEXAR COUNTY? COMMENT BELOW'. B-roll: school exterior, a truck, aerial of the campus, redacted document pages, a ground-penetrating-radar cart, a portrait captioned as Tom Slick, a cell tower, box-culvert construction, stock tunnel imagery.",
+    "audio_content_summary": "Kristin Evans (@kris___evans) follows the December 6, 2026 truck crash at Martin Elementary in San Antonio by listing what sits across Callaghan Road: Southwest Research Institute, its intelligence and classified work, an underground-detection patent, founder Tom Slick and his Mind Science Foundation, CIA-era research files, the lab's ties to Bexar County (advisory board, a 2020 student wireless contract, a drainage designer's CEO on its board), and state child-removal and missing-children numbers. She closes saying she is not claiming it is all connected, only asking.",
+    "implied_frame": "The video stacks a classified lab, CIA research money, county-board ties and child-removal statistics next to the school and asks what is under the road, while saying it is not claiming a connection. Verified and recorded: the crash and the district's crawl-space answer; the lab's location across Callaghan Road, its founding by Tom Slick, and its own statement of communications-intelligence work since the early 1950s; the county judge's advisory-trustee seat; the 2020 county wireless contract; MKULTRA Subproject 102's cover funding and unwitting researchers; Bexar's first-place removal count against Harris. Disputed or only partly supported (Group B): 'court records' for the Top Secret status (the October 1977 line is Texas Public Radio citing internal documents); 'holds a patent' for tunnels (a cavity-detection patent that lapsed in 1997); 'CIA-funded' Stargate money to the Mind Science Foundation (a $16K 1986 subcontract under an Army contract); the 1958 San Antonio placement of the CIA study (file approves it December 1959, cities redacted); the lab building 'the school's internet' (the pilot was Southwest ISD, not Northside); the drainage tie (the designer's segment ends about 2.5 km north of the school); the district saying the viral tunnel video is not from Martin (no district statement found); 'nobody's released the underground maps' (no request or refusal found); the lab's capability as a reason maps should exist; 'more kids in foster care than anywhere' (true for legal responsibility and substitute care, not paid foster care); 107 missing in a year (not in DFPS's published reports through FY2023; FY2025 edition not found); and the overall implied link between the lab, the county and children in state care. Nothing was placed in Group C.",
+    "capture_method": "Pristine original media + metadata pulled from Instagram's CDN via yt-dlp; delivery webm derived once (VP9 video copied, audio normalized to -16 LUFS / -1.5 dBTP off the source AAC — no re-recording, no in-place re-encode).",
+    "video_download_status": "Original pulled via yt-dlp (~16.7 MB); delivery ~17.2 MB webm.",
+    "audio_transcription_status": "Transcribed with openai-whisper.",
+    "evidence_records": [
+        "2026-martin-elementary-001",
+        "2026-martin-elementary-002",
+        "2026-martin-elementary-003",
+        "2026-martin-elementary-004",
+        "2026-martin-elementary-005"
+    ],
+    "supporting_research_links": [],
+    "editorial_split": {
+        "a": 9,
+        "b": 12,
+        "c": 0
+    }
+}

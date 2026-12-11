@@ -1,0 +1,55 @@
+{
+    "id": "2026-martin-elementary-003",
+    "anchor": "y2026-martin-elementary",
+    "year": 2026,
+    "era": "v",
+    "themes": [
+        "us-government",
+        "internet",
+        "engineering"
+    ],
+    "claim": "Three ties between Bexar County and Southwest Research Institute (SwRI), the San Antonio contract research lab, are on the record. County Judge Peter Sakai, the county's chief executive, is listed among SwRI's advisory trustees, a body of about 100 that advises the institute's 12-member board of directors. Sam G. Dawson, chief executive of Pape-Dawson Engineers, sits on that board. Pape-Dawson lists among its projects the widening of 1.4 miles of Callaghan Road between Bandera Road and Ingram Road, with box culverts and storm drains; that segment ends about 2.5 km north of Martin Elementary School. In 2020 the county gave SwRI a $900,000 contract to design and build a private LTE (cellular data) network for students without home internet. The pilot served Southwest Independent School District. Martin Elementary belongs to a different district, Northside, and the reports located describe no expansion to it.",
+    "sources": [
+        {
+            "label": "Southwest Research Institute — Advisory Trustees list.",
+            "type": "primary",
+            "url": "https://www.swri.org/node/6202141",
+            "quote": "Bexar County Judge",
+            "clip": "clips/2026-martin-elementary-003-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Southwest Research Institute — Board of Directors list.",
+            "type": "primary",
+            "url": "https://www.swri.org/node/8617",
+            "quote": "CEO, Pape-Dawson Engineers Inc.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "Pape-Dawson Engineers — Callaghan Road project page.",
+            "type": "doc",
+            "url": "https://www.pape-dawson.com/services/stormwater/callaghan-road/",
+            "quote": "widening 1.4 miles of Callaghan Road between Bandera Road and Ingram Road in San Antonio",
+            "clip": "clips/2026-martin-elementary-003-02.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "THE Journal — “Texas County Contracts to Build Private Wireless Network to Support Rural Students” (November 5, 2020).",
+            "type": "secondary",
+            "url": "https://thejournal.com/Articles/2020/11/05/Texas-County-Contracts-to-Build-Private-Wireless-Network-to-Support-Rural-Students.aspx",
+            "quote": "The county is working with nonprofit Southwest Research Institute, under a $900,000 contract",
+            "clip": "clips/2026-martin-elementary-003-03.png",
+            "clip_status": "ok-cross-node"
+        },
+        {
+            "label": "Wytec International press release — “Bexar County to address digital divide in education through a private LTE network” (October 13, 2020).",
+            "type": "doc",
+            "url": "https://www.prnewswire.com/news-releases/bexar-county-to-address-digital-divide-in-education-through-a-private-lte-network-301151543.html",
+            "quote": "Southwest Research Institute (SwRI) was awarded the contract to implement a pilot program",
+            "clip": "clips/2026-martin-elementary-003-04.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "SwRI governance page (swri.org/node/8609): 'The Institute is governed by a board of directors, which is advised by approximately 100 advisory trustees.' Sakai is not on the board of directors; Nelson Wolff is not listed. The Pape-Dawson page gives no client, cost or dates and does not use the word 'underground'. A separate TDLR filing (snippet only) lists CDS Muery as designer for 'Callaghan Road - Bandera to IH 410', so which project is meant is not pinned. Segment distance from OSM: Callaghan/Ingram at lat 29.4663, Callaghan/Culebra 29.4486, school 29.4434. Commissioners Court approval of BiblioTech Connect on Sept 15, 2020 is snippet-only; no county primary document found; no source on whether the pilot was completed. Wytec designed the network, Nokia supplied equipment. Surfaced by capture Dgzple3uGVF."
+}

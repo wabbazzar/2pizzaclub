@@ -1,0 +1,41 @@
+{
+    "id": "2026-martin-elementary-005",
+    "anchor": "y2026-martin-elementary",
+    "year": 2026,
+    "era": "v",
+    "themes": [
+        "us-government"
+    ],
+    "claim": "Texas Department of Family and Protective Services (DFPS) data show Bexar County recorded more child removals than any other Texas county in each fiscal year from 2021 through 2025. In fiscal 2025 the count was 1,143 in Bexar and 971 in Harris County (Houston), which has about 2.5 times as many children. On August 31, 2025, Bexar also had the most children in DFPS legal responsibility (2,093 to Harris's 1,832) and in substitute care overall (2,011 to 1,876). In paid foster care alone Harris was higher (1,270 to 1,108); Bexar's larger total comes from other placements, mostly with relatives. A figure of 107 children missing from care in Bexar in one year was not found in DFPS's published reports. The most recent report located, for fiscal 2023, counts 88 children missing at some point from Bexar placements and 244 from Harris. Statewide that year, 1,164 children were missing at some point, 87% had been located by year end, and 109 were still missing on August 31, 2023.",
+    "sources": [
+        {
+            "label": "Texas DFPS — CPS 2.1 Removals by County, FY2016–2025 (data.texas.gov).",
+            "type": "data",
+            "url": "https://data.texas.gov/d/xmtn-e5c8"
+        },
+        {
+            "label": "Texas DFPS — CPI 1.1 Texas Child Population (ages 0–17) by County (data.texas.gov).",
+            "type": "data",
+            "url": "https://data.texas.gov/d/x5xb-idr6"
+        },
+        {
+            "label": "Texas DFPS — CPS 2.4 Children in DFPS Legal Responsibility on August 31, by County (data.texas.gov).",
+            "type": "data",
+            "url": "https://data.texas.gov/d/9e7a-4cbm"
+        },
+        {
+            "label": "Texas DFPS — CPS 3.2 Children in Substitute Care on August 31, by County and Placement Type (data.texas.gov).",
+            "type": "data",
+            "url": "https://data.texas.gov/d/kgpb-mxxd"
+        },
+        {
+            "label": "Texas DFPS — Children and Youth Missing from DFPS Conservatorship and Human Trafficking Data, Fiscal Year 2023 (May 31, 2024).",
+            "type": "primary",
+            "url": "https://www.dfps.texas.gov/About_DFPS/Reports_and_Presentations/Agencywide/documents/2024/2024-05-31_Children_Youth_Missing_DFPS_Conservatorship_Human_Trafficking_Data_FY2023_Report.pdf",
+            "quote": "a total of 1,164 (3.7%) unique children and youth were missing at some point during Fiscal Year 2023.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://www.dfps.texas.gov/About_DFPS/Reports_and_Prese"
+        }
+    ],
+    "status": "verified",
+    "notes": "Removal totals are sums of the dataset's county rows, recomputed via the Socrata API 2026-12-11: FY2023 Bexar 985 / Harris 758 / Dallas 726 / Tarrant 498; FY2024 1,002 / 560 / 775 / 646; FY2025 1,143 / 971 / 835 / 523 (FY2021 1,722 / 991; FY2022 1,074 / 566). FY2025 Bexar = 669 investigation-stage + 474 family-preservation. Child population 2025: Harris 1,423,013, Bexar 576,314 (2.47x); rate ~1.98 vs ~0.68 removals per 1,000. Substitute care FY2025: Bexar 1,108 foster + 903 other; Harris 1,270 + 606; kinship 844 vs 531. Missing-children counts are by placement county at first missing event, include runaways later recovered, and have no county-level recovery breakdown; Bexar 267 (FY2020), 178 (FY2021), 134 (FY2022), 88 (FY2023). No FY2024 or FY2025 edition of the report was found, so a 107 figure for FY2025 could come from an unpublished or newer source (the on-screen card cites FY25; the caption cites KENS 5 and DFPS; no KENS 5 story with it was found). Context on record: Judge Sakai (KSAT) 'we had the highest rate of removals in the state of Texas'; court monitors 2021 put Bexar at 12% of statewide removals. Surfaced by capture Dgzple3uGVF."
+}

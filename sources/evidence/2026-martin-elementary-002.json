@@ -1,0 +1,53 @@
+{
+    "id": "2026-martin-elementary-002",
+    "anchor": "y2026-martin-elementary",
+    "year": 2026,
+    "era": "v",
+    "themes": [
+        "intelligence",
+        "defense",
+        "engineering"
+    ],
+    "claim": "Southwest Research Institute (SwRI) is a nonprofit contract research lab that oilman Tom Slick opened in 1947 on ranch land in west San Antonio. Its campus boundary runs along the west side of Callaghan Road. Martin Elementary School sits on the east side, and the institute's main buildings are 1.5 to 2 km further west. SwRI states that it \"has been working in the communications intelligence (COMINT) field since the early 1950s,\" work that includes radio direction-finding antennas for navy ships. Texas Public Radio reported in 2019, in coverage of an employee-retaliation lawsuit against the institute and citing internal documents, that some campus facilities \"have held Top Secret status since October 1977.\" SwRI was assigned U.S. Patent 4,835,474, granted in 1989, for detecting and mapping underground cavities by measuring the earth's electrical resistivity. The patent lapsed in 1997 for unpaid maintenance fees.",
+    "sources": [
+        {
+            "label": "Southwest Research Institute — Radiolocation Testing Range page.",
+            "type": "primary",
+            "url": "https://swri.org/node/9215",
+            "quote": "SwRI has been working in the communications intelligence (COMINT) field since the early 1950s.",
+            "clip": "clips/2026-martin-elementary-002-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Texas Public Radio (Paul Flahive) — “Former Southwest Research Institute Employee Awarded $550,000 In Retaliation Lawsuit” (updated May 29, 2019).",
+            "type": "secondary",
+            "url": "https://www.tpr.org/technology-entrepreneurship/2019-05-29/update-former-southwest-research-institute-employee-awarded-550-000-in-retaliation-lawsuit",
+            "quote": "According to internal documents, some facilities on Southwest Research's 1,200-acre campus have held Top Secret status since October 1977.",
+            "clip": "clips/2026-martin-elementary-002-01.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "U.S. Patent 4,835,474 — “Method and apparatus for detecting subsurface anomalies” (Parra, Owen, Duff; assigned to Southwest Research Institute; filed November 24, 1986; granted May 30, 1989).",
+            "type": "primary",
+            "url": "https://patents.google.com/patent/US4835474A/en",
+            "quote": "the present invention provides an improved system for the detection and mapping of underground cavities through the use of high-resolution, time-sequenced measurements of earth resistivity using a pole-dipole array.",
+            "clip": "clips/2026-martin-elementary-002-02.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Southwest Research Institute — institute history page (opening on Tom Slick's ranch, September 1947).",
+            "type": "primary",
+            "url": "https://swri.org/node/12341",
+            "quote": "opened a new research institute on his sprawling cattle ranch in September 1947.",
+            "clip": "clips/2026-martin-elementary-002-03.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "OpenStreetMap — parcel geometry for Martin Elementary (730 Canterbury Drive) and the Southwest Research Institute campus (6220 Culebra Road) on either side of Callaghan Road.",
+            "type": "data",
+            "url": "https://www.openstreetmap.org/search?query=730%20Canterbury%20Drive%20San%20Antonio"
+        }
+    ],
+    "status": "verified",
+    "notes": "Adjacency established from OSM geometry (Nominatim/Overpass): school west edge at lon -98.59995, SwRI boundary easternmost point in that latitude band -98.60023, Callaghan between; boundaries 30-150 m apart. The 'court records' framing was not confirmed: the Top Secret / October 1977 line is TPR citing 'internal documents' in coverage of Johnson v. Southwest Research Institute, No. 5:15-cv-297 (W.D. Tex.), 384 F. Supp. 3d 722 (May 23, 2019); the opinion copies read do not contain it (three CourtListener opinions and the PACER docket were not read). The patent covers cavities; tunnels appear only in a cited reference (Owen, 'Detection and Mapping of Tunnels and Caves', 1982). Status on Google Patents: Expired - Fee Related, effective June 4, 1997. Snippet-level only, not cited: SwRI tunnel-detection reports for the Army (DTIC ADA018281, 1975; ADA260671, 1987, 'subversive intrusion tunnels'). No exhaustive assignee search was run; other SwRI subsurface patents may exist (US 7,528,762 surfaced). Handbook of Texas (tshaonline) was not readable. Surfaced by capture Dgzple3uGVF."
+}
