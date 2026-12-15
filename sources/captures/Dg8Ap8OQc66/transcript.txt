@@ -1,0 +1,29 @@
+Source: reel.orig.mkv (Instagram original)
+Audio: source AAC extracted to 16kHz mono WAV
+Transcribed: 2026-12-15, openai-whisper base.en
+
+— FULL TEXT —
+
+What was the Howard Lutnik then?
+The story about Howard Lutnik,
+how that was like the one day where he decided to show up to work late
+because he had to take his kid to school.
+I think this is real, that there's an Israeli messaging service called O2Go.
+Somebody warned,
+get out of the tower, there's going to be an attack on that messaging app.
+And how Rhett's covered it.
+Really?
+Yeah, I'm pretty sure that that's confirmed.
+O.D. Joe was an early instant messaging and social networking service
+founded in Israel around 1988.
+No way.
+O.D. Joe, this is a messaging service says that two of its workers received messages
+two hours before the Twin Towers attack on September 11th,
+predicting the attack would happen.
+And the company has been cooperating with Israeli and American law enforcement,
+including the FBI and trying to find out the original center of the message
+predicting the attack.
+Dude, that's nuts.
+I've never heard of this.
+
+— END —

@@ -1,0 +1,41 @@
+{
+    "id": "2001-lutnick-kindergarten-001",
+    "anchor": "y2001-attack",
+    "year": 2001,
+    "era": "iii",
+    "themes": [
+        "september-11",
+        "finance"
+    ],
+    "claim": "Howard Lutnick, chief executive of the bond-trading firm Cantor Fitzgerald, was not in the firm's World Trade Center offices when the first plane hit on September 11, 2001. Eight days later he told CNN that he had dropped his five-year-old son at his first day of kindergarten, \"so I was a little late getting down to the office.\" He gave the same account to NPR in 2016. Cantor Fitzgerald lost 658 employees that day. Lutnick's brother Gary, who worked on the 104th floor, was among the dead. The reason for his absence rests on Lutnick's own account.",
+    "sources": [
+        {
+            "label": "CNN Larry King Live — interview with Howard Lutnick (September 19, 2001), rush transcript.",
+            "type": "primary",
+            "url": "https://transcripts.cnn.com/show/lkl/date/2001-09-19/segment/00",
+            "quote": "so I was a little late getting down to the office.",
+            "clip": "clips/2001-lutnick-kindergarten-001-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "NPR Weekend Edition — “CEO Howard Lutnick Remembers Sept. 11” (September 11, 2016), station copy of the transcript.",
+            "type": "primary",
+            "url": "https://www.nhpr.org/2016-09-11/ceo-howard-lutnick-remembers-sept-11-how-his-company-survived-after-great-personal-loss",
+            "quote": "So it was my son Kyle's first day of kindergarten.",
+            "clip": "clips/2001-lutnick-kindergarten-001-01.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "ABC News 20/20 (Connie Chung) — Cantor Fitzgerald report (October 10, 2001).",
+            "type": "secondary",
+            "url": "https://abcnews.com/2020/story?id=123969"
+        },
+        {
+            "label": "Danny Jones Reviews / @dannyreviewss, Instagram reel Dg8Ap8OQc66 (Dec 14, 2026) — surfacing source",
+            "type": "reel",
+            "url": "https://www.instagram.com/reel/Dg8Ap8OQc66/"
+        }
+    ],
+    "status": "verified",
+    "notes": "CNN 2001: 'It was my -- my 5-year-old had his first day of kindergarten, so I had dropped him off at (UNINTELLIGIBLE) Kindergarten, and it was his first day of big-boy school. And then I went -- so I was a little late getting down to the office.' Also: 'KING: Your brother was in the building? LUTNICK: My brother was in the building... on the 104th floor.' The CNN rush transcript has a garbled casualty figure ('over 17,000'); do not quote. NPR 2016 host: 'he lost his brother and 658 of his colleagues'; the firm's standard figure is 658 employees including Gary Lutnick. ABC Oct 2001 said 'more than 700 victims'. npr.org returned Access Denied; nhpr.org carries the same transcript. No school record or third-party account of the drop-off was sought. EFTA corpus: no document on his Sept 11 whereabouts (the Cantor-related tips are in 2021-lutnick-fbi-guardian-complaint-001)."
+}

@@ -7,7 +7,7 @@
         "september-11",
         "israel"
     ],
-    "claim": "Odigo, an Israeli instant-messaging company, reported that two of its employees in its Herzliya, Israel office received English-language instant messages approximately two hours before the September 11 attacks, warning that 'something big' was going to happen — messages reportedly ending in an antisemitic slur. Odigo provided the originating IP address to the FBI.",
+    "claim": "Odigo, an Israeli instant-messaging company, said two employees in its Herzliya office received instant messages about two hours before the September 11, 2001 attacks. Haaretz reported the messages as predicting the attack. Chief executive Micha Macover said the two workers did not know the sender and told management immediately after the attacks. The company said it gave the sender's IP address, the network identifier of the sending computer, to Israeli security services, which passed it to the FBI. Accounts of the content conflict. A Newsbytes report on September 27 described a warning of an attack on the World Trade Center. A day later IDG News reported Odigo vice president Alex Diamandis saying the message was a nonspecific threat that did not mention the World Trade Center: \"It was the timing that made it unusual.\" The company declined to release the text or identify the sender. Macover said, \"It may just have been someone who was joking and turned out they accidentally got it right.\" No outcome of the FBI inquiry has been published, and the 9/11 Commission report does not mention Odigo.",
     "sources": [
         {
             "label": "Ha'aretz — “Odigo Says Workers Were Warned of Attack” (Sep 26, 2001)",
@@ -18,21 +18,49 @@
             "clip_status": "ok-exact"
         },
         {
+            "label": "Ha'aretz (Yuval Dror) — “Odigo Says Workers Were Warned of Attack” (Sep 26, 2001), full text via the Wayback Machine.",
+            "type": "primary",
+            "url": "https://web.archive.org/web/2012/https://www.haaretz.com/print-edition/news/odigo-says-workers-were-warned-of-attack-1.70579",
+            "quote": "It may just have been someone who was joking and turned out they accidentally got it right.",
+            "clip_status": "error: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://web.archive.org/web/2012/https://www.haare"
+        },
+        {
             "label": "Ha'aretz — “Two Odigo Workers Received Messages Predicting WTC Attack” (Sep 25, 2001)",
             "type": "primary",
             "url": "https://www.haaretz.com/2001-09-25/ty-article/two-odigo-workers-received-messages-predicting-wtc-attack/0000017f-db6d-df9c-a17f-ff7d411c0000"
         },
         {
-            "label": "Computerworld — “FBI probes advance IM warnings on attacks”",
+            "label": "Computerworld / IDG News Service (George A. Chidi Jr.) — “FBI probes advance IM warnings on attacks” (Sep 28, 2001).",
             "type": "secondary",
-            "url": "https://www.computerworld.com/article/1344074/fbi-probes-advance-im-warnings-on-attacks.html"
+            "url": "https://www.computerworld.com/article/1344074/fbi-probes-advance-im-warnings-on-attacks.html",
+            "quote": "The message was a nonspecific threat that didn't mention the World Trade Center, Diamandis said.",
+            "clip": "clips/2001-odigo-001-03.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Newsbytes / Washington Post — “Instant Messages To Israel Warned Of WTC Attack” (Sep 27, 2001), mirror copy.",
+            "type": "secondary",
+            "url": "https://911timeline.s3.amazonaws.com/2001/wpost092701c.html",
+            "quote": "the company declined to reveal the exact contents of the message or to identify the sender.",
+            "clip": "clips/2001-odigo-001-04.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Globes — Comverse buys Odigo (May 20, 2002).",
+            "type": "secondary",
+            "url": "https://en.globes.co.il/en/article-586746"
         },
         {
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "Danny Jones Reviews / @dannyreviewss, Instagram reel Dg8Ap8OQc66 (Dec 14, 2026) — surfacing source",
+            "type": "reel",
+            "url": "https://www.instagram.com/reel/Dg8Ap8OQc66/"
         }
     ],
-    "status": "primary-link-pending",
-    "notes": "Ha'aretz coverage is the contemporaneous primary news report. URLs not yet directly fetched in this pass. The FBI investigation outcome is not in the public record. The conspiratorial framing — that the warning constitutes Israeli foreknowledge — is contested; the existence of the messages and the company's report to the FBI are documented. [meta tags removed from themes array, kept here for record state: contested]"
+    "status": "verified",
+    "notes": "Verified 2026-12-14: Haaretz Sept 26 full text read via Wayback (live URL paywalled after the lede); Haaretz Sept 25 lede only; IDG/Computerworld full text; Newsbytes read on a mirror with no byline (washingtonpost.com original not reached). Macover: 'I have no idea why the message was sent to these two workers, who don't know the sender.' IDG: staff combed 'server logs for the IP address of the sender. They passed the information on to Israeli security services, which then passed it on to the FBI.' Newsbytes: possible the warning 'was broadcast to other Odigo members, but the company has not received reports of other recipients'; 'FBI officials were not immediately available for comment today.' No source read says anyone was told to get out of a tower. The earlier version of this claim said the messages ended in an antisemitic slur and warned of 'something big'; neither wording is in Haaretz, Newsbytes or IDG. Wikipedia attributes the slur line to Washington Post, Oct 10, 2001 (Fallis and Cha, 'Agents following suspects' lengthy electronic trail'), which was not located, so it was removed from the claim. 'Odigo' has zero hits in the 9/11 Commission Report text (govinfo PDF); no FBI statement or later reporting identifying the sender was found. Founding date not confirmed from an opened page (snippets say 1998; service live 1999; Comverse bought it in 2002 at a $20M valuation per Globes). The framing that the messages show Israeli foreknowledge is contested; the messages' existence rests on the company's own statements. EFTA corpus: no Odigo hits."
 }
