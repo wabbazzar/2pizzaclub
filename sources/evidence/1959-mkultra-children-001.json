@@ -1,0 +1,52 @@
+{
+    "id": "1959-mkultra-children-001",
+    "anchor": "y1953-mkultra",
+    "year": 1959,
+    "era": "ii",
+    "themes": [
+        "cia",
+        "mkultra",
+        "mind-control",
+        "science"
+    ],
+    "claim": "Several of the 149 subprojects of MKULTRA, the CIA's behavioral-research program, used children or teenagers as subjects. In the agency's released files, Subproject 103 funded a study at a month-long camp in August 1959 of about forty people aged 16 to 21 who had attended the same camp at age eleven. Subproject 112 tested how children in grades one through eight think about occupations, drawing on a school population of 3,801. Subproject 102 studied groups of adolescent boys. The surviving pages describe interviews, tests and observation; none read for this record shows drugs given to minors. Most of the program's files were destroyed in 1973, so the released financial records are a partial account. In a separate, published line of work, psychiatrist Lauretta Bender reported giving LSD to children at Creedmoor State Hospital in New York from 1961, some in daily doses, and extending the drugs to about 50 children. Her paper names no CIA funding.",
+    "sources": [
+        {
+            "label": "CIA — MKULTRA Subproject 103 file, document 00017359 (archive.org mirror of the CIA Reading Room scan).",
+            "type": "primary",
+            "url": "https://archive.org/details/cia-readingroom-document-00017359",
+            "quote": "In August 1959, a month long camp was held",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "CIA — MKULTRA Subproject 112 file, document 00017369 (archive.org mirror).",
+            "type": "primary",
+            "url": "https://archive.org/details/cia-readingroom-document-00017369"
+        },
+        {
+            "label": "CIA — MKULTRA Subproject 102 file, document 00017358 (archive.org mirror).",
+            "type": "primary",
+            "url": "https://archive.org/details/cia-readingroom-document-00017358"
+        },
+        {
+            "label": "Lauretta Bender, “D-lysergic acid in the treatment of the biological features of childhood schizophrenia,” Diseases of the Nervous System 27 (1966): 43–46.",
+            "type": "primary",
+            "url": "https://neurodiversity.net/library_bender_1966.html",
+            "quote": "We started in January 1961 and gave to five prepuberty autistic schizophrenic children, under careful personal observation, single doses of LSD-25 at weekly and semi-weekly intervals.",
+            "clip": "clips/1959-mkultra-children-001-03.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "U.S. Senate Select Committee on Intelligence — “Project MKULTRA,” Joint Hearing (August 3, 1977).",
+            "type": "primary",
+            "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf"
+        },
+        {
+            "label": "Instagram reel DgyQ0fTN1VW (capture).",
+            "type": "capture",
+            "url": "https://www.instagram.com/reel/DgyQ0fTN1VW/"
+        }
+    ],
+    "status": "verified",
+    "notes": "All three subproject files were read as OCR text from archive.org mirrors (cia.gov blocks fetching); OCR is damaged. Confirmed in OCR: 103 — 'some forty young people, 16 - 21 years of age', 'as eleven year old children, they had participated in a month long'; 112 — 'The 3,801 children currently enro[lled]', 'rural and town children, as well as a wide range of socioeconomic levels', 'Occupations Test for young children', grades 'one through eight' (garbled). Subproject 102 detail is in 2026-martin-elementary-004. Subproject 117's purpose line is redacted/unreadable; the title 'Cultural Influences on Children' comes from secondary indexes only and is left out. Bender quote continues: 'extended the use of LSD and also UML ... to about 50 children'; 'daily doses up to 150 micrograms' per research pass. A CIA funding link to Bender is asserted by H.P. Albarelli (Truthout) and was not fetched or verified; the claim says only that her paper names none. The sentence 'none read shows drugs given to minors' is limited to the pages read, not a statement about the program."
+}

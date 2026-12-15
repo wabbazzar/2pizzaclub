@@ -1,0 +1,47 @@
+{
+    "id": "2026-mkultra-house-hearing-001",
+    "anchor": "y1953-mkultra",
+    "year": 2026,
+    "era": "ii",
+    "themes": [
+        "cia",
+        "mkultra",
+        "mind-control",
+        "congress"
+    ],
+    "claim": "On June 30, 2026, the House Oversight Committee's Task Force on the Declassification of Federal Secrets held a hearing on MKULTRA, the CIA's behavioral-research program, titled \"Mind Control and Accountability.\" Press coverage described it as the first congressional hearing on the program since 1977. The witnesses were Stephen Kinzer of Brown University, journalist Tom O'Neill, and Elizabeth Ginexi, a former National Institutes of Health official called by the minority. Kinzer's written testimony said neither the number of the program's victims nor the number who died is known, and proposed that the task force try to establish whether a successor program exists. O'Neill asked for a reexamination of what Congress was told and what may remain hidden. Neither written statement addresses child subjects.",
+    "sources": [
+        {
+            "label": "House Committee on Oversight — hearing page, “Mind Control and Accountability: Uncovering the Truth of the CIA's MKULTRA Project,” June 30, 2026.",
+            "type": "primary",
+            "url": "https://oversight.house.gov/hearing/mind-control-and-accountability-uncovering-the-truth-of-the-cias-mkultra-project/",
+            "quote": "Mind Control and Accountability: Uncovering the Truth of the CIA’s MKULTRA Project",
+            "clip": "clips/2026-mkultra-house-hearing-001-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Stephen Kinzer, written testimony to the Task Force on the Declassification of Federal Secrets, June 30, 2026.",
+            "type": "primary",
+            "url": "https://oversight.house.gov/wp-content/uploads/2026/06/Kinzer-Written-Testimony.pdf",
+            "quote": "This task force could also consider trying to determine whether some new incarnation of MK-ULTRA exists today.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://oversight.house.gov/wp-content/uploads/2026/06/"
+        },
+        {
+            "label": "Tom O'Neill, written testimony, June 30, 2026.",
+            "type": "primary",
+            "url": "https://oversight.house.gov/wp-content/uploads/2026/06/ONeill-Written-Testimony.pdf"
+        },
+        {
+            "label": "The Hill, July 1, 2026 — coverage of the hearing.",
+            "type": "secondary",
+            "url": "https://thehill.com/policy/national-security/intelligence/5949906-house-hearing-mkultra-testimony/amp/"
+        },
+        {
+            "label": "Instagram reel DgyQ0fTN1VW (capture).",
+            "type": "capture",
+            "url": "https://www.instagram.com/reel/DgyQ0fTN1VW/"
+        }
+    ],
+    "status": "verified",
+    "notes": "Only one hearing found for 2023–Dec 2026; none in 2023, 2024 or 2025. Rep. Luna posted 'Hearing on May 13. MK Ultra.' but no record of a May 13 session was found. Kinzer also: 'Neither the number of MK-ULTRA victims nor the number of those who were experimented to death is known.' and 'It could also inform a new inquiry into whether any mind control projects are now underway inside the US security apparatus.' O'Neill: 'what this program accomplished, what Congress was told, and what may still remain hidden.' The 'I don't believe that the research stopped' line in The Hill is Tracy Walder (ex-CIA) on NewsNation, not a witness. Oral Q&A transcript was not reviewed, so the 'no child subjects' sentence is limited to the two written statements. Luna's release: 'at least 149 subprojects, operated across more than 80 institutions'."
+}

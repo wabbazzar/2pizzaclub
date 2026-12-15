@@ -1,0 +1,52 @@
+{
+    "id": "2019-grey-faction-therapist-complaints-001",
+    "anchor": "y1953-mkultra",
+    "year": 2019,
+    "era": "ii",
+    "themes": [
+        "mind-control",
+        "public-health",
+        "civil-liberties"
+    ],
+    "claim": "\"Conspiracy therapists\" is a term coined by Grey Faction, a campaign of The Satanic Temple, for mental-health professionals who treat patients reporting ritual abuse or government mind control and who use recovered-memory methods. Grey Faction files complaints with state and provincial licensing boards against named therapists and publishes the results. In 2019 its director, Evan Anderson, complained to the College of Psychologists of British Columbia about Alison Miller, a retired psychologist who lectured on mind-control programming; she gave up her license and the college closed the matter. Grey Faction reports that Arizona's behavioral-health board voted in February 2022 to revoke the license of therapist Tara Tulley after one of its complaints. Therapist Eileen Aveni says Virginia and Michigan dismissed the complaints against her. Grey Faction itself says most of its complaints go uninvestigated. Apart from the Miller case, the outcomes rest on the accounts of the two sides; no board record was read.",
+    "sources": [
+        {
+            "label": "Grey Faction — FAQ.",
+            "type": "primary",
+            "url": "https://greyfaction.org/about/faq/",
+            "quote": "our term for mental health professionals who subscribe to conspiracy theories of Satanic ritual abuse and practice recovered memory therapy as well as other discredited and dangerous modalities.",
+            "clip": "clips/2019-grey-faction-therapist-complaints-001-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Gizmodo, November 5, 2019 — “Canadian Therapist Gives Up License After Satanists Expose Her 'Mind Control' Talks.”",
+            "type": "secondary",
+            "url": "https://gizmodo.com/canadian-therapist-gives-up-license-after-satanists-exp-1839605239",
+            "quote": "In June, a representative of The Satanic Temple sent a complaint about retired therapist Alison Miller to the College of Psychologists of British Columbia, the organization responsible for licensing psychologists in the province.",
+            "clip": "clips/2019-grey-faction-therapist-complaints-001-01.png",
+            "clip_status": "ok-cross-node"
+        },
+        {
+            "label": "Grey Faction — post on the Arizona Board of Behavioral Health Examiners vote, February 2022.",
+            "type": "doc",
+            "url": "https://greyfaction.org/isstd-therapist-loses-license-following-grey-faction-complaint/"
+        },
+        {
+            "label": "Grey Faction — “Dispatch from the Front Lines of the Modern Satanic Panic,” May 23, 2021.",
+            "type": "doc",
+            "url": "https://greyfaction.org/dispatch-from-the-front-lines-of-the-modern-satanic-panic/"
+        },
+        {
+            "label": "Eileen Aveni — reply to the Grey Faction director, May 28, 2021.",
+            "type": "doc",
+            "url": "https://ritualabuse.us/smart/eileen-aveni-reply-to-the-grey-faction-director/"
+        },
+        {
+            "label": "Instagram reel DgyQ0fTN1VW (capture).",
+            "type": "capture",
+            "url": "https://www.instagram.com/reel/DgyQ0fTN1VW/"
+        }
+    ],
+    "status": "verified",
+    "notes": "Confirmed by direct fetch: the FAQ wording and the Gizmodo passage ('she voluntarily gave up her psychology license'; CPBC responded Oct 22, 2019). Tulley: Grey Faction says the board 'introduced and unanimously approved a motion to revoke Tulley's license', stated ground non-disclosure of a Utah investigation; no Arizona board record fetched. Aveni: 'Virginia and Michigan both promptly dismissed the twin complaints'; she also says California's Board of Psychology dismissed a complaint against Ellen Lacter (no board record). Brian Moss (Washington Department of Health): complaint posted, outcome not found. Grey Faction 2021: 'Accordingly, most complaints go uninvestigated, even when serious wrongdoing is alleged.' Sits under the MKULTRA chapter because the complaints concern therapists treating government mind-control claims; the chapter title was broadened for it."
+}

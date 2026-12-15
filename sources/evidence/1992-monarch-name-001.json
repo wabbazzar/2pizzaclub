@@ -1,0 +1,54 @@
+{
+    "id": "1992-monarch-name-001",
+    "anchor": "y1953-mkultra",
+    "year": 1992,
+    "era": "ii",
+    "themes": [
+        "cia",
+        "mkultra",
+        "mind-control"
+    ],
+    "claim": "The earliest located use of the name \"Monarch\" for a government mind-control program is a lecture by psychologist D. Corydon Hammond at a conference on abuse and multiple personality in Alexandria, Virginia, on June 25, 1992. The surviving text is an unofficial transcript made from a private tape and posted to a bulletin board in 1994. Hammond offered the name as something patients had told him and cited no document. The name does not appear in the text of the 1977 Senate hearing on MKULTRA, the CIA's behavioral-research program, which counted 149 subprojects. The CIA's own log of Freedom of Information Act (FOIA) requests for 2001 to 2003 shows the public asking for \"Project Monarch\" records by name; the log records only each requester's wording and a disposition code, not what, if anything, was released. A 2015 request filed under that title drew a CIA letter saying a search found no responsive records of an acknowledged affiliation and that the agency could neither confirm nor deny any others. The CIA Reading Room's search could not be run for this record.",
+    "sources": [
+        {
+            "label": "D. Corydon Hammond, “Hypnosis in MPD: Ritual Abuse” (the “Greenbaum speech”), June 25, 1992 — unofficial transcript, KeelyNet BBS file dated 11/24/94.",
+            "type": "primary",
+            "url": "http://textfiles.com/bbs/KEELYNET/BIOLOGY/grnbau1.asc",
+            "quote": "I've had some that were originally part of the Monarch Project which is the name of the government Intelligence project.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"http://textfiles.com/bbs/KEELYNET/BIOLOGY/grnbau1.asc\","
+        },
+        {
+            "label": "CIA FOIA case log, calendar years 2001–2003 (document C06935701, approved for release 2022), Wayback copy — request F-2002-00548.",
+            "type": "primary",
+            "url": "http://web.archive.org/web/20250331211501/https://www.cia.gov/readingroom/docs/FOIA%20CASE%20LOG%20CALENDER%20YE%5B16111550%5D.pdf",
+            "quote": "COPIES OF THE FOLLOWING DOCUMENTS: \"PROJECT MONARCH\", \"R.H.I.C.-EDOM\", \"HAARP\" AND A LIST OF ALL OTHER MIND CONTROL PROJECTS.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "CIA response letter, September 9, 2015, to MuckRock request 18411 (“Project Monarch”), a Privacy Act request.",
+            "type": "primary",
+            "url": "https://cdn.muckrock.com/foia_files/2015/09/18/9-10-15_MR18411_NRD_IDP-2014-00623.pdf",
+            "quote": "the CIA can neither confirm nor deny the existence or nonexistence of records responsive to your request.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://cdn.muckrock.com/foia_files/2015/09/18/9-10-15_"
+        },
+        {
+            "label": "U.S. Senate Select Committee on Intelligence and Subcommittee on Health and Scientific Research — “Project MKULTRA,” Joint Hearing (August 3, 1977), testimony of Adm. Stansfield Turner.",
+            "type": "primary",
+            "url": "https://www.intelligence.senate.gov/sites/default/files/hearings/95mkultra.pdf",
+            "quote": "First, there are 149 MKULTRA subprojects, many of which appear to have some connection with research into behavioral modification, drug acquisition and testing or administering drugs surreptitiously.",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://www.intelligence.senate.gov/sites/default/files"
+        },
+        {
+            "label": "Michael Barkun, A Culture of Conspiracy (University of California Press, 2003).",
+            "type": "secondary",
+            "url": null
+        },
+        {
+            "label": "Instagram reel DgyQ0fTN1VW (capture).",
+            "type": "capture",
+            "url": "https://www.instagram.com/reel/DgyQ0fTN1VW/"
+        }
+    ],
+    "status": "verified",
+    "notes": "Earliest FOUND, not proven earliest: searches for pre-1992 Phillips/O'Brien or Springmeier material returned nothing; the dated O'Brien item is the 1995 book (see 1995-obrien-monarch-account-001). Other log rows: F-2002-01443 'MKSEARCH, MKNAOMI, MKMONARCH AND VARIOUS RELATED TOPICS' (cancelled); F-2002-01489 'MK-ULTRA EXPERIMENTATION AND DRUG DEVELOPMENT; SUBPROJECT 136 AND EXPERIMENTATION ON TWINS; THE MONARCH PROGRAMS AND EXPERIMENTS' (disposition unreadable); F-2001-00417 minors at the SAC base in Bellevue, Nebraska, incl. 'OPERATION MONARCH' (referred to another agency). F-2002-00548 is marked 'Granted in Full', which is a disposition of the request, not evidence that a Monarch document exists or was released; kept out of the claim to avoid implying either. MuckRock 18411 (filed June 7, 2015) is a Privacy Act request for the requester's own records despite its title; letter also says 'did not locate any responsive records' for openly acknowledged affiliation. The 1977 hearing PDF text layer has no 'Monarch'; no complete 149-subproject title list was checked. Black Vault site search returned empty. Barkun (via Wikipedia's O'Brien article): 'scholarly and journalistic treatments of MKUltra make no mention of a Project Monarch'. EFTA corpus: 'Project Monarch' appears only in the Krassner manuscript (HOUSE_OVERSIGHT_015032 / 003) and one DS10 page capture. A 2019 CIA request F-2019-01304 'RECORDS ON PROJECT MONARCH' seen in a search snippet only."
+}

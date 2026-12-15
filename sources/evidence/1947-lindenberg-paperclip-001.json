@@ -1,0 +1,72 @@
+{
+    "id": "1947-lindenberg-paperclip-001",
+    "anchor": "y1945-paperclip",
+    "year": 1947,
+    "era": "ii",
+    "themes": [
+        "cia",
+        "science",
+        "intelligence",
+        "jfk"
+    ],
+    "claim": "Richard Lindenberg (1911–1992) was a German neuropathologist who came to the United States in 1947. A 1945 Allied intelligence report on German wartime neuropathology lists him as a Luftwaffe medical captain on the staff of Hugo Spatz, whose institute studied 3,338 brains from air force sources. Historians place his arrival under Operation Paperclip, the program that brought German scientists to the United States. A CIA biographic form dated 1962, released under the Nazi War Crimes Disclosure Act, lists his posts: the Air Force School of Aviation Medicine at Randolph Field, Texas, 1947 to 1950; research neuropathologist at the Army Chemical Center medical laboratory at Edgewood, Maryland, 1951; Director of Neuropathology and Legal Medicine for the Maryland Department of Mental Hygiene from 1951; and Johns Hopkins University Hospital from 1956. He held the Maryland post until 1976, ran the state's Central Anatomic Laboratory, which examined brains from autopsies at the state mental hospitals, and sat on the 1975 Rockefeller Commission medical panel that reviewed the Kennedy autopsy materials. The three released pages of his CIA file do not say why the file was opened and describe no work for the agency; a 1962 memo in it records a passport-file check that found nothing derogatory. His name does not appear in the 1977 Senate hearing record on MKULTRA, the CIA's behavioral-research program, in John Marks's book drawn from the program's financial files, or in the Black Vault index of the released files. An account published in 2026 by a woman who says he was her doctor in a government program when she was a small child, around 1989 to 1992, is the earliest allegation of that kind located; he was then in his late seventies and living in a Maryland retirement community.",
+    "sources": [
+        {
+            "label": "CIA name file, Richard Lindenberg — Biographic Data form (11 May 1962), released under the Nazi War Crimes Disclosure Act (Wayback copy of the CIA Reading Room PDF).",
+            "type": "primary",
+            "url": "http://web.archive.org/web/20250221071910/https://www.cia.gov/readingroom/docs/LINDENBERG%2C%20RICHARD_0001.pdf"
+        },
+        {
+            "label": "CIA name file, Richard Lindenberg — memorandum of 18 July 1962 on the Passport Office file review.",
+            "type": "primary",
+            "url": "http://web.archive.org/web/20250221071901/https://www.cia.gov/readingroom/docs/LINDENBERG%2C%20RICHARD_0002.pdf",
+            "quote": "The file contains no information of a derogatory nature.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "Leo Alexander, “Neuropathology and Neurophysiology, Including Electroencephalography, in Wartime Germany,” Combined Intelligence Objectives Sub-Committee report, 1945 (National Library of Medicine scan).",
+            "type": "primary",
+            "url": "https://archive.org/details/101641401.nlm.nih.gov",
+            "quote": "The present staff of Dr. Spatz, in addition to a small technical and secretarial staff, consists of two of his associates, Dr. R. Lindenberg, Stabsarzt der Luftwaffe, and Dr. Link, likewise Stabsarzt der Luftwaffe.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "Paul Weindling (ed.), “Countless Brains” (Wallstein, open access) — on the invitation of Spatz's wartime assistant to the United States.",
+            "type": "secondary",
+            "url": "https://www.wallstein-open-library.de/openaccess/9783835360648-oa.pdf",
+            "quote": "Richard Lindenberg (1911-1992), were invited to the USA as part of »Operation Paperclip.«",
+            "clip_status": "error: page.goto: Download is starting\nCall log:\n\u001b[2m  - navigating to \"https://www.wallstein-open-library.de/openaccess/978383"
+        },
+        {
+            "label": "Report to the President by the Commission on CIA Activities Within the United States (Rockefeller Commission), June 1975, chapter 19, medical panel.",
+            "type": "primary",
+            "url": "https://archive.org/details/reporttopresiden01unit",
+            "quote": "Drs. Spitz, Lindenberg and Hodges hold faculty positions in the Medical Schools of Wayne State University, the University of Maryland, and The Johns Hopkins University, respectively.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "Bulletin of the University of Maryland School of Medicine, 1952 — title and appointment.",
+            "type": "primary",
+            "url": "https://archive.org/details/bulletinofuniver3737",
+            "quote": "Richard Lindenberg, M.D., Associate in Legal Medicine. Effective September 25, 1951.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "Maryland State Planning Commission, “Neuropathologic Programs in Maryland” (May 1959) — the Central Anatomic Laboratory.",
+            "type": "primary",
+            "url": "https://archive.org/details/neuropathologicp104mary"
+        },
+        {
+            "label": "Broadmead “Voice” newsletter, March 1991 — 1951–76 tenure and transfer of the Lindenberg Collection to the Armed Forces Institute of Pathology.",
+            "type": "doc",
+            "url": "https://archive.org/details/1990-09-01-voice-vol-012-no-001"
+        },
+        {
+            "label": "Instagram reel DgyQ0fTN1VW (capture).",
+            "type": "capture",
+            "url": "https://www.instagram.com/reel/DgyQ0fTN1VW/"
+        }
+    ],
+    "status": "verified",
+    "notes": "CIA form 0001 is a degraded typescript read from the page image by a research pass; employment entries as read: '1947 – 1950 School of Aviation Medicine, US Air Force — Randolph Field, Texas'; '1951 Research Neuropathologist Army Chemical Center Medical Lab. — Edgewood, Maryland'; '1951 Director of Neuropathology & Legal Medicine, Dept. of Mental Hygiene of St. of Md.'; '1956 – Present Johns Hopkins Univ. Hosp.'; '1939 - 1945 Capt. German Air Force Medical Corps, Air Force Pathologist'; '1936 - 1939 Kaiser Wilhelm Institute of Hirnforschung'. Form 0003 (Oct 1968): born 18 Feb 1911 Bocholt, naturalized 6/13/55. The form does not use the word Paperclip; that label rests on Weindling (citing Holdorff and Rimpau) and on Wikipedia citing Kenneth Earle's 1981 award presentation (J Neuropathol Exp Neurol 40(6):583-584, not opened). Hunt's Secret Agenda and Jacobsen's Operation Paperclip do not mention him (their only Lindenberg is Hans, a V-2 engineer). Nazi party membership: not found in anything read; Wikipedia cites Klee, not accessed. Hopkins: Wikipedia (via Earle) gives lecturer posts in forensic pathology (School of Hygiene) and neuro-ophthalmology (School of Medicine); no Hopkins catalog found; the Rockefeller report assigns his faculty post to the University of Maryland. 'Retired from Johns Hopkins' is not what the record shows: he retired from the state post in 1976. Carol Rutz, A Nation Betrayed (2001), prints a list of 1953 Edgewood Arsenal medical-laboratory contracts including 'University of Maryland (Dr. Greenbill, Lindenberg)', said to come from a Department of Energy document that was not located; no first name, no allegation. Searches with no Lindenberg hit: 1977 Senate hearing full text, Marks full text, Black Vault MKULTRA index, site-limited web searches (cia.gov, theblackvault.com, nsarchive.gwu.edu, maryferrell.org, intelligence.senate.gov). The CIA Reading Room's own search could not be run (bot wall), so absence there is untested. Death date Feb 1, 1992 and 'Baltimore' are Wikipedia-only; he was at Broadmead, Cockeysville, in 1991. Published child-related work is post-mortem pathology (Lindenberg and Freytag, blunt trauma in early infancy, Arch Pathol 1969; survey of 359 cases at a hospital for the mentally deficient, 1967); the 1959 report mentions a laboratory of his at Rosewood State Training School. The 2026 account is Heather Wellington's Substack post 'Project Monarch Historical Overview' (Nov 22, 2026); she writes she turned 40 in 2026 and the caption gives ages 3.5 to 6.3. It is first-person memory with no document offered; it is neither confirmed nor refuted by anything read."
+}
