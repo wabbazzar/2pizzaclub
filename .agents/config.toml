@@ -35,6 +35,7 @@ wall_clock_sec         = 900
 commit_message_prefix  = "scribe: refresh share cards"
 auto_commit            = true
 auto_push              = true
+publish                = "pr"   # overrides auto_push: main only takes commits that passed CI
 allow_prose_rewrites   = false
 allow_file_moves       = false
 forbid_file_deletion   = false   # the generator prunes share dirs for removed themes

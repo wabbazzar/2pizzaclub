@@ -76,7 +76,7 @@ Several Claude agents work in this repo **at the same time**. They stay in diffe
 - **Commit constantly, in small targeted units.** One logical change per commit. Don't leave a task with uncommitted edits or scratch files sitting in the tree — finish, commit, and the tree is clean for the next agent.
 - **Stage only your own files — never `git add -A` / `git add .`.** List explicit paths (`git add path/to/file`). A blanket add sweeps up another agent's in-progress files (e.g. a half-ingested `sources/captures/<shortcode>/`) into your commit.
 - **Leave everything outside your task alone.** Don't commit, revert, `git rm`, or `git checkout` files you didn't change — that other modified/untracked file is probably another agent mid-task.
-- **Pull before you push.** `main` may have moved under you while you worked; `git pull --rebase` then push so concurrent pushes don't collide. If a push is rejected, rebase and retry — never force-push.
+- **Land, don't push.** GitHub only lets commits onto `main` after CI passes. Commit on local `main` as usual, then run `~/code/wabbazzar-ice/scripts/land.sh` in the background: it opens a PR and fast-forwards `main` to your commit when green. Nobody approves it. If it says to rebase, `git pull --rebase` and run it again; if checks fail, commit the fix and run it again. Never force-push.
 
 ## Worktree hygiene — MANDATORY
 
@@ -266,7 +266,7 @@ Ingest <handle> reel <SHORTCODE> + <N> records
 <brief description of what threads were added, which anchors are new>
 EOF
 )"
-git push
+~/code/wabbazzar-ice/scripts/land.sh   # waits for CI, then main has it
 ```
 
 Clean message, no Claude attribution.
