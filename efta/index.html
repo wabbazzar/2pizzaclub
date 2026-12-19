@@ -3,68 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="description" content="2pizzaclub.com — EFTA findings.">
+    <meta name="description" content="The Epstein files · 2pizzaclub.">
     <meta name="robots" content="noindex">
-    <title>2pizzaclub.com — EFTA findings</title>
+    <title>The Epstein files · 2pizzaclub</title>
 
     <link rel="icon" type="image/svg+xml" href="/icon.svg">
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="manifest" href="/manifest.webmanifest">
-    <meta name="theme-color" content="#1B3FB5">
+    <meta name="theme-color" content="#193EB2">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="2pizzaclub.com">
-    <meta property="og:title" content="2pizzaclub.com — EFTA findings">
+    <meta property="og:title" content="The Epstein files · 2pizzaclub">
     <meta property="og:url" content="https://2pizzaclub.com/efta/">
     <meta property="og:image" content="https://2pizzaclub.com/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
-    <link rel="stylesheet" href="../styles.css">
-    <link rel="stylesheet" href="efta.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="archive.css">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=JetBrains+Mono:wght@400;500&family=Quicksand:wght@400;500;600;700&family=Schoolbell&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;family=Noto+Serif+Display:wght@500;700&amp;display=swap" media="print" onload="this.media='all'">
 </head>
 <body>
-    <a class="skip-link" href="#findings">Skip to findings</a>
-    <header class="dossier-header">
-        <div class="filemark">// 2pizzaclub.com — EFTA &nbsp;·&nbsp; <span id="meta-summary">…</span></div>
-        <nav class="header-nav">
-            <a class="exit-mark" href="messages.html">messages →</a>
-            <a class="exit-mark" href="../">← timeline</a>
-        </nav>
-    </header>
-
-    <!-- Datasource filter bar (sticky, applies to every page) -->
-    <nav class="filter-bar" aria-label="datasource filter">
-      <span class="filter-label">show:</span>
-      <label class="filter-chip"><input type="checkbox" data-bucket="personal" checked> personal emails</label>
-      <label class="filter-chip"><input type="checkbox" data-bucket="estate" checked> estate dump (mixed)</label>
-      <label class="filter-chip"><input type="checkbox" data-bucket="court" checked> court proceedings</label>
-      <label class="filter-chip"><input type="checkbox" data-bucket="doj_feb" checked> DOJ Feb-2026</label>
-      <label class="filter-chip"><input type="checkbox" data-bucket="ds9" checked> DS9 documents</label>
-      <label class="filter-chip"><input type="checkbox" data-bucket="financial"> DS10 financial (off)</label>
-    </nav>
-
-    <!-- Doc viewer side-panel (hidden until a doc_id is clicked) -->
-    <aside class="doc-viewer" id="doc-viewer" aria-label="document viewer">
-      <header class="doc-viewer-head">
-        <span id="doc-viewer-id">—</span>
-        <button class="doc-viewer-close" id="doc-viewer-close" type="button" aria-label="close">✕</button>
-      </header>
-      <div class="doc-viewer-meta" id="doc-viewer-meta"></div>
-      <pre class="doc-viewer-text" id="doc-viewer-text"></pre>
-    </aside>
-
-    <section class="intro-deck" id="intro-deck" aria-label="intro slides" hidden>
-        <button type="button" class="deck-fullscreen" data-fs-target="intro-deck" aria-label="enter fullscreen">
-            <span class="deck-fs-glyph" aria-hidden="true">⛶</span>
-            <span class="deck-fs-label">fullscreen</span>
-        </button>
-
+    <a class="skip" href="#content">Skip to content</a>
+    <header></header>
+    <nav id="sections" aria-label="Epstein files"></nav>
+    <main id="content" tabindex="-1">
+        <h1>The Epstein files</h1>
+        <p role="status">Loading findings…</p>
+        <noscript>JavaScript is required to search the archive. <a href="../">Return to the timeline</a></noscript>
+    </main>
+    <dialog id="sources" aria-labelledby="filter-title"></dialog>
+    <dialog id="reader" aria-label="Source excerpt"></dialog>
+    <template id="slides">
         <article class="slide" id="slide-1" data-slide-idx="0">
             <div class="slide-meta">
                 <span class="slide-num">01 / 04</span>
@@ -123,7 +96,7 @@
             <div class="slide-body">
                 <ul class="slide-stats">
                     <li>
-                        <a class="stat-link" href="#findings">
+                        <a class="stat-link" href="#all">
                             <span class="stat-num">57</span>
                             <span class="stat-text">named figures catalogued in the curated Epstein dossier from the DOJ release.</span>
                             <span class="stat-source">2pizzaclub EFTA findings ↓</span>
@@ -185,32 +158,8 @@
                 </ul>
             </div>
         </article>
-    </section>
 
-    <main class="efta-main">
-        <nav class="efta-toc" id="efta-toc" aria-label="contents">
-            <p class="toc-hint">click to jump · arrow keys to page · <a href="#" id="toc-collapse-all">collapse all</a> · <a href="#" id="toc-expand-all">expand all</a></p>
-            <div id="toc-groups"></div>
-        </nav>
-
-        <nav class="efta-pager" id="efta-pager-top" aria-label="finding pages">
-            <button class="pager-btn" id="prev-top" type="button">← prev</button>
-            <span class="pager-label" id="page-label-top">page 1 / —</span>
-            <button class="pager-btn" id="next-top" type="button">next →</button>
-        </nav>
-
-        <section class="efta-page" id="findings" aria-live="polite">
-            <p class="placeholder" id="loading-msg">Loading findings…</p>
-        </section>
-
-        <nav class="efta-pager" id="efta-pager-bottom" aria-label="finding pages">
-            <button class="pager-btn" id="prev-bottom" type="button">← prev</button>
-            <span class="pager-label" id="page-label-bottom">page 1 / —</span>
-            <button class="pager-btn" id="next-bottom" type="button">next →</button>
-        </nav>
-    </main>
-
-    <script type="module" src="efta.js"></script>
-    <script src="intro-deck.js" defer></script>
+    </template>
+    <script type="module" src="archive.js"></script>
 </body>
 </html>

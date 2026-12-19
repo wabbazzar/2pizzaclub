@@ -6,6 +6,8 @@
 // Outputs:
 //   efta/findings.json   — the curated, published deck (~24 pages + 4 JS intro slides)
 //   efta/messages.json   — iMessages + reconstructed email threads, for the search page
+//   efta/{catalog,document-ids,details}.json — lightweight archive indexes.
+// Refresh just these with node efta/build-index.mjs after adding docs or cross-references.
 //
 // Everything not in KEEP and not in MOVE is retired: it stays in
 // drafts/efta/findings-full.json but is never published. Re-run after the
@@ -82,3 +84,6 @@ for (const p of retired) retiredByKind[p.kind] = (retiredByKind[p.kind] || 0) + 
 console.log(`published deck: ${pages.length} pages`, kept);
 console.log(`messages page: ${imessages.length} iMessages, ${threads.length} threads`);
 console.log(`retired to drafts: ${retired.length} pages`, retiredByKind);
+
+// Keep search, legacy routes and available scans in sync with the published files.
+await import('./build-index.mjs');
