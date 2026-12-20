@@ -1,0 +1,18 @@
+{
+  "rows": [
+    ["UNIT_001", "café, soda soda soda", "soda delivery"],
+    ["UNIT_002", "plain grape", "soda. GRAPE SOda"],
+    ["UNIT_003", "", null],
+    ["UNIT_004", "grape soda", "grape soda"]
+  ],
+  "cases": {
+    "CAFE": [[1,"body",0]],
+    "soda soda": [[1,"body",1],[1,"body",2]],
+    "grape soda": [[2,"alternate",1],[4,"body",0],[4,"alternate",0]],
+    "\"grape   SODA\"": [[2,"alternate",1],[4,"body",0],[4,"alternate",0]],
+    "UNIT-003": [[3,"id",0]],
+    "plain grape soda": [],
+    "sod": [],
+    "unseen": []
+  }
+}

@@ -209,22 +209,22 @@ Count it with a **strict** hand — the sort is only trustworthy if `a` is hard 
 
 **Check our own EFTA corpus FIRST — before any external source.** For every named person, entity, or event in the reel, search the Epstein holdings we already have before reaching for a third-party link.
 
-The complete release — the **full extracted text of all DOJ DataSets (1–12, including DS9), the House Oversight estate, and the parsed emails — lives in ONE grep-able file**: `~/data/epstein-files/work/corpus.jsonl` (~3.6 GB, 1,051,599 docs, `{id, source, dataset, text}` per line). **A word/phrase search starts HERE** — it covers the whole release, not just the published subset:
+Start with the private merged snapshot on Ice. On 2026-12-20 it contained 1,437,923 distinct record IDs, including 210 without text. It combines the local DOJ, House and parsed email extracts with 366,287 additional IDs from the supplemental collection and a lookup of 12 House volumes. IDs can identify pages, documents or volumes. See [the reference checks and rebuild steps](tools/efta-search/README.md).
 
 ```bash
-# fast line-level pre-filter over the ENTIRE release (all datasets incl. DS9):
-grep -c -iE "ron(ald)?[. ]+lauder" ~/data/epstein-files/work/corpus.jsonl
-# then extract with context (python recipe + OCR-damage notes in the /epstein skill).
-# Per-file raw docs: ds9/text/EFTA*.txt (DS9), extracted/dataset_N/ (DS1–8,10–12),
-# raw/estate/text_only/HOUSE_OVERSIGHT_*.txt. Account for OCR damage (@→©, .com→.corn).
+SNAP="$HOME/data/epstein-files/work/search-20261220"
+python3 -B "$SNAP/search.py" "ronald lauder"
+python3 -B "$SNAP/search.py" "ron lauder" --all-words
 ```
 
-The repo's `/efta/` page (`efta/findings.json`, `efta/messages.json`, 7k+ `efta/docs/*.json`) is the *published, curated subset* — a convenience cache, not the whole corpus. If the subject is in the release, **our own primary document is the strongest citation** — cite the doc id with `type: "primary"`, link to `https://2pizzaclub.com/efta/messages.html` (or the doc viewer), put the verbatim line in `quote`, and keep any outside reporting as *corroboration*, not the basis. (The full `/epstein` skill documents the dataset map, the DOJ per-file HTTP fetch for anything not yet local, and the detective-subagent protocol.) (Lesson: the Ronald Lauder record first shipped citing only the Daily Pennsylvanian and a web tracker — he was in our own `HOUSE_OVERSIGHT_*` iMessage docs the entire time, with Epstein writing "meeting with lauder re alzheimer ... also with jim watson." Always grep our corpus first.) Watch for whisper/OCR spellings and name variants (initials, "Lauter"→"Lauder", redactions) when grepping.
+Use `--context` privately and check the source before quoting. The older `work/corpus.jsonl` covers 1,051,405 unique IDs. Use it for local regex checks, including OCR damage (@→©, .com→.corn), and check the merged snapshot for additional hits. Raw sources include `ds9/text/EFTA*.txt`, `extracted/dataset_N/` and `raw/estate/text_only/HOUSE_OVERSIGHT_*.txt`.
+
+The curated archive files (`efta/findings.json`, `efta/messages.json` and `efta/docs/*.json`) cover a subset. If the subject is in the release, **our own primary document is the strongest citation** — cite the doc id with `type: "primary"`, link to `https://2pizzaclub.com/efta/messages.html` (or the doc viewer), put the verbatim line in `quote`, and keep any outside reporting as *corroboration*, not the basis. (The full `/epstein` skill documents the dataset map, the DOJ per-file HTTP fetch for anything not yet local, and the detective-subagent protocol.) (Lesson: the Ronald Lauder record first shipped citing only the Daily Pennsylvanian and a web tracker — he was in our own `HOUSE_OVERSIGHT_*` iMessage docs the entire time, with Epstein writing "meeting with lauder re alzheimer ... also with jim watson." Always grep our corpus first.) Watch for whisper/OCR spellings and name variants (initials, "Lauter"→"Lauder", redactions) when grepping.
 
 ### 3. Verify citations BEFORE writing records
 
 For every numerical claim, date, or quote in a record:
-1. **First check our own EFTA corpus** (grep recipe above). If the subject is there, cite our primary doc(s) and link to `/efta/` before going external.
+1. **First check our own EFTA corpus** (snapshot commands above). If the subject is there, cite our primary doc(s) and link to `/efta/` before going external.
 2. Run a `WebSearch` to find the primary source
 3. Run a `WebFetch` against the canonical primary URL (govinfo.gov, archive.org, the actual organization's site) to retrieve the verbatim quote
 4. Include the verbatim quote in the record's `sources[].quote` field on the strongest primary source

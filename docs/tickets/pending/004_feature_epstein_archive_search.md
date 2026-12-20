@@ -1,6 +1,6 @@
 # 004 — Search the Epstein archive in the browser with S3 and CloudFront
 
-- **Status:** Polished
+- **Status:** In progress
 - **Priority:** High
 - **Type:** feature
 - **Created:** 2026-12-20
@@ -170,3 +170,10 @@ Every delegated brief includes this return contract. Return at most 40 lines wit
 > Converge honestly or report the precise blocker with the actual evidence — NEVER fake green, weaken a check, or hand-wave "should work". Run the real command, read the real file, curl the real port, and report exact output (exit codes, JSONL lines, HTTP codes), not adjectives.
 
 ## Ledger
+
+- Phase 1 plan · builder: subagent (1 agent). Pin and independently verify source inventory and reference results.
+- Phase 2 plan · builder: subagent (1 agent). Build a reviewed derivative and verify binary posting and passage blocks outside the web root.
+- Phase 3 plan · builder: subagent (1 agent). Implement the worker in parallel against the agreed block schema. Verify on the real release before integration.
+- Phase 5 and 6 tooling plan · builder: subagent (1 agent per phase, same builder). Prepare dedicated AWS provisioning and immutable publication in isolation while local exports run. Operator owns every cloud mutation and the independent access, integrity and rollback gates. IAM simulation returned allowed for all nine requested CloudFront, WAF, S3 and subscription actions.
+- Phase 4 plan · builder: subagent (1 agent). Build against deterministic local browser fixtures in isolation. Review scope copy and keyboard, Back, reader and mobile flows against real data before cutover.
+- Phase 1 verified · `python3 -B tools/efta-search/reference.py` passed 8 synthetic cases. The same script with the staged snapshot and `--volumes` verified 33 local hashes and 18 upstream hashes, 23,124 House mappings, 1,437,923 IDs (210 empty, 1,008,181 alternates), all 8,261 references including EFTA02156437 without a curated excerpt and 10,094 excerpts. All 20 exact and 3 plural checks passed. Recompiled the private research roundtrip.cpp and compared all 11,923,092 terms and 982,310,679 positions, zero mismatches. Used an SSD copy after the HDD scan stalled.
