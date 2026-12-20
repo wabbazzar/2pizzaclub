@@ -45,4 +45,6 @@ python3 -B "$NEW/pages.py"
 python3 -B tools/efta-search/reference.py "$NEW" --volumes
 ```
 
+See [review, export, decoding and measured differences](EXPORT.md) for the browser release.
+
 The build performs FTS integrity checks and the nine-ID phrase test. The independent checker also pins row order through the reference offsets. Investigate any differences before release. Preserve source redactions, run the project's personal-information review before publication and derive both public positions and excerpts from that same reviewed content. See [AWS operations](aws/README.md) for delivery.
