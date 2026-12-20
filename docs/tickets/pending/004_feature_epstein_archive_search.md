@@ -1,6 +1,6 @@
 # 004 — Search the Epstein archive in the browser with S3 and CloudFront
 
-- **Status:** Draft
+- **Status:** Polished
 - **Priority:** High
 - **Type:** feature
 - **Created:** 2026-12-20
@@ -88,19 +88,19 @@ Delegation: subagent — integrate the new route and return mobile and desktop i
 
 Add reproducible configuration and operator guidance under `tools/efta-search/aws/`. Verify private origin access, anonymous CloudFront ranges, browser headers, caching and rate rules with a small test object before transferring the archive.
 
-Delegation: inline (the operator must verify the intended AWS account, plan and live resource changes).
+Delegation: subagent for the configuration. The operator verifies the intended account, plan and live resource changes.
 
 ### Phase 6 — Publish and validate the snapshot (5 points)
 
 Add the version publisher and hosted browser checks under `tools/efta-search/`. Upload the complete release, compare object integrity and run the real client against CloudFront before switching production. Exercise rollback, including an older cached client.
 
-Delegation: inline (the publisher controls the release version and must verify actual origin and edge behavior).
+Delegation: subagent for publication tools. The operator verifies actual origin and edge behavior.
 
 ### Phase 7 — Launch and verify live search (3 points)
 
 Set the version pointer in `efta/search-manifest.json`, document rollback and record release evidence. Land through repository CI per `CLAUDE.md:79`. Confirm the public Pages route, CloudFront reads and existing archive flows after deployment.
 
-Delegation: inline (the release owner coordinates Pages and CloudFront cutover).
+Delegation: inline for the one-file pointer and live verification gates.
 
 ## Testing Strategy
 
@@ -132,3 +132,41 @@ The Ice snapshot and prototype files are external build inputs. AWS execution re
 ## Out of Scope
 
 PDF hosting or rendering, universal PDF page mapping, new OCR or media transcription, expanding the curated message parser, changing timeline search, moving the site or DNS, user accounts, and serving public queries from Ice.
+
+## Execution contract
+
+Run with `execute-ticket` on Ice. The owner selected AWS and requested execution of the public launch. Use the personal profile in us-east-1, Free only, no paid upgrade. Keep the original raw benchmark as an audit reference. Report any redaction differences against it, including offsets. Recheck the same cases against the reviewed database with zero encoding loss. Never expose local reports or raw inputs.
+
+**Baseline, 20 Dec 2026** at 827ba92. `node --check efta/archive.js`, `node tools/rag-eval.mjs` (5/5), both browser engines in the local gate below, live HTTPS 200 and lifecycle check passed. `python3 -B "$SNAP/search.py" "grape soda"` returned nine IDs. Installed SQLite FTS5 works. AWS STS verified the personal account ending 8157. CLI 2.32.33 lacks Pricing Plan Manager. boto3 1.45.5 listed zero subscriptions. No changes to existing distributions or buckets.
+
+### Builder briefs and gates
+
+Each phase above takes the indicated files, requirements and checks below as its brief. Use the repository root, `SNAP=$HOME/data/epstein-files/work/search-20261220`, `OUT=/tmp/efta-004` (private build directory) and `S=tools/efta-search`. Record any final command spelling in the ledger. Use `git diff --check` and `node --check` on every changed JS module. Keep build products out of Pages.
+
+1. Inventory via `python3 -B "$S/reference.py" "$SNAP"`. Verify source hashes, ID sets and benchmark counts. Include rebuild instructions in the tool README and fix CLAUDE.md.
+2. Export via `python3 -B "$S/export.py" "$SNAP" "$OUT"`. Independently decode against the reviewed FTS vocabulary, check text, record maxima and inspect redaction statistics before upload. Fail on a missing block or any unexplained delta.
+3. Run `node "$S/check.mjs" "$OUT"` against a loopback byte server. Compare both engines to the oracle on IDs, positions, counts and bytes. Test malformed and ignored ranges and cancellation.
+4. Run the local gate below and the record journey with local packs at each required width. Inspect actual screenshots, keyboard navigation, scroll restoration, failure recovery and query isolation. Do not require external access in CI.
+5. Verify `aws sts get-caller-identity` privately, save configuration before changes, deploy only dedicated resources. Verify `aws cloudfront get-distribution --id "$DIST"`, Free subscription, WAF rule, S3 public access block and anonymous denial. Use `curl -sSi -H 'Origin: https://2pizzaclub.com' -r 2-5 "$CANARY"` twice and read four bytes in each browser. On failure keep the pointer absent and disable only the new distribution using its latest config and ETag.
+6. Verify upload checksums and metadata for every named object, repeat the browser gate with the hosted base, interrupt a partial read, and test switching to curated-only and back locally. Keep all earlier versions addressable. Reject overwrites.
+7. Run all gates, `~/code/shipyard/scripts/ticket-lifecycle.sh --project "$PWD" --check`, then `git pull --rebase` and `~/code/wabbazzar-ice/scripts/land.sh`. Watch Pages CI, curl the pointer and run the real nine-hit journey on https://2pizzaclub.com/efta/. Roll back the first pointer with `git revert "$POINTER_COMMIT"` through the same CI path. Keep the CDN available to clients pinned to an earlier release.
+
+Local gate in a fresh shell
+
+```bash
+set -e
+python3 -m http.server 8744 --bind 127.0.0.1 >/dev/null 2>&1 &
+server=$!
+trap 'kill "$server" || true' EXIT
+sleep .5
+kill -0 "$server"
+curl -fsS -o /dev/null -w '%{http_code}\n' http://127.0.0.1:8744/efta/
+node tools/efta-smoke.mjs http://127.0.0.1:8744
+node tools/rag-eval.mjs
+```
+
+Every delegated brief includes this return contract. Return at most 40 lines with changed files, commands and exit codes, measured evidence and precise blockers.
+
+> Converge honestly or report the precise blocker with the actual evidence — NEVER fake green, weaken a check, or hand-wave "should work". Run the real command, read the real file, curl the real port, and report exact output (exit codes, JSONL lines, HTTP codes), not adjectives.
+
+## Ledger
