@@ -3,6 +3,8 @@
 import assert from 'node:assert/strict';
 import { chromium, webkit } from 'playwright';
 import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { fixture } from './efta-search/fixture.mjs';
 
 const base = new URL('/efta/', process.argv[2] || 'http://localhost:8000');
 const catalog = JSON.parse(readFileSync(new URL('../efta/catalog.json', import.meta.url)));
@@ -108,6 +110,7 @@ for (const engine of [chromium, webkit]) {
         }
         await page.goto(base.href + 'messages.html');
         await page.waitForSelector('.msg');
+        await checkRecords(page, engine.name(), requests, fits);
         assert.deepEqual(errors, []);
         console.log(
             engine.name() +
@@ -116,4 +119,165 @@ for (const engine of [chromium, webkit]) {
     } finally {
         await browser.close();
     }
+}
+
+async function checkRecords(page, engine, requests, fits) {
+    const files = fixture();
+    const pointer = {
+        manifest: base.origin + '/fixture-v1/manifest.json',
+        sha256: createHash('sha256').update(files.get('manifest.json')).digest('hex'),
+    };
+    const reads = [];
+    let fault;
+    await page.route(pointer.manifest.replace('manifest.json', '**'), async route => {
+        const request = route.request();
+        const url = new URL(request.url());
+        const name = url.pathname.split('/').pop();
+        reads.push(name);
+        const bytes = files.get(name);
+        assert(bytes && !url.search && !request.postData());
+        const range = /^bytes=(\d+)-(\d+)$/.exec(request.headers().range);
+        if (fault === name) return route.fulfill({ status: 429, body: '' });
+        if (!range) {
+            assert(['manifest.json', 'dir.gz', 'hotdir.gz'].includes(name));
+            return route.fulfill({ body: bytes });
+        }
+        const [, start, end] = range.map(Number);
+        return route.fulfill({
+            status: 206,
+            headers: { 'Content-Range': 'bytes ' + start + '-' + end + '/' + bytes.length },
+            body: bytes.subarray(start, end + 1),
+        });
+    });
+    const pointerURL = new URL('search-manifest.json', base).href;
+    await page.route(pointerURL, route =>
+        fault === 'pointer' ? route.fulfill({ status: 404, body: '' }) : route.fulfill({ json: pointer }));
+    const text = value => page.getByText(value, { exact: true }).first().waitFor();
+    const click = selector => page.locator(selector).first().click();
+    const query = async value => {
+        await page.fill('main input[type=search]', value);
+        await page.keyboard.press('Enter');
+    };
+    const close = async () => {
+        await page.keyboard.press('Escape');
+        await page.waitForSelector('#reader', { state: 'hidden' });
+    };
+    const shot = async (width, suffix) => {
+        await fits();
+        if (process.env.EFTA_REVIEW_DIR) await page.screenshot({
+            path: process.env.EFTA_REVIEW_DIR + '/' + engine + '-' + width + '-' + suffix + '.png',
+        });
+    };
+
+    assert(!requests.has('/efta/search-manifest.json'));
+    await page.goto(base.href + '#messages&sources=financial');
+    await page.fill('main input', 'grape soda');
+    await text('0 matches');
+    assert(!requests.has('/efta/search-manifest.json'));
+    assert.equal(await page.locator('[data-key=sender]').inputValue(), '');
+    assert(await page.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches));
+    await page.setViewportSize({ width: 390, height: 844 });
+    await shot(390, 'messages');
+    await click('.all-records');
+    await text('9 records');
+    assert.equal(new URL(page.url()).hash, '#records&q=grape+soda');
+    assert.equal(await page.locator('nav a').count(), 4);
+    assert.equal(await page.locator('nav [aria-current]').getAttribute('href'), '#home');
+    assert.equal(await page.locator('.record').count(), 9);
+    assert(!reads.includes('text.gz'));
+    const beforeDraft = reads.length;
+    await page.fill('main input[type=search]', 'draft');
+    assert(await page.locator('#record-results').isHidden());
+    assert.equal(reads.length, beforeDraft);
+    await page.fill('main input[type=search]', 'grape soda');
+    await page.locator('main input[type=search]').blur();
+    await text('EFTA02647479');
+    for (const width of [320, 390, 430, 1280]) {
+        await page.setViewportSize({ width, height: 844 });
+        await shot(width, 'results');
+        const button = page.locator('.record button').last();
+        await button.evaluate(el => el.scrollIntoView({ block: 'center' }));
+        await button.focus();
+        const scroll = await page.evaluate(() => scrollY);
+        if (width === 390) {
+            await page.reload();
+            await text('9 records');
+            await page.waitForFunction(y => document.activeElement === [...document.querySelectorAll('.record button')].at(-1)
+                && Math.abs(scrollY - y) <= 1, scroll);
+        }
+        await page.keyboard.press('Enter');
+        await page.waitForSelector('#reader mark');
+        assert.equal(await page.locator('#reader mark').textContent(), 'grape soda');
+        await shot(width, 'reader');
+        await close();
+        await page.waitForFunction(y => document.activeElement === [...document.querySelectorAll('.record button')].at(-1)
+            && Math.abs(scrollY - y) <= 1, scroll);
+        await page.evaluate(() => window.scrollTo(0, 0));
+    }
+    await page.goBack();
+    await text('0 matches');
+    assert.equal(await page.locator('main input').inputValue(), 'grape soda');
+    await click('.seg a:last-child');
+    await page.waitForSelector('input[placeholder*=subjects]');
+    await page.fill('main input', 'zzqnomatch3754109');
+    await text('0 email threads');
+    await click('.all-records');
+    await text('No records match this phrase');
+    await click('nav [href="#home"]');
+    await page.waitForSelector(".hero");
+    await query('pizza');
+    await text('11 records');
+    await click('[data-key=forms]');
+    await text('12 records');
+    await click('.record-pages a');
+    await text('Page 2 of 2');
+    await page.reload();
+    await text('Page 2 of 2');
+    assert(await page.locator('[data-key=forms]').isChecked());
+    await click('[data-key=forms]');
+    await text('11 records');
+    await click('.record button');
+    await text('Alternate transcription');
+    assert.equal(await page.locator('#reader b').count(), 0);
+    assert((await page.locator('#reader .passage p').textContent()).startsWith('<b>'));
+    await click('[data-action=next-match]');
+    await text('Match 2 of 2');
+    assert(await page.locator('[data-action=prior-match]').evaluate(b => b === document.activeElement));
+    await page.reload();
+    await text('Match 2 of 2');
+    await click('[data-action=prior-match]');
+    await text('Match 1 of 2');
+    await page.goBack();
+    await page.waitForSelector('#reader', { state: 'hidden' });
+    await query('empty_001');
+    await text('1 record');
+    await click('.record button');
+    await text('Document ID match');
+    await text('Only the document ID is available for this record.');
+    await close();
+    fault = 'pointer';
+    await query('pizza');
+    await text('Record search unavailable');
+    fault = null;
+    await click('[data-action=retry]');
+    await text('11 records');
+    await page.context().setOffline(true);
+    await query('grape soda');
+    await text('You’re offline. Reconnect and try again.');
+    await page.context().setOffline(false);
+    fault = 'positions.gz';
+    await page.reload();
+    await text('Access is limited. Wait a few minutes and try again.');
+    fault = null;
+    await click('[data-action=retry]');
+    await text('9 records');
+    fault = 'text.gz';
+    await click('.record button');
+    await text('Passage unavailable');
+    fault = null;
+    await click('[data-action=retry-source]');
+    await page.waitForSelector('#reader mark');
+    await close();
+    assert(![...requests].some(url => /grape|soda|pizza|ice\.wabbazzar/i.test(url)));
+    console.log(engine, 'record journey, keyboard, focus, scroll, plural, page, reader, retries and isolation passed');
 }

@@ -970,3 +970,83 @@ main:fullscreen {
     clip-path: inset(50%);
     overflow: hidden;
 }
+
+/* Archive-wide search and the passage reader share one source identifier. */
+.scope,
+.record-pages {
+    flex-wrap: wrap;
+}
+.scope {
+    margin-top: 6px;
+    gap: 0 10px;
+}
+main > .all-records {
+    margin-bottom: 6px;
+}
+#record-query {
+    margin: 18px 0 6px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+}
+#record-query .search {
+    margin-top: 0;
+}
+.plurals {
+    display: flex;
+    align-items: center;
+    min-height: 48px;
+    gap: 10px;
+    cursor: pointer;
+}
+.plurals input {
+    appearance: auto;
+    min-width: 20px;
+    min-height: 20px;
+    margin: 0;
+    accent-color: var(--blue);
+}
+.record-count {
+    padding: 16px 0 12px;
+    border-bottom: 1px solid var(--ink);
+}
+.record-count h2 {
+    font: 900 19px/1.35 Lato, sans-serif;
+    letter-spacing: 0;
+}
+.record {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+}
+.record code {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 4px;
+}
+.record-pages,
+#record-results > .link {
+    margin-top: 10px;
+}
+@media (max-width: 480px) {
+    .record {
+        display: block;
+        padding: 14px 0 4px;
+    }
+    .record button {
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+@media (max-width: 360px) {
+    #record-query {
+        grid-template-columns: 1fr;
+    }
+    .scope {
+        margin-top: 12px;
+    }
+}

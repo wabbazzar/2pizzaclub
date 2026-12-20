@@ -3,13 +3,14 @@ import { findings } from './findings.js';
 import { defaults, explore, filterSheet, preview, selected } from './explore.js';
 import { messages } from './conversations.js';
 import { research } from './research.js';
-import { read, reader } from './reader.js';
+import { leaveRecords, loadRecords, records } from './records.js';
+import { read, reader, readRecord } from './reader.js';
 
 const main = document.querySelector('main');
 const nav = document.querySelector('#sections');
 const sheet = document.querySelector('#sources');
 const sections = { home: 'Findings', people: 'People', topics: 'Topics', messages: 'Messages' };
-const parent = { all: 'home', finding: 'home', person: 'people', topic: 'topics', thread: 'messages' };
+const parent = { records: 'home', all: 'home', finding: 'home', person: 'people', topic: 'topics', thread: 'messages' };
 let ctx,
     generation = 0;
 
@@ -31,7 +32,7 @@ function save() {
 }
 function go(path, replace = false, keepInput = false) {
     const params = new URLSearchParams(path.replace(/^#/, ''));
-    if (ctx && !params.has('sources') && ctx.params.has('sources'))
+    if (ctx && !params.has('records') && !params.has('sources') && ctx.params.has('sources'))
         params.set('sources', ctx.active.join(','));
     if (replace) history.replaceState({ previous: history.state?.previous }, '', route(params));
     else {
@@ -70,7 +71,11 @@ function restore(state, context) {
     }
 }
 
-function showSource() {
+function showSource(focusAction) {
+    if (ctx.view === 'records') {
+        const record = ctx.results?.find(r => r.id === ctx.params.get('doc'));
+        return readRecord(record, Number(ctx.params.get('hit')) || 0, ctx.catalog.scans, focusAction);
+    }
     const from =
         { finding: 'finding', topic: 'topic', person: 'profile', thread: 'thread', messages: 'messages' }[
             ctx.view
@@ -82,8 +87,10 @@ function showSource() {
 function closeSource() {
     if (history.state?.source) return history.back();
     ctx.params.delete('doc');
-    history.replaceState(null, '', route(ctx.params));
+    ctx.params.delete('hit');
+    history.replaceState(history.state, '', route(ctx.params));
     reader.close();
+    if (ctx.view === 'records') restore(history.state, ctx);
 }
 
 async function render(keepInput = false) {
@@ -92,14 +99,17 @@ async function render(keepInput = false) {
         location.hash === '#findings' ? 'all' : location.hash.slice(1) || 'home'
     );
     const state = history.state;
+    if (!params.has('records') && ctx?.view === 'records') leaveRecords();
     sheet.close();
     if (!params.has('doc')) reader.close();
     // Keep the page and its focused source button intact when closing the reader.
     if (ctx?.params.has('doc') && !params.has('doc')) {
         const prior = new URLSearchParams(ctx.params);
         prior.delete('doc');
+        prior.delete('hit');
         if (route(prior) === route(params)) {
             ctx.params = params;
+            restore(state, ctx);
             return;
         }
     }
@@ -126,7 +136,7 @@ async function render(keepInput = false) {
             count: Math.max(30, Number(params.get('limit')) || 30),
         };
         const views = { home: findings, people: explore, topics: explore, messages };
-        const build = Object.hasOwn(views, section) ? views[section] : research;
+        const build = view === 'records' ? records : Object.hasOwn(views, section) ? views[section] : research;
         const html = await build(context);
         if (token !== generation) return;
         ctx = context;
@@ -155,6 +165,15 @@ async function render(keepInput = false) {
         updateDeck();
         document.title =
             (main.querySelector('h1,.slide-tag')?.textContent || 'The Epstein files') + ' · 2pizzaclub';
+        if (view === 'records' && context.query) {
+            clearTimeout(pending);
+            const results = await loadRecords(context);
+            if (token !== generation) return;
+            main.querySelector('#record-results').innerHTML = results;
+            if (state?.scroll != null) restore(state, context);
+            if (state?.toggle && state.scroll == null) main.querySelector('[data-key=forms]')?.focus();
+            if (!context.results) return;
+        }
         if (params.has('doc')) showSource();
     } catch (error) {
         if (token !== generation) return;
@@ -233,10 +252,42 @@ reader.addEventListener('cancel', (e) => {
     closeSource();
 });
 window.addEventListener('popstate', () => render());
+window.addEventListener('pagehide', () => {
+    if (ctx?.view === 'records' && !reader.open) save();
+});
+function submitRecords() {
+    const query = main.querySelector('input[type=search]').value.trim();
+    if (query) go('records&q=' + encodeURIComponent(query));
+}
+main.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' && !event.isComposing && event.target.type === 'search' &&
+        ['home', 'messages'].includes(ctx.view)) {
+        event.preventDefault();
+        submitRecords();
+    }
+});
+main.addEventListener('submit', (e) => {
+    if (e.target.id === 'record-query') {
+        e.preventDefault();
+        submitRecords();
+    }
+});
 main.addEventListener('input', (e) => {
-    if (e.target.type === 'search') change('q', e.target.value, true);
+    if (e.target.type !== 'search') return;
+    if (ctx.view === 'records') {
+        // Draft text must not label old results or trigger a search.
+        main.querySelector('#record-results').hidden = e.target.value.trim() !== ctx.query;
+    } else change('q', e.target.value, true);
 });
 main.addEventListener('change', (e) => {
+    if (e.target.dataset.key === 'forms') {
+        const params = new URLSearchParams(ctx.params);
+        params.delete('page');
+        if (e.target.checked) params.set('forms', '1');
+        else params.delete('forms');
+        history.replaceState({ previous: history.state?.previous, toggle: true }, '', route(params));
+        return render();
+    }
     if (e.target.dataset.key) change(e.target.dataset.key, e.target.value);
 });
 
@@ -262,9 +313,10 @@ document.addEventListener('click', async (event) => {
         return;
     }
     if (el.dataset.doc) {
+        el.focus({ preventScroll: true });
         save();
         ctx.params.set('doc', el.dataset.doc);
-        history.pushState({ source: true, quote: el.dataset.quote }, '', route(ctx.params));
+        history.pushState({ ...history.state, source: true, quote: el.dataset.quote }, '', route(ctx.params));
         showSource();
         return;
     }
@@ -310,8 +362,15 @@ document.addEventListener('click', async (event) => {
         case 'close':
             closeSource();
             break;
+        case 'prior-match':
+        case 'next-match': {
+            const delta = el.dataset.action === 'next-match' ? 1 : -1;
+            ctx.params.set('hit', Number(ctx.params.get('hit')) + delta);
+            history.replaceState(history.state, '', route(ctx.params));
+            return showSource(el.dataset.action);
+        }
         case 'retry-source':
-            showSource();
+            showSource(el.dataset.action);
             break;
         case 'top':
             reader.querySelector('.passage')?.remove();

@@ -124,7 +124,16 @@ export async function research({ view, detail, catalog }) {
             `<h1>About the archive</h1>
         <p class="tagline">Archive snapshot · ${esc(catalog.generated_at.slice(0, 10))}</p>
         <h2 class="section">What’s included</h2><p>Findings draw on estate documents released by House Oversight. People and Topics also cover court records and Justice Department releases under the Epstein Files Transparency Act. Financial records are off by default.</p>
-        <h2 class="section">Reading the counts</h2><p>A document can contain many mentions. A name match does not establish wrongdoing. Scans can contain text recognition errors or incorrect dates. Research tables use all sources and may cover different subsets.</p>
+        <h2 class="section">Searching all records</h2>
+        <p>The 20 December 2026 index covers 1,437,923 record IDs. A record can be a single House page, a document or a volume. The index includes 210 records with only an ID. Each ID counts once, even when a phrase appears in several transcriptions.</p>
+        <p>Record search looks for whole words in order. Capitalization, accents and punctuation can vary. The plural option includes pizzas, Rothschilds, jerkys and jerkies for the corresponding single words. Messages and Findings show separate counts from the curated guide.</p>
+        <p>Scans and transcriptions can be incomplete or incorrect. Search uses the available text and may miss words in images. A name appearing in a record does not establish wrongdoing.</p>
+        <h2 class="section">Sources and changes</h2>
+        <p>The index combines extracted text from the released records and House volumes with
+        ${external('https://huggingface.co/datasets/kabasshouse/epstein-data/tree/3ae22f4d6aa0993093e95d7e46b45ac2c780c7a0/data/documents', 'Epstein Data by kabasshouse')}
+        under ${external('https://creativecommons.org/licenses/by/4.0/', 'Creative Commons Attribution 4.0')}.
+        The records were merged by ID, indexed and compressed. Automated review masked contact details and passages with possible victim or witness identifiers. It may have missed some details or removed unrelated text.</p>
+        <h2 class="section">Reading the counts</h2><p>A document can contain many mentions. Dates may be incorrect. Research tables use all sources and may cover different subsets.</p>
         <h2 class="section">Checking a passage</h2><p>Document IDs identify released records. Some excerpts end before the full document does. Original scans are linked when available. A quotation in a forwarded report may describe an earlier source.</p>
         ${link('crossrefs', 'Browse cross-references ' + icon('arrow'))}`
         );

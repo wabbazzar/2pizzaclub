@@ -1,6 +1,8 @@
 import {
+    allRecords,
     back,
     batch,
+    button,
     contains,
     date,
     esc,
@@ -35,7 +37,8 @@ function emailThreads(threads, query, count) {
         )
     );
     return (
-        `<p class="tagline" role="status">${matches.length} email ${matches.length === 1 ? 'thread' : 'threads'}</p>` +
+        row(`<span class="meta" role="status">${matches.length} email ${matches.length === 1 ? 'thread' : 'threads'}</span>`,
+            allRecords(query), 'scope') +
         batch(
             matches,
             count,
@@ -49,7 +52,8 @@ function emailThreads(threads, query, count) {
                 <strong>${highlight(m.subject, query)}</strong>${source(m.id, query)}</article>`
                 )
                 .join('')}
-        </details>`
+        </details>`,
+            button('clear', 'Clear filters')
         )
     );
 }
@@ -88,7 +92,7 @@ export async function messages({ params, query, count }) {
         (m) => (!sender || sender === m.sender) && contains([m.text, m.note, m.doc_id].join(' '), query)
     );
     html += row(
-        `<span role="status">${hint(number(rows.length) + (rows.length === 1 ? ' match' : ' matches'))}</span>`,
+        `<span class="meta" role="status">${hint(number(rows.length) + (rows.length === 1 ? ' match' : ' matches'))} in iMessages</span>`,
         select(
             'sender',
             'Filter by sender',
@@ -100,6 +104,7 @@ export async function messages({ params, query, count }) {
             sender
         )
     );
+    html += allRecords(query);
     html += '<p class="minor">The other sender’s address is redacted.</p>';
     return (
         html +
@@ -117,6 +122,6 @@ export async function messages({ params, query, count }) {
                       )
                     : '') + message(m, query)
             );
-        })
+        }, button('clear', 'Clear filters'))
     );
 }

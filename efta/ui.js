@@ -66,6 +66,9 @@ export const item = (path, name, sub = '') =>
     );
 export const search = (text, query) =>
     `<div class="search">${icon('search')}<input type="search" aria-label="${esc(text)}" placeholder="${esc(text)}" autocomplete="off" value="${esc(query)}"></div>`;
+export const allRecords = (query) => query
+    ? link('records&' + field('q', query), 'Search all records ' + icon('arrow'), 'link all-records')
+    : '';
 export const empty = (text = 'No matches') =>
     `<p class="empty" role="status">${esc(text)}</p>${button('clear', 'Clear filters')}`;
 export const contains = (value, query) =>
@@ -108,8 +111,8 @@ export function select(key, title, options, selected) {
         .join('')}</select>${icon('down')}</label>`;
 }
 
-export function batch(rows, count, render) {
-    if (!rows.length) return empty();
+export function batch(rows, count, render, noResults = empty()) {
+    if (!rows.length) return noResults;
     return (
         rows.slice(0, count).map(render).join('') +
         (rows.length > count

@@ -1,4 +1,5 @@
 import {
+    allRecords,
     back,
     batch,
     contains,
@@ -38,7 +39,8 @@ async function results({ query, catalog, count }, rows) {
             ? '<h2 class="section">' + name + ' · ' + items.length + '</h2>' + batch(items, count, render)
             : '';
     const total = people.length + topics.length + findings.length + ids.length;
-    return `<p role="status" class="tagline">${total ? total + (total === 1 ? ' result' : ' results') : 'No matches'}</p>
+    const status = total + (total === 1 ? ' result' : ' results') + ' in this guide';
+    return `${row('<span role="status" class="meta">' + status + '</span>', allRecords(query), 'scope')}
         <div class="sheet">${section('People', people, (p) => item(field('person', p.name), p.name))}
         ${section('Topics', topics, (p) => item(field('topic', p.name), p.name))}</div>
         ${section('Findings', findings, entry)}
