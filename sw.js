@@ -63,6 +63,8 @@ self.addEventListener('fetch', (event) => {
     if (req.headers.has('range')) return;
     const url = new URL(req.url);
     if (url.origin !== self.location.origin) return;
+    // A new search must recheck the release pointer, including during rollback.
+    if (url.pathname === '/efta/search-manifest.json') return;
     if (BYPASS_EXT.test(url.pathname)) return;
 
     // Navigations are network-first: stale-while-revalidate here left every
