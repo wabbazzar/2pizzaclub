@@ -1,0 +1,9 @@
+name: harbor
+exclude:
+  - harbor.svg
+  - paint.py
+  - export.py
+  - README.md
+logs:
+  file: build/rive.log
+  problems: build/problems.log

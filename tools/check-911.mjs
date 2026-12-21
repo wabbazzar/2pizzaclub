@@ -36,6 +36,14 @@ for (const e of events) {
     assert.deepEqual(s, read('sources/evidence/' + file).sources[e.source], e.id);
     assert.match(s.url, /^https?:\/\//);
     assert.equal(s.url, e.url, 'Check source order or URL for ' + e.id);
+    if (e.why) {
+        assert(e.why.text.trim());
+        const extra = r.sources[e.why.source];
+        assert(extra.label && extra.type !== 'reel' && extra.type !== 'capture');
+        assert.match(extra.url, /^https?:\/\//);
+        assert.equal(extra.url, e.why.url);
+        assert.deepEqual(extra, read('sources/evidence/' + file).sources[e.why.source]);
+    }
     if (s.clip) assert(existsSync(path('sources/' + s.clip)), e.id);
 }
 assert.equal(through('2004-02'), '2004-02-29');

@@ -1,4 +1,6 @@
-import { selectEvents, periodOf } from './chronology.mjs';
+import { selectEvents, periodOf } from './chronology.mjs?v=3';
+
+import { browse, selectEvent } from './harbor.js';
 
 const byId = id => document.getElementById(id);
 const controls = ['query', 'track', 'order', 'until'].map(byId);
@@ -31,7 +33,18 @@ function stamp(label, date) {
     return node;
 }
 
-function eventRow(e) {
+function whySection(e) {
+    const context = element('section', '', 'why');
+    const reference = element('a', e.why.label + ' ↗');
+    reference.href = e.why.url;
+    reference.target = '_blank';
+    reference.rel = 'noopener noreferrer';
+    context.append(element('small', 'Editor’s note · ' + e.title, 'topic'),
+        element('h3', 'Why this is here'), element('p', e.why.text), reference);
+    return context;
+}
+
+function eventRow(e, until) {
     const item = element('details');
     item.dataset.record = e.record;
     item.id = e.id;
@@ -41,6 +54,8 @@ function eventRow(e) {
     summary.append(stamp('Event', e.date), event, stamp('Source', e.published));
 
     const box = element('div', '', 'source');
+    // Supplementary context has no publication date.
+    if (e.why && !until) box.append(whySection(e));
     const link = element('a', e.citation.label + ' ↗');
     link.href = e.url;
     link.target = '_blank';
@@ -67,7 +82,9 @@ function eventRow(e) {
 function openEvent() {
     const item = byId(location.hash.slice(1));
     if (item?.matches("details[data-record]") && rows.contains(item)) {
+        selectEvent(item.id);
         item.open = true;
+        item.querySelector('summary').focus({preventScroll:true});
         item.scrollIntoView();
     }
 }
@@ -97,9 +114,10 @@ function render() {
             : e.date === '2001-09-11' ? 'September 11 · time unspecified' : groups[periodOf(e.date)];
         if (group !== lastGroup) fragment.append(element('h2', group));
         lastGroup = group;
-        fragment.append(eventRow(e));
+        fragment.append(eventRow(e, state.until));
     }
     rows.replaceChildren(fragment);
+    browse(selected, state.order, displayDate);
 }
 
 function setFilters(params) {
@@ -123,6 +141,11 @@ async function start() {
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);
+        if (e.why) {
+            const context = bundle.records[e.record + '.json'].sources[e.why.source];
+            if (!context || ['capture', 'reel'].includes(context.type) || context.url !== e.why.url) throw Error(e.id);
+            e.why.label = context.label;
+        }
         return { ...e, citation };
     });
     for (const track of [...new Set(events.map(e => e.track))].sort()) {
@@ -130,7 +153,7 @@ async function start() {
     }
     // Only a private Tailscale preview has an inference endpoint.
     if (location.hostname.endsWith('.ts.net') && location.protocol === 'https:') {
-        import('./assistant.js').then(({setup}) => setup(events, (ids, filters) => {
+        import('./assistant.js?v=3').then(({setup}) => setup(events, whySection, (ids, filters) => {
             filters.set('records', ids.join(','));
             setFilters(filters);
             rows.querySelector('summary')?.focus();
@@ -151,6 +174,9 @@ async function start() {
         byId('query').focus();
     };
     window.addEventListener('hashchange', openEvent);
+    byId('jump').onclick = () => {
+        if (byId('jump').hash === location.hash) openEvent();
+    };
     if (hash) {
         history.replaceState(null, '', location.pathname + location.search + hash);
         openEvent();

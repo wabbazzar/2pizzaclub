@@ -6,11 +6,12 @@ function showPassage(passage) {
     const article = document.createElement('article');
     const body = document.createElement(passage.quote ? 'blockquote' : 'p');
     body.textContent = passage.text;
-    article.append(body);
+    const kind = document.createElement('h3');
+    kind.textContent = passage.quote ? 'Source quotation' : 'Editorial account';
+    article.append(kind, body);
     const sources = document.createElement('details');
     const label = document.createElement('summary');
-    label.textContent = (passage.quote ? 'Quotation' : 'Editorial account') +
-        (passage.sources.length === 1 ? ' · 1 source' : ' · ' + passage.sources.length + ' sources');
+    label.textContent = passage.sources.length === 1 ? '1 source' : passage.sources.length + ' sources';
     sources.append(label);
     for (const source of passage.sources) {
         const link = document.createElement('a');
@@ -27,7 +28,7 @@ function showPassage(passage) {
     return article;
 }
 
-export function setup(events, filter) {
+export function setup(events, whySection, filter) {
     const form = get('assistant');
     const input = get('question');
     const scope = get('scope');
@@ -51,7 +52,7 @@ export function setup(events, filter) {
         reset();
         get('scope-note').textContent = scope.value === 'visible'
             ? 'The local model searches only events matching the filters below.'
-            : 'A local model selects cited passages from the editorial archive, across all dates.';
+            : 'Searches all editorial records across all dates.';
     };
     input.oninput = reset;
     clear.onclick = () => {
@@ -86,6 +87,15 @@ export function setup(events, filter) {
             passages.replaceChildren(...result.map(showPassage));
             const ids = [...new Set(result.map(p => p.record))].filter(id =>
                 events.some(event => event.record === id));
+            // The editor's note belongs to a particular event, even when
+            // several events share an evidence record.
+            const notes = events.filter(event => event.why && ids.includes(event.record)
+                && (!request.events || (request.events.includes(event.id) && !filters.get('until'))));
+            if (/\b(why|significan(?:ce|t)|relevan(?:ce|t)|matter|important)\b/i.test(question)) {
+                passages.prepend(...notes.map(whySection));
+            } else {
+                passages.append(...notes.map(whySection));
+            }
             show.hidden = !ids.length;
             show.onclick = () => filter(ids, filters);
             clear.hidden = false;

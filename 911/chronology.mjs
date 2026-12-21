@@ -28,7 +28,7 @@ export function selectEvents(events, { period, track, query, order, until, recor
         if (track && track !== e.track) return false;
         if (until && (!e.published || through(e.published) > until)) return false;
         const text = [e.title, e.text, e.track, e.date, e.published, e.citation?.label,
-            e.citation?.quote].join(' ').toLowerCase();
+            e.citation?.quote, ...(!until && e.why ? [e.why.text, e.why.label] : [])].join(' ').toLowerCase();
         return words.every(word => text.includes(word));
     }).sort((a, b) => key(a[by]).localeCompare(key(b[by])));
 }

@@ -10,6 +10,7 @@ The timeline and the research assistant are two ways to read the same evidence. 
 - Separate event time from the date of each account, release or correction. Preserve uncertainty and precision. A later recollection belongs to its speaker. Distinguish an observation, an interpretation and a finding. Shared dates, associations and nationality alone establish no intent or coordination.
 - When sources disagree, compare them side by side. Retain material disagreements with attribution. Correct editorial errors at the source. Log discarded details, the reason and what new evidence would reopen them in the research backlog. Check that log before revisiting a lead.
 - Keep reader copy and retrieval grounded in cited evidence. Report gaps explicitly. Keep unreviewed leads separate from answers. Link related events through evidence, preserve source dates in filtered views and rebuild both search artifacts after record edits. Test a supported question and a missing one. Reserve model training until independent evaluation shows a need.
+- Write “Why this is here” in plain, conversational language. Start with the question that brought the event into the archive and say what the cited account describes. Avoid contrast formulas and lists of what the event isn’t.
 - For September 11 work, consult `tools/september-research.md` and `911/events.json` before adding material. Keep this section synchronized in AGENTS.md and CLAUDE.md.
 
 ## Repository layout

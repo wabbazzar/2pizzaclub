@@ -39,10 +39,31 @@ try {
         await page.goto(base.href);
         await checkRows(events);
         await fits();
+        const harbor = page.locator('#harbor svg');
+        await harbor.waitFor();
+        assert(await harbor.evaluate(svg => svg.animationsPaused()), 'Respect reduced motion');
+        await page.click('#motion');
+        const ferryX = () => page.locator('#Ferry').evaluate(g => g.transform.animVal.getItem(0).matrix.e);
+        const start = await ferryX();
+        await page.waitForFunction(x => document.querySelector('#Ferry').transform.animVal.getItem(0).matrix.e > x + 2, start);
+        await page.click('#next');
+        assert.equal(await page.locator('#jump').getAttribute('href'), '#north-tower-studio');
+        await page.locator('#position').press('End');
+        await page.waitForFunction(() => document.querySelector('#orbit').getBoundingClientRect().width > 0 &&
+            new DOMMatrix(getComputedStyle(document.querySelector('#orbit')).transform).e > 140);
+        await page.click('#motion');
+        assert(await harbor.evaluate(svg => svg.animationsPaused()));
+        await page.locator('#position').press('Home');
+        await page.locator('#position').press('ArrowRight');
+        await page.locator('#position').press('Enter');
+        await page.locator('#north-tower-studio[open] .why a[href*="spikeartmagazine.com"]').waitFor();
+        await fits();
         assert(await page.locator('#status').getAttribute('aria-live'));
         assert.equal(await page.locator('#order').inputValue(), 'event');
         await page.click('#period button[value="day"]');
         await checkRows(events.filter(e => e.date.startsWith('2001-09-11')));
+        assert.equal(await page.locator('#jump').getAttribute('href'), '#flight-11-departure');
+        assert.equal(await page.locator('#position').getAttribute('max'), String(await rows.count()));
         await page.click('#period button[value=""]');
         await page.selectOption('#track', { label: zim[0].track });
         await checkRows(events.filter(e => e.track === zim[0].track));
@@ -61,6 +82,7 @@ try {
         await checkRows(zim);
         await page.fill('#query', 'nonexistent-xqz-45872');
         await checkRows([]);
+        assert(await page.locator('#explore').isHidden());
         assert((await page.locator('#status').innerText()).trim());
         await page.click('#reset');
         await checkRows(events);
@@ -93,9 +115,10 @@ try {
         await page.goto(base.href);
         await page.locator('#status').filter({ hasText: /could not load/i }).waitFor();
         await checkRows([]);
+        assert(await page.locator('#explore').isHidden());
         await fits();
         assert.deepEqual(errors, []);
-        console.log(width + '×' + height, events.length + ' events, filters, reload, keyboard, clip and failure passed');
+        console.log(width + '×' + height, events.length + ' events, harbor, scrubber, filters, reload, keyboard, clip and failure passed');
         await page.close();
     }
 } finally {

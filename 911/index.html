@@ -5,37 +5,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>September 11, 2001 · Timeline · 2pizzaclub</title>
     <link rel="icon" href="../favicon-32.png">
-    <link rel="stylesheet" href="timeline.css?v=2">
-    <script type="module" src="timeline.js?v=2"></script>
+    <link rel="stylesheet" href="timeline.css?v=3">
+    <script type="module" src="timeline.js?v=3"></script>
 </head>
 <body>
 <header>
-    <div class="wrap">
-        <nav><a href="../#y2001-attack"><img src="../icon-192.png" alt="" width="38" height="38">2pizzaclub</a>
-            <a href="../#y2001-attack">← Main timeline</a></nav>
-        <div class="heading">
-            <h1>September 11<span>, 2001</span></h1>
-            <p>A chronology of the attacks, the years before and the investigations that followed.</p>
+    <div id="scene">
+        <div id="harbor" aria-hidden="true"></div>
+        <div class="wrap">
+            <nav>
+                <a href="../#y2001-attack"><img src="../icon-192.png" alt="" width="38" height="38">2pizzaclub</a>
+                <a href="../#y2001-attack">← Main timeline</a>
+                <button id="motion" type="button" hidden>Pause</button>
+            </nav>
+            <div class="heading">
+                <h1>September 11<span>, 2001</span></h1>
+                <p>A chronology of the attacks, the years before and the investigations that followed.</p>
+            </div>
         </div>
-        <svg viewBox="0 0 365 190" aria-hidden="true">
-            <defs>
-                <pattern id="ribs" width="5" height="10" patternUnits="userSpaceOnUse">
-                    <rect width="5" height="10" fill="#1b3fb5"/><path d="M1 0v10" stroke="#fff8e7"/>
-                </pattern>
-                <pattern id="windows" width="7" height="8" patternUnits="userSpaceOnUse">
-                    <rect width="7" height="8" fill="#1b3fb5"/><path d="M3 2v3" stroke="#fff8e7" stroke-width="2"/>
-                </pattern>
-            </defs>
-            <circle cx="243" cy="102" r="78" fill="#ffd93d"/>
-            <g stroke="#fff8e7" stroke-width="2" fill="#1b3fb5" stroke-linejoin="round">
-                <path d="M115 62V42m-7 25V56h14v11M85 182V99h9V75h10V63h23v12h10v24h6v86M200 43V3m-3 41V26h6v18"/>
-                <path fill="url(#ribs)" d="M179 183V42h41v141M238 183V52h40v131"/>
-                <path d="M179 42l-12 8v130h12zM238 52l-10 7v123h10z"/>
-                <path d="M179 77h41m-41 5h41m-41 40h41m-41 5h41M238 87h40m-40 5h40m-40 39h40m-40 5h40"/>
-                <path fill="url(#windows)" d="M25 184v-22h17v-26h22v12h16v-34h19v42h21v-26h14v-24l15-14 15 14v78zm252 0v-65h10v-11h5v-8h7v8h5v11h9v33h12v-20h15v32h12v20z"/>
-                <path d="M1 184h363m-315 5h281M56 86h14m-7-7v14m81-66h10m-5-5v10m174 49h18m-9-9v18"/>
-            </g>
-        </svg>
+    </div>
+    <div class="wrap" id="explore" hidden>
+        <button type="button" id="prev" aria-label="Previous event">←</button>
+        <input type="range" id="position" aria-label="Browse events" min="1" value="1">
+        <button type="button" id="next" aria-label="Next event">→</button>
+        <a id="jump"><small id="when"></small><strong id="current"></strong></a>
     </div>
 </header>
 <main class="wrap">
@@ -51,7 +44,12 @@
             <input id="question" type="text" required maxlength="500" placeholder="When did Zim move?" aria-describedby="scope-note">
             <button id="ask" type="submit">Ask</button>
         </div>
-        <p id="scope-note">A local model selects cited passages from the editorial archive, across all dates.</p>
+        <p id="scope-note">Searches all editorial records across all dates.</p>
+        <details id="engine">
+            <summary>How the archive answers</summary>
+            <p><b>All records</b> searches for the words in your question first. If that finds nothing, MiniLM looks for sentences with similar meaning. <b>Visible events</b> limits the search to the timeline entries that match your filters.</p>
+            <p>Gemma runs locally and picks up to three passage numbers. The page displays the saved text for each pick. An <b>editorial account</b> is our summary. A <b>source quotation</b> gives the source’s own words. Open the links below a passage to check the context.</p>
+        </details>
         <p id="reply-status" role="status" aria-live="polite"></p>
         <div id="passages"></div>
         <div class="actions">

@@ -26,8 +26,7 @@ try {
         const status = page.locator('#reply-status');
         const passages = page.locator('#passages article:visible');
         const answer = passages.filter({ hasText: /two weeks/i }).first();
-        const question = 'When did Zim move?';
-        const submit = async () => {
+        const submit = async (question = 'When did Zim move?') => {
             await page.fill('#question', question);
             const [response] = await Promise.all([
                 page.waitForResponse(r => r.url() === endpoint && r.request().method() === 'POST',
@@ -43,15 +42,33 @@ try {
         await page.locator('details[data-record]').first().waitFor();
         assert(await status.getAttribute('aria-live'));
         await fits();
+        await page.click('#engine summary');
+        assert.match(await page.locator('#engine').innerText(), /MiniLM/);
+        await fits();
+        await page.click('#engine summary');
         await page.selectOption('#scope', 'archive');
         await fits();
         if (process.env.PREVIEW_SHOTS) {
             await page.screenshot({ path: join(process.env.PREVIEW_SHOTS, 'start-' + width + '.png') });
         }
+        if (width === 390) {
+            const event = page.locator('#north-tower-studio');
+            const title = await event.locator('.title').textContent();
+            const text = await event.locator('.event').evaluate(el => el.lastChild.textContent);
+            const response = await submit('what is the significance of this event: ' + title + ' ' + text);
+            assert.equal(response.status(), 200);
+            const note = page.locator('#passages > .why:first-child');
+            await note.waitFor();
+            assert.equal(await note.locator('p').textContent(), await event.locator('.why p').textContent());
+            assert.equal(await note.locator('a').getAttribute('href'), await event.locator('.why a').getAttribute('href'));
+            await fits();
+            await page.click('#clear-answer');
+        }
         const real = await submit();
         assert.equal(real.status(), 200);
         assert.equal(real.request().postDataJSON().events, undefined);
         await answer.waitFor();
+        assert.match(await answer.locator('h3').innerText(), /^(Editorial account|Source quotation)$/);
         const links = await answer.locator('a').evaluateAll(items => items.map(a => a.href));
         assert(links.some(href => /(^|\.)vedp\.org$/.test(new URL(href).hostname)),
             'Missing Virginia citation on the timing passage');
@@ -93,6 +110,7 @@ try {
         assert.equal(await passages.count(), 0);
         await scoped(200);
         await answer.waitFor();
+        assert.match(await answer.locator('h3').innerText(), /^(Editorial account|Source quotation)$/);
         await fits();
         assert.deepEqual(errors, []);
         console.log(width + '×' + height, 'live answer 200, Virginia citation, two Zim events, scoped empty, 503 and retry passed');
