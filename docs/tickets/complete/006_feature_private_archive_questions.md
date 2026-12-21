@@ -1,6 +1,6 @@
 # 006 — Ask the archive in the private timeline preview
 
-- **Status:** Ready
+- **Status:** Complete
 - **Priority:** High
 - **Type:** feature
 - **Created:** 2026-12-21
@@ -33,8 +33,8 @@ The orchestrator integrates, personally repeats gates and owns commits. Both del
 > command, read the real file, curl the real port, and report exact output
 > (exit codes, JSONL lines, HTTP codes), not adjectives.
 
-1. [ ] Serve only bounded same-origin questions on loopback 8744. Delegation: subagent for tools/agent_server.py and tools/test_agent_server.py. Use Python stdlib, selected passages and reviewed records. Test malformed input, origin, limits, missing evidence and source projection with `python3 -B tools/test_agent_server.py` and `python3 -B tools/test_archive.py` (11 tests at baseline).
-2. [ ] Integrate the form and test both scopes, cited result, filter link, empty result and failure in 911/. Delegation: subagent for tools/agent-smoke.mjs. Verify every changed JS with `node --check`. Use `node tools/agent-smoke.mjs "$BASE"` on the private origin and inspect screenshots at 390×844 and 1280×900. Repeat phase 1. Run `node tools/check-911.mjs`, local `node tools/911-smoke.mjs http://127.0.0.1:8752` against a temporary static server and stop it. Confirm the launched browsers closed with ps.
+1. [x] Serve only bounded same-origin questions on loopback 8744. Delegation: subagent for tools/agent_server.py and tools/test_agent_server.py. Use Python stdlib, selected passages and reviewed records. Test malformed input, origin, limits, missing evidence and source projection with `python3 -B tools/test_agent_server.py` and `python3 -B tools/test_archive.py` (11 tests at baseline).
+2. [x] Integrate the form and test both scopes, cited result, filter link, empty result and failure in 911/. Delegation: subagent for tools/agent-smoke.mjs. Verify every changed JS with `node --check`. Use `node tools/agent-smoke.mjs "$BASE"` on the private origin and inspect screenshots at 390×844 and 1280×900. Repeat phase 1. Run `node tools/check-911.mjs`, local `node tools/911-smoke.mjs http://127.0.0.1:8752` against a temporary static server and stop it. Confirm the launched browsers closed with ps.
 
 ## Service gates and rollback
 
@@ -44,3 +44,6 @@ Use the active systemd user manager. Install the new preview service only, run `
 
 1. Plan — build and gate the fixed private API. Builder: subagent (1 agent).
    The loopback suite passed 7 tests with a stub selector, including unknown paths, origin, body and scope constraints, response projection, busy and upstream errors. All 11 archive tests passed.
+2. Plan — bec4d37 passed. Integrate and exercise the preview over Tailscale. Builder: subagent (1 agent) for end-to-end browser tests, orchestrator for UI and private service activation.
+   The user service is enabled and active. The tailnet-only host returned 200 for the page, two screenshot links and the question endpoint. Missing Origin returned 403 and /ask/api/chat returned 404. The previous loopback link is superseded. The private export includes the current 911 assets, separate from the repository.
+   Real Gemma answers in Chromium at 390×844 and 1280×900 cited Virginia and linked to both Zim entries. Scoped requests used only those two event IDs. Empty, 503 and retry states were simulated. A separate live request with the two witness IDs returned both accounts. The unanswerable NORAD query returned no passages. Scoped filters persist when following results. Removed a stray mobile rule on citation headings and limited answer line width. Both static viewport tests, 7 API tests, 11 archive tests and the 34-event validation passed. Demo remains running. No public deploy or external notification.

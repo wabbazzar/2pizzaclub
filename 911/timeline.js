@@ -128,6 +128,18 @@ async function start() {
     for (const track of [...new Set(events.map(e => e.track))].sort()) {
         byId('track').add(new Option(track, track));
     }
+    // Only a private Tailscale preview has an inference endpoint.
+    if (location.hostname.endsWith('.ts.net') && location.protocol === 'https:') {
+        import('./assistant.js').then(({setup}) => setup(events, (ids, filters) => {
+            filters.set('records', ids.join(','));
+            setFilters(filters);
+            rows.querySelector('summary')?.focus();
+        })).catch(() => {
+            byId('reply-status').textContent = 'The assistant could not load. Reload to try again.';
+            byId('assistant').hidden = false;
+            byId('ask').disabled = true;
+        });
+    }
     const hash = location.hash;
     setFilters(new URLSearchParams(location.search));
     byId('filters').hidden = byId('guide').hidden = false;

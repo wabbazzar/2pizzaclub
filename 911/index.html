@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>September 11, 2001 · Timeline · 2pizzaclub</title>
     <link rel="icon" href="../favicon-32.png">
-    <link rel="stylesheet" href="timeline.css">
-    <script type="module" src="timeline.js"></script>
+    <link rel="stylesheet" href="timeline.css?v=2">
+    <script type="module" src="timeline.js?v=2"></script>
 </head>
 <body>
 <header>
@@ -39,6 +39,26 @@
     </div>
 </header>
 <main class="wrap">
+    <form id="assistant" hidden autocomplete="off">
+        <div class="ask-heading">
+            <label for="question">Ask the archive</label>
+            <select id="scope" aria-label="Evidence to search">
+                <option value="archive">All records</option>
+                <option value="visible">Visible events</option>
+            </select>
+        </div>
+        <div class="ask-line">
+            <input id="question" type="text" required maxlength="500" placeholder="When did Zim move?" aria-describedby="scope-note">
+            <button id="ask" type="submit">Ask</button>
+        </div>
+        <p id="scope-note">A local model selects cited passages from the editorial archive, across all dates.</p>
+        <p id="reply-status" role="status" aria-live="polite"></p>
+        <div id="passages"></div>
+        <div class="actions">
+            <button type="button" id="show-events" hidden>Show related events ↓</button>
+            <button type="button" id="clear-answer" hidden>Clear answer</button>
+        </div>
+    </form>
     <form id="filters" hidden>
         <div id="period" role="group" aria-label="Event period">
             <button type="button" value="">All events</button>

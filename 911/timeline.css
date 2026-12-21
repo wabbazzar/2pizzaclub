@@ -81,3 +81,33 @@ footer { padding:2rem 0 4rem }
     h2 { margin-top:1.35rem }
     .title { font-size:1.3rem }
 }
+
+/* The question and its sources stay together above the event controls. */
+#assistant { margin:1.25rem 0; background:white; padding:1rem 1.25rem; border:2px solid var(--blue); border-radius:6px; box-shadow:4px 4px var(--yellow) }
+#assistant:not([hidden]) + #filters { margin-top:1.25rem }
+.ask-heading, .ask-line, .actions { display:flex; align-items:center; gap:.6rem }
+.ask-heading { justify-content:space-between }
+.ask-heading label { font: bold 1.6rem var(--serif) }
+#scope { width:auto; max-width:49%; margin:0; height:2.5rem; font-size:.95rem; color:var(--blue); border-color:var(--blue) }
+.ask-line { margin-top:.65rem }
+#question { margin:0; flex:1 }
+#ask, #show-events { background:var(--blue); color:white; border:none; border-radius:4px; padding:0 1.4rem; min-height:2.8rem }
+#ask:disabled { opacity:.6; cursor:progress }
+#scope-note { margin:.55rem 0 0; font-size:.88rem }
+#reply-status { margin:1rem 0 0; font-weight:bold }
+#reply-status:empty { display:none }
+#passages { overflow-wrap:anywhere }
+#passages article { max-width:51rem; margin:1rem 0; border-left:3px solid var(--yellow); padding-left:1rem }
+#passages p, #passages blockquote { margin:0 0 .3rem }
+#passages details { border:none; font-size:.9rem }
+#passages summary { display:block; border:none; color:var(--blue); font-weight:bold; padding:.35rem 0 }
+#passages summary::after { font-size:1rem; margin-left:.6rem }
+#passages a { display:block; font-weight:normal; margin:.25rem 0 }
+#clear-answer { background:none; border:none; color:var(--blue); text-decoration:underline; padding:.5rem }
+@media(max-width:620px) {
+    #assistant { padding:.75rem }
+    .ask-heading label { font-size:1.22rem }
+    #ask, #show-events { padding:0 .9rem }
+    #show-events, #clear-answer { font-size:.88rem }
+    .actions { flex-wrap:wrap }
+}
