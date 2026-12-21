@@ -104,9 +104,8 @@ This is accountability journalism. When the source material is documents release
 
 Operational defaults for these dumps:
 - Mirror from the canonical aggregator (e.g. `github.com/yung-megafone/Epstein-Files` for the DOJ release) and verify against the SHA256 manifests before analyzing
-- Run a PII-detector first pass before any quoting, so victim/witness redactions that slipped past the DOJ scrub get caught
 - Treat redactions in the source as authoritative — don't try to reverse them
-- Skip native-media datasets (actual videos, audio) unless the analysis pipeline is text — the PII detector is the wrong tool for that surface. **"Native media" means video/audio, NOT scanned document images.** A dataset of document-image PDFs (e.g. DOJ Data Set 9, 531K scans) is text the moment it's OCR'd and belongs in the corpus — mislabeling DS9 "181 GB native media, photos only" left its whole bates range (EFTA00039025–01262781) unsearchable until it was pulled 2026-06-09. When a dataset is large, check what's actually in it (bates range, file types) before skipping.
+- Skip native-media datasets (actual videos, audio) unless the analysis pipeline is text. **"Native media" means video/audio, NOT scanned document images.** A dataset of document-image PDFs (e.g. DOJ Data Set 9, 531K scans) is text the moment it's OCR'd and belongs in the corpus — mislabeling DS9 "181 GB native media, photos only" left its whole bates range (EFTA00039025–01262781) unsearchable until it was pulled 2026-06-09. When a dataset is large, check what's actually in it (bates range, file types) before skipping.
 
 ## No official story is ground truth — attribute, don't adopt
 

@@ -21,7 +21,7 @@ umask 077
 export AWS_DEFAULT_REGION=us-east-1
 : "${AWS_PROFILE:?select the deployment profile}" "${ACCOUNT:?set the expected account ID}"
 test "$(aws sts get-caller-identity --query Account --output text)" = "$ACCOUNT"
-OUT=/tmp/efta-004/v3
+OUT=/tmp/efta-raw-20261220-v4
 STATE="$HOME/data/epstein-files/work/efta-004/aws.json"
 mkdir -p "$OUT" "$(dirname "$STATE")"
 archive_aws() { uv run --offline --no-project --with boto3==1.45.5 python -B "$@"; }
@@ -50,7 +50,7 @@ Require S3 403, two 206 replies with `Content-Range: bytes 2-5/16`, body `2345`,
 
 ## Publish a reviewed release
 
-Verify both transcription variants, the PII report, source redactions, round trip and local browser checks before publication. Public packs can be reconstructed even before a pointer is deployed.
+Verify the snapshot checksum, exact text of both extractions, posting lists and local browser results before publication. Public packs can be reconstructed even before a pointer is deployed.
 
 ```sh
 archive_aws "$A/publish.py" "$STATE" "$OUT/release" --account "$ACCOUNT" --reviewed

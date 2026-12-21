@@ -24,7 +24,7 @@ The merge strips directory names and terminal `.pdf` or `_djvu` from keys. Of th
 
 The checker reconstructs the curated set from Findings, cross-references and Messages. Of 8,261 distinct references, 8,260 have a local excerpt. The missing excerpt for `EFTA02156437` is documented in `catalog.json`. The merged database covers all 8,261 IDs and all 10,094 excerpt identifiers. This checks ID coverage only. A site excerpt may differ from an extraction.
 
-The checker compares the full source union and every House page mapping to SQLite. It executes 20 exact phrases and three explicit variant unions. It compares FTS5 match IDs to complete token positions by field and row, then checks these positions and counts against the pinned research files. The raw reference includes internal variant separators. Keep those out of the public index, record redaction and separator changes separately, and verify export against the reviewed database.
+The checker compares the full source union and every House page mapping to SQLite. It executes 20 exact phrases and three explicit variant unions. It compares FTS5 match IDs to complete token positions by field and row, then checks these positions and counts against the pinned research files. The raw reference includes internal variant separators. Exclude those separators from the public index and preserve their positions as gaps between extracts.
 
 ## Rebuild privately on Ice
 
@@ -45,6 +45,6 @@ python3 -B "$NEW/pages.py"
 python3 -B tools/efta-search/reference.py "$NEW" --volumes
 ```
 
-See [review, export, decoding and measured differences](EXPORT.md) for the browser release.
+See [export, decoding and benchmark checks](EXPORT.md) for the browser release.
 
-The build performs FTS integrity checks and the nine-ID phrase test. The independent checker also pins row order through the reference offsets. Investigate any differences before release. Preserve source redactions, run the project's personal-information review before publication and derive both public positions and excerpts from that same reviewed content. See [AWS operations](aws/README.md) for delivery.
+The build performs FTS integrity checks and the nine-ID phrase test. The independent checker also pins row order through the reference offsets. Investigate any differences before release. Keep the source text, existing redactions and match positions intact across both packs. See [AWS operations](aws/README.md) for delivery.

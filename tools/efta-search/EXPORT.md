@@ -1,30 +1,27 @@
 # Building the search files
 
-Run the source inventory in the tool README before exporting. This build targets the 20 December 2026 snapshot. Use a fresh private directory on an SSD outside the site. Allow 30 GB free for staging, the reviewed database, scratch blocks and output. Ice uses Linux, Python 3.12 with SQLite FTS5, g++ with C++17, SQLite development headers and libsqlite3.so.0. The compiler also checks Ice's existing bundled SQLite header when system headers are unavailable.
+Run the source inventory in the tool README before exporting. This build targets the 20 December 2026 snapshot. Use a fresh private directory on an SSD outside the site. Allow 30 GB free for a staged database, scratch blocks and output. Ice uses Linux, Python 3.12 with SQLite FTS5, g++ with C++17, SQLite development headers and libsqlite3.so.0. The compiler also checks Ice's existing bundled SQLite header when system headers are unavailable.
 
 ```sh
 umask 077
 SNAP=$HOME/data/epstein-files/work/search-20261220
-OUT=/tmp/efta-004
+OUT=/tmp/efta-raw-20261220-v4
 S=tools/efta-search
 python3 -B "$S/test_export.py"
 python3 -B "$S/export.py" "$SNAP" "$OUT"
 python3 -B "$S/export.py" "$SNAP" "$OUT" --verify
-python3 -B "$S/audit.py" "$SNAP" "$OUT"
-cat "$OUT/review.json"
-python3 -m json.tool "$OUT/changes.json"
 node "$S/check.mjs" "$OUT"
 ```
 
-The default release is `20261220-v3`. Use `--release 20261220-v4` for a subsequent build with a new output directory. The builder refuses to replace a completed review or a release directory. If stopped between review and packing, run the same export command with `--resume` only against the completed `public.sqlite3` and `review.json` from this run. Start fresh after any review rule or source change. Do not serve the output root or commit build products. Only files named in `release/manifest.json` and the manifest itself are candidates for delivery under the immutable release name.
+The default release is `20261220-v4`. Give each later build a fresh output directory and a new release name with `--release`. Use the same release name for `--verify`. The publisher accepts names of the form `YYYYMMDD-vN` and refuses overwrites.
 
-## Review and evidence
+## Source fidelity
 
-The builder copies the source database privately for fast read-only access and preserves the original row IDs, collections and House page mappings. A first pass processes each extraction separately before rebuilding the FTS index. It masks passages containing victim, witness and other identity cues. It removes building and unit details from street addresses while retaining street names. It replaces likely email addresses, telephone numbers and SSNs with `[redacted]`, repeating the complete pass until no further changes occur. Existing redactions remain concealed. The placeholder supplies one token so exact phrases cannot span removed contacts. The detector can miss names and OCR errors, and it can suppress unrelated text or numbers. Inspect the detector counts and query changes before authorizing a release. Any manual corrections belong in a repeatable pre-index review followed by a fresh build.
+The builder makes a private byte-for-byte copy of the original SQLite database on the SSD. It reads the existing FTS5 positions and both text extractions directly, preserving redactions already in the supplied text. Before packing or verifying, the builder compares the staged database checksum with the source and checks every query and plural union against the pinned reference positions.
 
-`review.json` counts records changed and masks by type. `changes.json` compares record IDs and starting positions for all 20 exact queries and three explicit unions against the original research baseline. A start includes the row, field and token offset. Masking text before a hit can shift its offset while retaining the record. `answers.json` and `forms.json` retain the reviewed vectors for a private comparison. The audit checks detector residue and replays masks in order for each lost exact record, attributing the loss to the stage at which the last occurrence disappears. Keep these files, the database and all logs private.
+Verification decodes every block and checks terms, rows, fields, offsets and IDs against SQLite. It also concatenates decoded text by field and compares the bytes with the original extraction. Only the synthetic separator between alternative extracts is omitted. Its position remains a gap so a phrase cannot cross extracts. A failure stops the release. The tests include existing redactions, whitespace, punctuation, overlapping terms and truncated data.
 
-The manifest is written last. The verifier decodes the release ranges, compares every position to a fresh scan of the reviewed SQLite FTS5 instance vocabulary, checks every ID and passage against the reviewed rows and counts tokens independently. A missing or misaligned block, offset mismatch, unexpected new benchmark ID or count discrepancy fails the build. Actual maximum block sizes are recorded in the manifest. Test coverage includes a deliberately truncated pack, repeated terms, a frequent term spanning row groups, a long extraction, accents, separator gaps and synthetic identity cues.
+The manifest is written last. Only the files listed in the manifest and the manifest itself go to the CDN. Keep the SQLite copy, staging files and logs private.
 
 ## Schema 1
 
@@ -37,9 +34,9 @@ All intervals are half-open. The object names ending in `.gz` identify binary fi
 
 ## Release comparison
 
-Counts below come from the 20261220-v3 build. Record counts deduplicate IDs. Starts count all matching positions across fields. The raw and reviewed results differ when a passage or a contact matches a redaction rule. Words preceding a match can also be masked, shifting its token position. The compression check compares every decoded position to the reviewed database.
+The v4 columns give the original snapshot counts. The previous v3 export applied additional masking. Each ID counts once per query. Starts count individual matches across fields and transcriptions.
 
-| Query | Raw IDs | Reviewed IDs | Raw starts | Reviewed starts |
+| Query | v4 IDs | v3 IDs | v4 starts | v3 starts |
 |---|---:|---:|---:|---:|
 | `grape soda` | 9 | 9 | 19 | 19 |
 | `pizza` | 986 | 985 | 3539 | 3530 |

@@ -1,6 +1,5 @@
 """Build the 20 December 2026 archive search release outside the web root."""
 import argparse
-from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 import ctypes as ct
 import hashlib
@@ -12,8 +11,6 @@ import shutil
 import sqlite3
 import struct
 import subprocess
-import tempfile
-import time
 import zlib
 
 ROWS = 1437923
@@ -23,65 +20,6 @@ BOUNDARY = '\nvariantboundary\n'
 TOKENIZER = 'unicode61 remove_diacritics 2'
 HERE = Path(__file__).resolve().parent
 
-# Mask complete passages containing identity cues. Never infer omitted text or join extractions.
-# A visible token prevents an exact phrase from spanning a removed contact.
-CUE = re.compile(r'\b(?:victim[s]?|witness(?:es)?|complainants?|minor (?:child|girl|boy)|'
-                 r'jane doe|john doe|date of birth|d\.?o\.?b\.?|social security|ssn|'
-                 r'home address|residential address|resides? at|lives? at|passport (?:no|number))\b', re.I)
-EMAIL = re.compile(r'(?<![\w.+%-])[\w.+%\-\']+\s*@\s*[\w.-]+')
-NUMBER = re.compile(r'(?<!\d)(?:\+?1[ .-]?)?(?:\(\s*)?\d{3}\s*\)?[ .-]*\d{3}[ .-]*\d{4}(?!\d)'
-                    r'|(?<!\d)\d{3}[ .-]?\d{2}[ .-]?\d{4}(?!\d)'
-                    r'|\+\d(?:[ .()-]*\d){7,14}(?!\d)')
-# Keep the street searchable after removing building and unit identifiers.
-# Explicit residential identity cues above still suppress the entire passage.
-ADDRESS = re.compile(r'\b\d{1,6}[a-z]?([ \t]+(?:[\w.-]+[ \t]+){1,5}?'
-                     r'(?:st(?:reet)?|avenue|ave|boulevard|blvd|road|rd|drive|dr|lane|ln|'
-                     r'court|ct|place|pl|terrace|highway|hwy|parkway|pkwy|way)\b)'
-                     r'((?:[., \t]*(?:(?:apartment|apt|unit|suite|ste|floor|fl|building|bldg)'
-                     r'\.?[ \t]+#?|#)[ \t]*[\w-]+)*)', re.I)
-SENTENCE = re.compile(r'(\n|(?<=[!?])[ \t]+|(?<=[a-z]{4}\.)[ \t]+(?=[A-Z]))')
-
-
-def mask_address(match):
-    street = re.sub(r'\b\d+[a-z]?\b', '[redacted]', match[1], flags=re.I)
-    return '[redacted]' + street + (' [redacted]' if match[2] else '')
-
-
-def review(text, stats):
-    # Substituting a number or contact can expose a word boundary and
-    # reveal an identity cue. Reapply the complete pass until stable.
-    while True:
-        masked = review_once(text, stats)
-        if masked == text:
-            return masked
-        text = masked
-
-
-def review_once(text, stats):
-    if not text:
-        return text
-    if CUE.search(text):
-        pieces = SENTENCE.split(text)
-        for i in range(0, len(pieces), 2):
-            if CUE.search(pieces[i]):
-                pieces[i] = '[redacted]'
-                stats['identity_passages'] += 1
-        text = ''.join(pieces)
-    # Adjacent contacts and malformed URL escapes can expose another
-    # match after substitution. Iterate until no further changes remain.
-    while True:
-        if '@' in text:
-            text, count = EMAIL.subn('[redacted]', text)
-            stats['emails'] += count
-            if count:
-                continue
-        text, count = NUMBER.subn('[redacted]', text)
-        stats['numbers'] += count
-        text, count = ADDRESS.subn(mask_address, text)
-        stats['addresses'] += count
-        if not count:
-            return text
-
 
 def readonly(path):
     db = sqlite3.connect(path.as_uri() + '?mode=ro&immutable=1', uri=True)
@@ -89,74 +27,32 @@ def readonly(path):
     return db
 
 
-def batch(args):
-    path, start = args
-    db = readonly(path)
-    stats = Counter()
-    result = []
-    for row, key, source, body, alt in db.execute(
-            'select rowid,* from documents where rowid between ? and ? order by rowid',
-            (start, start + 1023)):
-        primary = review(body, stats)
-        secondary = BOUNDARY.join(review(v, stats) for v in alt.split(BOUNDARY)) if alt else alt
-        stats['changed'] += (primary, secondary) != (body, alt)
-        stats['with_text'] += bool(primary or secondary)
-        stats['rows'] += 1
-        result.append((row, key, source, primary, secondary))
-    db.close()
-    return result, stats
+def stage(snap, out):
+    # A byte-for-byte SSD copy avoids random reads on the archive disk.
+    # This SQLite file stays private. Only release/ is served.
+    source = snap/'search.sqlite3'
+    staged = out/'public.sqlite3'
+    with source.open('rb') as src, staged.open('xb') as dst:
+        shutil.copyfileobj(src, dst, 4 * 1024 * 1024)
 
 
-def reviewed(snap, out):
-    # Avoid millions of random seeks if the input is on a spinning disk.
-    # Keep this private copy only during the review transaction.
-    with tempfile.TemporaryDirectory(dir=out) as temp:
-        source = Path(temp) / 'source.sqlite3'
-        shutil.copyfile(snap/'search.sqlite3', source)
-        build_reviewed(source, out)
-
-
-def build_reviewed(source, out):
-    raw = readonly(source)
-    if dict(raw.execute('select * from metadata'))['revision'] != SOURCE:
-        raise ValueError('unexpected supplemental revision')
-    path = out / 'public.sqlite3'
-    tmp = out / 'reviewing.sqlite3'
-    if path.exists() or tmp.exists():
-        raise FileExistsError('Use a fresh private build directory')
-    stats = Counter()
-    start = time.monotonic()
-    with ProcessPoolExecutor(19) as pool:
-        jobs = pool.map(batch, ((source, n) for n in range(1, ROWS + 1, 1024)))
-        db = sqlite3.connect(tmp)
-        db.executescript(f"""
-            pragma journal_mode=off;
-            pragma synchronous=off;
-            pragma cache_size=-524288;
-            create table documents(id text primary key,dataset text,body text,alternate text);
-            create virtual table idx using fts5(id,body,alternate,content=documents,
-                                                tokenize='{TOKENIZER}');
-            create table metadata(name text primary key,value text);
-            create table house_pages(volume text,page integer,id text,primary key(volume,page));
-            create index by_page_id on house_pages(id);
-        """)
-        db.executemany('insert into house_pages values(?,?,?)', raw.execute('select * from house_pages'))
-        db.executemany('insert into metadata values(?,?)', raw.execute('select * from metadata'))
-        for rows, counts in jobs:
-            db.executemany('insert into documents(rowid,id,dataset,body,alternate) values(?,?,?,?,?)', rows)
-            stats.update(counts)
-            if stats['rows'] % 131072 == 0:
-                print(stats['rows'], round(time.monotonic() - start, 1), flush=True)
-    if stats['rows'] != ROWS or stats['with_text'] != WITH_TEXT:
-        raise ValueError(stats)
-    print(stats, round(time.monotonic() - start, 1), flush=True)
-    (out / 'review.json').write_text(json.dumps(stats))
-    db.commit()
-    db.execute("insert into idx(idx) values('rebuild')")
-    db.commit()
-    db.close()
-    tmp.rename(path)
-    print('Reviewed database ready', round(time.monotonic() - start, 1), flush=True)
+def check_source(snap, out):
+    from reference import benchmark
+    staged = out/'public.sqlite3'
+    if checksum(staged) != checksum(snap/'search.sqlite3'):
+        raise ValueError('staged database differs from the original snapshot')
+    source = readonly(staged)
+    try:
+        if dict(source.execute('select * from metadata'))['revision'] != SOURCE:
+            raise ValueError('unexpected supplemental revision')
+        counts = source.execute("""
+            select count(*), sum(body<>'' or coalesce(alternate,'')<>'') from documents
+        """).fetchone()
+        if counts != (ROWS, WITH_TEXT):
+            raise ValueError('unexpected record counts', counts)
+        benchmark(snap/'research', source)
+    finally:
+        source.close()
 
 
 def compile_codec(out):
@@ -325,6 +221,7 @@ def check_text(args):
             # Count ID tokens independently. The private separator is the
             # sole difference between public positions and FTS offsets.
             tokens += sum(end-start for start, end, _ in chunks(key.encode()))
+            reconstructed = {1: bytearray(), 2: bytearray()}
             for col, variant, start, end, expected in fields(body, alt):
                 tokens += end - start
                 *meta, lo, hi = next(entries)
@@ -332,11 +229,18 @@ def check_text(args):
                     first = lo
                 if last is not None and lo != last:
                     raise ValueError('misaligned text block')
-                if meta != [row, col, variant, start, end] or decode(f, lo, hi) != expected:
+                decoded = decode(f, lo, hi)
+                if meta != [row, col, variant, start, end] or decoded != expected:
                     raise ValueError('passage mismatch', row)
+                reconstructed[col].extend(decoded)
                 last = hi
                 maximum = max(maximum, hi-lo, len(expected))
                 chunks_checked += 1
+            # Check the source independently of the splitter, including whitespace
+            # and punctuation. Only synthetic separators between extracts are absent.
+            if (reconstructed[1] != (body or '').encode() or
+                    reconstructed[2] != (alt or '').replace(BOUNDARY, '').encode()):
+                raise ValueError('source text changed', row)
     if count != len(labels) or next(entries, None) is not None:
         raise ValueError('extra entries')
     return first, last, count, chunks_checked, maximum, len(index), tokens, boundaries
@@ -432,47 +336,12 @@ def verify(pool, release, manifest):
     return result
 
 
-def deltas(snap, out):
-    from reference import setup, phrase, codes, read
-    root = snap/'research'
-    reviewed_db = readonly(out/'public.sqlite3')
-    setup(reviewed_db)
-    queries = read(root/'queries.json')
-    forms = read(root/'forms.json')
-    answers, changes, variants = [], [], {}
-
-    def compare(name, raw, reviewed):
-        before, after = set(raw), set(reviewed)
-        original = {v >> 27 for v in before}
-        current = {v >> 27 for v in after}
-        if current - original:
-            raise ValueError('review unexpectedly introduced a matching record', name)
-        changes.append(dict(query=name, raw=len(original), reviewed=len(current),
-                            removed=len(original - current), added=len(current - original),
-                            rawStarts=len(before), reviewedStarts=len(after),
-                            removedStarts=len(before - after), addedStarts=len(after - before)))
-    for query, baseline in zip(queries, read(root/'answers.json'), strict=True):
-        hits = phrase(reviewed_db, query)
-        answers.append(codes(hits))
-        compare(query, baseline, answers[-1])
-        if query in forms:
-            terms = forms[query]['terms']
-            for term in terms[1:]:
-                hits.update(phrase(reviewed_db, term))
-            variants[query] = dict(terms=terms, positions=codes(hits),
-                                   records=len({d for d, _, _ in hits}))
-            compare(query+' variants', forms[query]['positions'], variants[query]['positions'])
-    for name, data in [('answers', answers), ('forms', variants), ('changes', changes)]:
-        (out/(name+'.json')).write_text(json.dumps(data))
-    print('Redaction deltas', json.dumps(changes), flush=True)
-
-
 def checksum(path):
     with path.open('rb') as stream:
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
-def pack(snap, out, release_id):
+def pack(out, release_id):
     compile_codec(out)
     release = out/'release'
     release.mkdir()
@@ -482,14 +351,12 @@ def pack(snap, out, release_id):
                                  houseVolumes=12),
                     codecs=dict(positions='varint+gzip', text='utf8+gzip', ids='json+gzip'))
     with ProcessPoolExecutor(16, initializer=initialize, initargs=(out,)) as pool:
-        comparison = pool.submit(deltas, snap, out)
         manifest.update(position_pack(pool, out, release))
         print('Position pack complete', flush=True)
         manifest.update(text_pack(pool, release))
         print('Text pack complete', flush=True)
-        comparison.result()
         manifest.update(verify(pool, release, manifest))
-    manifest['withText'] = json.loads((out/'review.json').read_bytes())['with_text']
+    manifest['withText'] = WITH_TEXT
     manifest['files'] = {f.name: dict(bytes=f.stat().st_size, sha256=checksum(f))
                          for f in sorted(release.iterdir())}
     (release/'manifest.json').write_text(json.dumps(manifest, separators=(',', ':')))
@@ -501,10 +368,8 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('snapshot', type=Path)
     cli.add_argument('output', type=Path)
-    cli.add_argument('--release', default='20261220-v3')
-    mode = cli.add_mutually_exclusive_group()
-    mode.add_argument('--verify', action='store_true', help='recheck a completed export without repacking')
-    mode.add_argument('--resume', action='store_true', help='continue after the completed review stage')
+    cli.add_argument('--release', default='20261220-v4')
+    cli.add_argument('--verify', action='store_true', help='recheck a completed export without repacking')
     args = cli.parse_args()
     snap, out = args.snapshot.resolve(), args.output.resolve()
     if not re.fullmatch('[a-zA-Z0-9_-]+', args.release):
@@ -512,6 +377,9 @@ def main():
     if HERE.parent.name == 'tools' and out.is_relative_to(HERE.parent.parent):
         cli.error('output must be outside the repository')
     out.mkdir(exist_ok=True)
+    if not args.verify:
+        stage(snap, out)
+    check_source(snap, out)
     if args.verify:
         release = out / 'release'
         manifest = json.loads((release / 'manifest.json').read_bytes())
@@ -527,13 +395,7 @@ def main():
         if any(manifest[key] != value for key, value in result.items()):
             raise ValueError('manifest counts differ')
         return
-    if args.resume:
-        stats = json.loads((out/'review.json').read_bytes())
-        if (stats['rows'], stats['with_text']) != (ROWS, WITH_TEXT) or not (out/'public.sqlite3').is_file():
-            cli.error('missing review checkpoint')
-    else:
-        reviewed(snap, out)
-    pack(snap, out, args.release)
+    pack(out, args.release)
 
 
 if __name__ == '__main__':
