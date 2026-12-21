@@ -132,7 +132,7 @@ export async function research({ view, detail, catalog }) {
         <p>The index combines extracted text from the released records and House volumes with
         ${external('https://huggingface.co/datasets/kabasshouse/epstein-data/tree/3ae22f4d6aa0993093e95d7e46b45ac2c780c7a0/data/documents', 'Epstein Data by kabasshouse')}
         under ${external('https://creativecommons.org/licenses/by/4.0/', 'Creative Commons Attribution 4.0')}.
-        The records were merged by ID, indexed and compressed. Automated review masked contact details and passages with possible victim or witness identifiers. It may have missed some details or removed unrelated text.</p>
+        The archive groups transcriptions by record ID. Search and passages use the extracted text as supplied, including existing redactions.</p>
         <h2 class="section">Reading the counts</h2><p>A document can contain many mentions. Dates may be incorrect. Research tables use all sources and may cover different subsets.</p>
         <h2 class="section">Checking a passage</h2><p>Document IDs identify released records. Some excerpts end before the full document does. Original scans are linked when available. A quotation in a forwarded report may describe an earlier source.</p>
         ${link('crossrefs', 'Browse cross-references ' + icon('arrow'))}`
