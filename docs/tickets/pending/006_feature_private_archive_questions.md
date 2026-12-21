@@ -43,3 +43,4 @@ Use the active systemd user manager. Install the new preview service only, run `
 ## Ledger
 
 1. Plan — build and gate the fixed private API. Builder: subagent (1 agent).
+   The loopback suite passed 7 tests with a stub selector, including unknown paths, origin, body and scope constraints, response projection, busy and upstream errors. All 11 archive tests passed.
