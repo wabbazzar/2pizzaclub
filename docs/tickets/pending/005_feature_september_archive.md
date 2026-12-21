@@ -1,6 +1,6 @@
 # 005 — September 11 chronology and local research assistant
 
-- **Status:** Draft
+- **Status:** Ready
 - **Priority:** High
 - **Type:** feature
 - **Created:** 2026-12-21
@@ -44,3 +44,23 @@ Readers tracing a claim should see the distance between the event and its docume
 ## Testing strategy, dependencies and risks
 
 Use the project data rebuilds and five fixtures, local browser checks and Python standard library tests. Existing dependencies are in tools/node_modules. Keep incomplete dates conservative, and separate unreviewed matches from reviewed answers. No live system changes or new media.
+
+## Verification and delegation
+
+The builder delegates by default, integrates staged work and repeats every gate before committing. All briefs below share this instruction and return at most 40 lines of files, commands, exit codes, evidence and blockers.
+
+> Converge honestly or report the precise blocker with the actual evidence —
+> NEVER fake green, weaken a check, or hand-wave "should work". Run the real
+> command, read the real file, curl the real port, and report exact output
+> (exit codes, JSONL lines, HTTP codes), not adjectives.
+
+Preflight on 2026-12-21 used a scratch copy, cached transformer, remote fetch disabled and the commands below. The starting index had 3,827 sentences, 5/5 passes and bundle 474/474 records and 170/170 captures. Python SQLite FTS5 table creation succeeded. A headless launch from tools with Playwright reported Chromium 145.0.7632.6. The root returned 200. No specialist manifests or memory configuration.
+
+1. Run `node tools/build-rag-index.mjs && node tools/rag-eval.mjs && node tools/build-bundle.mjs` offline. Require 5/5 and both manifest counts. Check root search for Zim, two weeks and April against the saved clip. Review new copy for source-led attribution, expanded acronyms, chapter fit and no capture references.
+2. Build the data and backlog from the evidence manifest and saved excerpts. Add and run `node tools/check-911.mjs` to reject broken source links, invalid dates and duplicate keys. Inspect a sample against the saved text including Zim and the two separate morning accounts.
+3. Build and prove the filtered timeline and source disclosures. Run `node --check` on each new or changed JS module. For all rendered checks serve `python3 -m http.server 8744 --bind 127.0.0.1` on a fresh port each pass. Require `curl -fsS -o /dev/null -w '%{http_code}' http://127.0.0.1:8744/911/` = 200. Run `node tools/911-smoke.mjs http://127.0.0.1:8744` at both viewports. Test keyboard and reduced motion, no overflow, filtering, empty state, source access, deep links and failure. Stop the server and check `ps -eo pid,cmd | grep '[c]hrome-headless'` for leftovers.
+4. Implement local retrieval and a cited answer path, verify with `python3 -B tools/test_archive.py` and `python3 -B tools/ask.py 'When did Zim move?'`. Check a multi-source query, absent answer and timeline link. Repeat the earlier gates. Graduate with `~/code/shipyard/scripts/ticket-lifecycle.sh --project "$PWD" --graduate <ticket-path>` and check with `--check`. Stage explicit paths on main. Require clean status and no leftover worktrees. No remote publish or notifications during offline work.
+
+## Ledger
+
+Run with execute-ticket.
