@@ -7,6 +7,7 @@ const read = name => JSON.parse(readFileSync(path(name)));
 const events = read('911/events.json');
 const { records } = read('bundle.json');
 const ids = new Set();
+const citations = new Set();
 function checkDate(date, time = false) {
     assert.match(date, /^\d{4}(-\d\d(-\d\d(T\d\d:\d\d(:\d\d)?)?)?)?$/);
     assert(time || !date.includes('T'));
@@ -17,6 +18,9 @@ for (const e of events) {
     assert.match(e.id, /^[a-z0-9-]+$/);
     assert(!ids.has(e.id), e.id);
     ids.add(e.id);
+    const citation = JSON.stringify([e.record, e.source, e.date]);
+    assert(!citations.has(citation), 'Check for duplicate event at ' + e.id);
+    citations.add(citation);
     for (const field of ['track', 'title', 'text']) {
         assert(e[field]?.trim(), e.id);
         assert.doesNotMatch(e[field], /\breel\b|the (post|video)\b|@\w|\[\[/i);

@@ -22,17 +22,6 @@
     "url": "https://en.wikipedia.org/wiki/Gelitin"
   },
   {
-    "id": "zim-announcement",
-    "record": "2001-zim-001",
-    "source": 1,
-    "date": "2001-04",
-    "published": "2001-10",
-    "track": "Buildings",
-    "title": "Zim announces plans for Norfolk",
-    "text": "The Virginia Economic Development Partnership said Zim-American Israeli Shipping Co. announced plans to invest $6.2 million in a new location in Norfolk, Virginia, and hire 235 people there.",
-    "url": "https://www.vedp.org/press-release/2001-10/norfolk-zim-american-israeli-shipping"
-  },
-  {
     "id": "lease-approval",
     "record": "2001-silverstein-insurance-lenders-001",
     "source": 2,
@@ -42,6 +31,17 @@
     "title": "Port Authority announces lease approval",
     "text": "The Port Authority of New York and New Jersey valued the 99-year World Trade Center lease agreement with Silverstein Properties and Westfield America at an estimated $3.2 billion in present value.",
     "url": "https://www.panynj.gov/port-authority/en/press-room/press-release-archives/2001_press_releases/port_authority_toleaseworldtradecentertosilversteinpropertiesinc.html"
+  },
+  {
+    "id": "zim-announcement",
+    "record": "2001-zim-001",
+    "source": 1,
+    "date": "2001-04",
+    "published": "2001-10",
+    "track": "Buildings",
+    "title": "Zim announces plans for Norfolk",
+    "text": "The Virginia Economic Development Partnership said Zim-American Israeli Shipping Co. announced plans to invest $6.2 million in a new location in Norfolk, Virginia, and hire 235 people there.",
+    "url": "https://www.vedp.org/press-release/2001-10/norfolk-zim-american-israeli-shipping"
   },
   {
     "id": "art-students-report",
@@ -88,24 +88,13 @@
     "url": "https://govinfo.library.unt.edu/911/staff_statements/911_TerrFin_Monograph.pdf"
   },
   {
-    "id": "insurance-coverage",
-    "record": "2001-silverstein-insurance-lenders-001",
-    "source": 0,
-    "date": "2001-09-11",
-    "published": "2011",
-    "track": "Finance",
-    "title": "Coverage in place on September 11",
-    "text": "In his review of the insurance litigation, Scott Johnson wrote that Silverstein Properties had to insure the World Trade Center under its lease. The company obtained about $3.5 billion in coverage per occurrence.",
-    "url": "https://www.robinskaplan.com/assets/htmldocuments/uploads/pdfs/d42e6cdb09fe444292312fcbc458318e__ten-years-after-9-11-property-insurance-lessons-learned.pdf"
-  },
-  {
     "id": "options-review",
     "record": "2001-put-options-001",
     "source": 3,
     "date": "2001-09-06",
     "published": null,
     "track": "Finance",
-    "title": "September 6 trades in the later inquiry",
+    "title": "Trading before the attacks and the later inquiry",
     "text": "In its account of the trading before September 11, Wikipedia summarizes the investigative finding that no evidence linked trading profits to advance knowledge of the attacks.",
     "url": "https://en.wikipedia.org/wiki/September_11_attacks_advance-knowledge_conspiracy_theories"
   },
@@ -185,6 +174,17 @@
     "title": "Building 7 collapses",
     "text": "The National Institute of Standards and Technology put the collapse of 7 World Trade Center at 5:20:52 p.m.",
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf"
+  },
+  {
+    "id": "insurance-coverage",
+    "record": "2001-silverstein-insurance-lenders-001",
+    "source": 1,
+    "date": "2001-09-11",
+    "published": "2011",
+    "track": "Finance",
+    "title": "Temporary agreements still in force",
+    "text": "Scott G. Johnson’s review of the World Trade Center insurance dispute says only one insurer had issued a final policy by September 11. The other insurers were bound by the terms of their temporary agreements, known as binders.",
+    "url": "https://www.robinskaplan.com/assets/htmldocuments/uploads/pdfs/d42e6cdb09fe444292312fcbc458318e__ten-years-after-9-11-property-insurance-lessons-learned.pdf"
   },
   {
     "id": "insurance-requirement",

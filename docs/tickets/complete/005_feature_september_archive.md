@@ -1,6 +1,6 @@
 # 005 — September 11 chronology and local research assistant
 
-- **Status:** Ready
+- **Status:** Complete
 - **Priority:** High
 - **Type:** feature
 - **Created:** 2026-12-21
@@ -36,10 +36,10 @@ Readers tracing a claim should see the distance between the event and its docume
 
 ## Phases and acceptance
 
-1. [ ] Authoring and Zim (3). Load the same rule in AGENTS.md and CLAUDE.md. Correct the record from the saved clip, preserve provenance, refresh generated data. Test search and render. Delegation: inline (short copy and gate commands).
-2. [ ] Evidence (3). Add 911/events.json with selected, source-specific events and a prioritized backlog under tools/. Check references and date precision. Delegation: subagent for evidence and backlog.
-3. [ ] Reading (5). Link /911/ from the chapter. Browse by period, topic, text, source date and event date. Open citations and share filtered views at 390×844 and 1280×900. Delegation: subagent for rendered regression test, orchestrator integrates UI.
-4. [ ] Research (5). Add a local author tool under tools/ that retrieves beyond the timeline, answers with references and links back to matching events. Document local model feasibility and limitations. Test supported and missing evidence. Delegation: subagent for retrieval and tests.
+1. [x] Authoring and Zim (3). Load the same rule in AGENTS.md and CLAUDE.md. Correct the record from the saved clip, preserve provenance, refresh generated data. Test search and render. Delegation: inline (short copy and gate commands).
+2. [x] Evidence (3). Add 911/events.json with selected, source-specific events and a prioritized backlog under tools/. Check references and date precision. Delegation: subagent for evidence and backlog.
+3. [x] Reading (5). Link /911/ from the chapter. Browse by period, topic, text, source date and event date. Open citations and share filtered views at 390×844 and 1280×900. Delegation: subagent for rendered regression test, orchestrator integrates UI.
+4. [x] Research (5). Add a local author tool under tools/ that retrieves beyond the timeline, answers with references and links back to matching events. Document local model feasibility and limitations. Test supported and missing evidence. Delegation: subagent for retrieval and tests.
 
 ## Testing strategy, dependencies and risks
 
@@ -73,3 +73,8 @@ Run with execute-ticket.
 
 3. Plan — fb67314 passed. Integrate the single chronology with the main chapter and verify responsive controls and source access. Builder: subagent (1 agent) for the browser suite, orchestrator for the reading surface and verification.
    Chromium at 390×844 and 1280×900 returned 200, exercised filters, reset, keyboard focus, deep links, source image, reload and failed load. No viewport overflow, also checked at 320 px. Replaced a clipped phone placeholder, removed a duplicate footer link, kept two dates above each phone entry and a blue ruled column on desktop. “No events match these filters” and “Could not load the timeline” are distinct. Root search still found the corrected card. Each browser closed. Unrelated browser processes left alone.
+
+4. Plan — 764d725 passed. Integrate retrieval, test local models with exact passage checks and document the training decision. Builder: subagent (1 agent) for CLI and retrieval tests, orchestrator for local inference and gates.
+   Final verification on 2026-12-21 passed 11 archive tests and 5/5 search fixtures. The bundle contains 474 records and 170 captures. The read-only reference phrase returned nine snapshot matches. Gemma 3 12B and Qwen3 4B picked the move timing and both personal accounts. Free-form experiments overstated evidence, so the author tool renders original passages and checks the selected IDs. A missing NORAD reference triggered abstention. The review caught duplicate insurance coverage copy. Split out the binders, made its citation self-contained and added a duplicate date/source check.
+
+   Retested 34 events and 15 entries on the day at both declared widths, including reload, keyboard, clip and failure. Local HTTP 200 on / and /911/. The CLI comparison link opened both matching events. Applying September 19, 2001 left only Lutnick’s cited account. All servers and browsers launched for this run closed. Owner notification stubbed locally for offline work. No deployment. Training and the full benchmark are reserved as planned in tools/ask.md. Final commit includes this ledger entry.
