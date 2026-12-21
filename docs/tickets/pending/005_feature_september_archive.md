@@ -70,3 +70,6 @@ Run with execute-ticket.
 
 2. Plan — a279bd1 passed. Join selected events to the exact evidence source, verify date precision, clips and coverage, log exclusions. Builder: subagent (1 agent), integration and gates inline.
    34 events, 15 on September 11. Thirteen cited sources have no publication date here. Verified the complete Zim passage and the school account against the images and the appointment against the interview quote. The Flight 11 clip distinguishes nine attendants from two pilots.
+
+3. Plan — fb67314 passed. Integrate the single chronology with the main chapter and verify responsive controls and source access. Builder: subagent (1 agent) for the browser suite, orchestrator for the reading surface and verification.
+   Chromium at 390×844 and 1280×900 returned 200, exercised filters, reset, keyboard focus, deep links, source image, reload and failed load. No viewport overflow, also checked at 320 px. Replaced a clipped phone placeholder, removed a duplicate footer link, kept two dates above each phone entry and a blue ruled column on desktop. “No events match these filters” and “Could not load the timeline” are distinct. Root search still found the corrected card. Each browser closed. Unrelated browser processes left alone.

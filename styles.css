@@ -387,6 +387,8 @@ body {
     line-height: 1.65;
 }
 .chapter-body p { margin: 0 0 1rem; }
+.chronology-link { margin: 1rem 1.5rem 0; }
+.chronology-link a { color: var(--chrome-bg); font-weight: 700; }
 
 /* placeholder boxes (clearly draft) */
 .placeholder {
