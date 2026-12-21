@@ -1,7 +1,7 @@
 const paths = {
     logo: '<path d="M5 2h15v16M2 5h15v16H2z" fill="currentColor"/><path d="M5 9h9M5 12h6M5 16h9" stroke="#193EB2"/>',
     menu: '<path d="M2 6h20M2 12h20M2 18h20"/>',
-    Findings: '<path d="M4 3h16v18H4zM8 8h8M8 12h8M8 16h5"/>',
+    clear: '<path d="M6 6l12 12M6 18 18 6"/>',
     People: '<circle cx="9" cy="8" r="4"/><path d="M2 21v-2q0-4 7-4t7 4v2M16 4a4 4 0 010 8m2 3q4 1 4 5"/>',
     Topics: '<path d="M2 7V5q0-2 2-2h5l3 3h8q2 0 2 2v10q0 2-2 2H4q-2 0-2-2ZM2 10h20"/>',
     Messages: '<path d="M3 6q0-3 3-3h12q3 0 3 3v9q0 3-3 3H9l-6 4zM7 9h10M7 13h6"/>',
@@ -66,9 +66,32 @@ export const item = (path, name, sub = '') =>
     );
 export const search = (text, query) =>
     `<div class="search">${icon('search')}<input type="search" aria-label="${esc(text)}" placeholder="${esc(text)}" autocomplete="off" value="${esc(query)}"></div>`;
-export const allRecords = (query) => query
-    ? link('records&' + field('q', query), 'Search all records ' + icon('arrow'), 'link all-records')
-    : '';
+// A query starts in the full index. Only an explicit scope selection narrows it.
+export function archiveSearch({ view, detail, query }) {
+    const scopes = [
+        ['records', 'All records'],
+        ['home', 'Guide'],
+        ['messages', 'iMessages'],
+        ['messages=email', 'Email'],
+    ];
+    const browse = !query && view === 'messages';
+    const current = view === 'messages' && detail === 'email' ? 'messages=email' : view;
+    const tabs = query ? scopes.map(([path, name]) =>
+        link(path + '&' + field('q', query) + (path === 'records' ? '' : '&scope=local'), name,
+            path === current ? 'on' : '')
+    ).join('') : '';
+    const label = !query || view === 'records' ? 'Search all records' :
+        'Search ' + scopes.find(([path]) => path === current)[1];
+    return `<h1>${browse ? 'Messages' : 'The Epstein files'}</h1>
+        <form id="record-query" class="search" role="search">
+            <input type="search" aria-label="${label}" placeholder="Search all records" value="${esc(query)}"
+                enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false" required>
+            <button type="button" data-action="erase" aria-label="Clear search">${icon('clear')}</button>
+            <button type="submit" aria-label="${label}">${icon('search')}</button>
+        </form>
+        ${tabs ? '<nav class="seg scopes" aria-label="Search in">' + tabs + '</nav>' :
+            '<p class="tagline">1,437,923 records · Search by word, phrase or ID</p>'}`;
+}
 export const empty = (text = 'No matches') =>
     `<p class="empty" role="status">${esc(text)}</p>${button('clear', 'Clear filters')}`;
 export const contains = (value, query) =>

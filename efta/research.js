@@ -123,10 +123,10 @@ export async function research({ view, detail, catalog }) {
             back('menu', 'Guide') +
             `<h1>About the archive</h1>
         <p class="tagline">Archive snapshot · ${esc(catalog.generated_at.slice(0, 10))}</p>
-        <h2 class="section">What’s included</h2><p>Findings draw on estate documents released by House Oversight. People and Topics also cover court records and Justice Department releases under the Epstein Files Transparency Act. Financial records are off by default.</p>
+        <h2 class="section">What’s included</h2><p>Findings draw on estate documents released by House Oversight. People and Topics also cover court records and Justice Department releases under the Epstein Files Transparency Act. People and Topics exclude financial records by default. All records includes them.</p>
         <h2 class="section">Searching all records</h2>
         <p>The 20 December 2026 index covers 1,437,923 record IDs. A record can be a single House page, a document or a volume. The index includes 210 records with only an ID. Each ID counts once, even when a phrase appears in several transcriptions.</p>
-        <p>Record search looks for whole words in order. Capitalization, accents and punctuation can vary. The plural option includes pizzas, Rothschilds, jerkys and jerkies for the corresponding single words. Messages and Findings show separate counts from the curated guide.</p>
+        <p>Record search looks for whole words in order. Capitalization, accents and punctuation can vary. The plural option includes pizzas, Rothschilds, jerkys and jerkies for the corresponding single words. Choose Guide, iMessages or Email to narrow your search to the curated material. Counts in those views cover only that selection.</p>
         <p>Scans and transcriptions can be incomplete or incorrect. Search uses the available text and may miss words in images. A name appearing in a record does not establish wrongdoing.</p>
         <h2 class="section">Sources and changes</h2>
         <p>The index combines extracted text from the released records and House volumes with

@@ -151,6 +151,49 @@ async function chunk(store, file, cuts, n, ahead, relevant) {
     return store.read(file, cuts[n], cuts[n + 1], ahead);
 }
 
+// Choose one continuous excerpt around a verified hit. A paragraph or a
+// statement line often stands on its own. Fall back to a short word window.
+function snippet(text, tokens, offset, length, matchesAt) {
+    const start = tokens[offset].start, end = tokens[offset + length - 1].end;
+    let left = Math.max(0, Math.min(start - 85, text.length - 200));
+    let right = Math.min(text.length, Math.max(end + 115, 200));
+    const before = text.slice(left, start);
+    const after = text.slice(end, right);
+    const lineStart = left + before.lastIndexOf('\n') + 1;
+    const lineEnd = end + after.split('\n', 1)[0].length;
+    if (/\$[\d,.]+\s*$/.test(text.slice(lineStart, lineEnd))) {
+        left = lineStart;
+        right = lineEnd;
+    } else {
+        const paragraph = /\r?\n[ \t]*\r?\n/;
+        const from = start - before.split(paragraph).at(-1).length;
+        const to = end + after.split(paragraph, 1)[0].length;
+        if (to - from >= 24) {
+            left = from;
+            right = to;
+        }
+    }
+    // Stop at an attachment or signature delimiter following the match.
+    const footer = text.slice(end, right).search(/<\?xml\b|\n(?:--\s*\n|[*_=-]{8})/i);
+    if (footer >= 0) right = end + footer;
+    const prefix = text.slice(left, start);
+    const parts = [left && text[left - 1] !== '\n' ? '…' + prefix.replace(/^\S*\s+/, '') : prefix];
+    let cursor = start;
+    for (let i = offset; i < tokens.length && tokens[i].start < right; i++) {
+        if (!matchesAt(i)) continue;
+        const stop = tokens[i + length - 1].end;
+        if (stop > right) break;
+        if (i !== offset) parts.push(text.slice(cursor, tokens[i].start));
+        parts.push(text.slice(tokens[i].start, stop));
+        cursor = stop;
+        i += length - 1;
+    }
+    const suffix = text.slice(cursor, right);
+    parts.push(right < text.length && text[right] !== '\n' && footer < 0
+        ? suffix.replace(/\s+\S*$/, '') + '…' : suffix);
+    return parts;
+}
+
 class Matches {
     constructor(store, words, forms) {
         this.store = store;
@@ -251,13 +294,13 @@ class Matches {
         const results = [];
         let skip = (page - 1) * 10;
         for (let row = 1; row < this.counts.length && results.length < 10; row++) {
-            if (this.counts[row] && skip-- <= 0) results.push(await this.record(row));
+            if (this.counts[row] && skip-- <= 0) results.push(this.record(row));
         }
         const plurals = this.words.length === 1 ? variants.get(this.words[0])?.slice(1) : undefined;
-        return { count: this.count, page, results, plurals, release: this.store.manifest.release };
+        return { count: this.count, page, results: await Promise.all(results), plurals, release: this.store.manifest.release };
     }
 
-    async passage(row, occurrence) {
+    async passage(row, occurrence, preview = false) {
         check(Number.isInteger(occurrence) && occurrence >= 0 && occurrence < this.counts[row]);
         let skip = occurrence;
         for await (const keys of this.groups(row)) {
@@ -270,16 +313,35 @@ class Matches {
                 const { text, offset, variant } = col === 0 ?
                     { text: record.id, offset: pos, variant: 0 } : await this.context(blocks, col, pos);
                 const tokens = tokenize(text);
-                for (const [i, word] of this.words.entries()) {
-                    const actual = tokens[offset + i]?.word;
-                    check(this.forms ? this.forms.includes(actual) : word === actual);
-                }
+                const matchesAt = index => this.words.every((word, i) => {
+                    const actual = tokens[index + i]?.word;
+                    return this.forms ? this.forms.includes(actual) : word === actual;
+                });
+                check(matchesAt(offset));
                 const start = tokens[offset].start, end = tokens[offset + this.words.length - 1].end;
+                const match = text.slice(start, end);
+                if (col === 0) {
+                    // A hit in the identifier needs an opening excerpt, if the release has text.
+                    const limit = preview ? 200 : 1800;
+                    let opening = '';
+                    for (const block of blocks) {
+                        if (block[1] !== blocks[0][1] || block[2] !== blocks[0][2] || opening.length >= limit) break;
+                        opening += await this.blockText(block);
+                    }
+                    return {
+                        ...record, occurrence, field: 'id', variant, idOnly: !blocks.length,
+                        before: text.slice(0, start), match, after: text.slice(end),
+                        opening: opening.length > limit ? opening.slice(0, limit).replace(/\s+\S*$/, '') + '…' : opening,
+                    };
+                }
+                if (preview) {
+                    return { field: fields[col], parts: snippet(text, tokens, offset, this.words.length, matchesAt) };
+                }
                 return {
-                    ...record, occurrence, field: fields[col], variant, idOnly: !blocks.length,
-                    before: text.slice(Math.max(0, start - 240), start),
-                    match: text.slice(start, end),
-                    after: text.slice(end, end + 240),
+                    ...record, occurrence, field: fields[col], variant,
+                    before: (start > 800 ? '…' : '') + text.slice(Math.max(0, start - 800), start),
+                    match,
+                    after: text.slice(end, end + 1200) + (end + 1200 < text.length ? '…' : ''),
                 };
             }
         }
@@ -293,6 +355,11 @@ class Matches {
         return blocks.filter(([r]) => r === row);
     }
 
+    async blockText([, , , , , lo, hi]) {
+        const data = await this.store.read('text.gz', lo, hi);
+        return new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(data);
+    }
+
     async context(blocks, col, position) {
         const first = blocks.findIndex(([, c, , start, end]) =>
             c === col && start <= position && position < end);
@@ -300,10 +367,9 @@ class Matches {
         const [, , variant, start] = blocks[first];
         let text = '', end = start;
         for (let i = first; end < position + this.words.length; i++) {
-            const [, c, v, a, b, lo, hi] = blocks[i];
+            const [, c, v, a, b] = blocks[i];
             check(c === col && v === variant && a === end && b > a);
-            const data = await this.store.read('text.gz', lo, hi);
-            text += new TextDecoder('utf-8', { fatal: true, ignoreBOM: true }).decode(data);
+            text += await this.blockText(blocks[i]);
             end = b;
         }
         return { text, variant, offset: position - start };
@@ -322,6 +388,11 @@ self.onmessage = async ({ data }) => {
             store = await Store.open(store);
             matches = new Matches(store, words, data.forms);
             await matches.run();
+        }
+        if (data.type === 'previews') {
+            const value = await Promise.all(data.rows.map(row => matches.passage(row, 0, true).catch(() => null)));
+            self.postMessage({ value });
+            return;
         }
         const value = data.type === 'passage' ?
             await matches.passage(data.row, data.occurrence) : await matches.page(data.page);

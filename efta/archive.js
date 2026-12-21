@@ -3,15 +3,16 @@ import { findings } from './findings.js';
 import { defaults, explore, filterSheet, preview, selected } from './explore.js';
 import { messages } from './conversations.js';
 import { research } from './research.js';
-import { leaveRecords, loadRecords, records } from './records.js';
+import { leaveRecords, loadRecords, records, showPreviews } from './records.js';
 import { read, reader, readRecord } from './reader.js';
 
 const main = document.querySelector('main');
 const nav = document.querySelector('#sections');
 const sheet = document.querySelector('#sources');
-const sections = { home: 'Findings', people: 'People', topics: 'Topics', messages: 'Messages' };
+const sections = { home: 'Search', people: 'People', topics: 'Topics', messages: 'Messages' };
 const parent = { records: 'home', all: 'home', finding: 'home', person: 'people', topic: 'topics', thread: 'messages' };
 let ctx,
+    runSearch,
     generation = 0;
 
 history.scrollRestoration = 'manual';
@@ -71,6 +72,12 @@ function restore(state, context) {
     }
 }
 
+function updateTitle() {
+    const heading = main.querySelector('h1,.slide-tag')?.textContent || 'The Epstein files';
+    const name = ctx.view === 'records' && (ctx.params.get('doc') || ctx.query);
+    document.title = (name ? name + ' · ' : '') + heading + ' · 2pizzaclub';
+}
+
 function showSource(focusAction) {
     if (ctx.view === 'records') {
         const record = ctx.results?.find(r => r.id === ctx.params.get('doc'));
@@ -86,20 +93,37 @@ function showSource(focusAction) {
 }
 function closeSource() {
     if (history.state?.source) return history.back();
+    const doc = ctx.params.get('doc');
     ctx.params.delete('doc');
     ctx.params.delete('hit');
     history.replaceState(history.state, '', route(ctx.params));
     reader.close();
-    if (ctx.view === 'records') restore(history.state, ctx);
+    if (ctx.view === 'records') {
+        updateTitle();
+        const link = [...main.querySelectorAll('.record a')].find(el => el.dataset.doc === doc);
+        if (!link || history.state?.scroll != null) restore(history.state, ctx);
+        else {
+            link.focus({ preventScroll: true });
+            link.scrollIntoView({ block: 'center' });
+        }
+    }
 }
 
 async function render(keepInput = false) {
     const token = ++generation;
+    runSearch = null;
     const params = new URLSearchParams(
         location.hash === '#findings' ? 'all' : location.hash.slice(1) || 'home'
     );
+    // Old bookmarks stored an implicit guide or message search. Keep explicit
+    // scopes, filtered senders and direct citations, and upgrade unscoped queries.
+    const first = params.keys().next().value;
+    if (['home', 'messages'].includes(first) && params.get('q')?.trim() && !params.has('scope') &&
+        !params.has('sender') && !params.has('doc')) {
+        return go('records&q=' + encodeURIComponent(params.get('q')), true);
+    }
     const state = history.state;
-    if (!params.has('records') && ctx?.view === 'records') leaveRecords();
+    if (ctx?.view === 'records' && (!params.has('records') || !params.has('q'))) leaveRecords();
     sheet.close();
     if (!params.has('doc')) reader.close();
     // Keep the page and its focused source button intact when closing the reader.
@@ -109,6 +133,7 @@ async function render(keepInput = false) {
         prior.delete('hit');
         if (route(prior) === route(params)) {
             ctx.params = params;
+            updateTitle();
             restore(state, ctx);
             return;
         }
@@ -141,21 +166,26 @@ async function render(keepInput = false) {
         if (token !== generation) return;
         ctx = context;
         nav.innerHTML = Object.entries(sections)
-            .map(([id, name]) => link(id, icon(name) + name, 'tab'))
+            .map(([id, name]) => link(id, icon(id === 'home' ? 'search' : name) + name, 'tab'))
             .join('');
         nav.querySelectorAll('a').forEach((a, i) => {
             if (Object.keys(sections)[i] === section) a.setAttribute('aria-current', 'page');
         });
         if (view !== 'intro') exitDeck();
-        const input = keepInput && main.querySelector('input');
+        const search = keepInput && main.querySelector('.search');
         const template = document.createElement('template');
         template.innerHTML = html;
-        if (input && template.content.querySelector('input')) {
-            // Do not detach the input while typing. This keeps the mobile keyboard open.
-            const search = input.closest('.search');
+        const fresh = template.content.querySelector('.search');
+        if (search && fresh) {
+            // Keep the actual input mounted, including its caret and mobile keyboard.
+            while (search.previousSibling) search.previousSibling.remove();
             while (search.nextSibling) search.nextSibling.remove();
-            const fresh = template.content.querySelector('.search');
-            while (fresh.nextSibling) main.append(fresh.nextSibling);
+            while (fresh.previousSibling) search.before(template.content.firstChild);
+            while (fresh.nextSibling) search.after(template.content.lastChild);
+            for (const selector of ['input', '[type=submit]']) {
+                const label = fresh.querySelector(selector)?.getAttribute('aria-label');
+                if (label) search.querySelector(selector).setAttribute('aria-label', label);
+            }
         } else {
             main.replaceChildren(template.content);
             restore(state, context);
@@ -163,16 +193,27 @@ async function render(keepInput = false) {
         if (view === 'person') loadPortrait(detail);
         main.querySelector('.seg .on')?.setAttribute('aria-current', 'page');
         updateDeck();
-        document.title =
-            (main.querySelector('h1,.slide-tag')?.textContent || 'The Epstein files') + ' · 2pizzaclub';
+        updateTitle();
         if (view === 'records' && context.query) {
             clearTimeout(pending);
+            if (keepInput) {
+                // Enter can flush this wait. Edits and navigation invalidate it.
+                await new Promise(resolve => {
+                    runSearch = resolve;
+                    setTimeout(resolve, 450);
+                });
+                if (token !== generation) return;
+                runSearch = null;
+            }
             const results = await loadRecords(context);
             if (token !== generation) return;
             main.querySelector('#record-results').innerHTML = results;
-            if (state?.scroll != null) restore(state, context);
             if (state?.toggle && state.scroll == null) main.querySelector('[data-key=forms]')?.focus();
             if (!context.results) return;
+            showPreviews(context, main.querySelector('#record-results')).then(() => {
+                context.ready = true;
+                if (token === generation && !reader.open && state?.scroll != null) restore(state, context);
+            });
         }
         if (params.has('doc')) showSource();
     } catch (error) {
@@ -252,32 +293,37 @@ reader.addEventListener('cancel', (e) => {
     closeSource();
 });
 window.addEventListener('popstate', () => render());
-window.addEventListener('pagehide', () => {
-    if (ctx?.view === 'records' && !reader.open) save();
-});
-function submitRecords() {
-    const query = main.querySelector('input[type=search]').value.trim();
-    if (query) go('records&q=' + encodeURIComponent(query));
+// Some browsers snapshot the history entry before pagehide on reload.
+function saveResults() {
+    if (ctx?.ready && !reader.open && !ctx.params.has('doc')) save();
 }
-main.addEventListener('keydown', (event) => {
-    if (event.key === 'Enter' && !event.isComposing && event.target.type === 'search' &&
-        ['home', 'messages'].includes(ctx.view)) {
-        event.preventDefault();
-        submitRecords();
-    }
+window.addEventListener('scrollend', saveResults);
+window.addEventListener('pagehide', saveResults);
+main.addEventListener('focusin', event => {
+    if (event.target.closest('.record')) saveResults();
 });
-main.addEventListener('submit', (e) => {
-    if (e.target.id === 'record-query') {
-        e.preventDefault();
-        submitRecords();
-    }
+function updateQuery(input) {
+    const query = input.value.trim();
+    if (input.closest('#record-query') && scrollY > main.offsetTop) window.scrollTo(0, 0);
+    if (input.closest('#record-query') && !ctx.query && query && !ctx.params.has('sender')) {
+        go('records&q=' + encodeURIComponent(query), false, true);
+    } else if (ctx.view === 'records') {
+        if (query !== ctx.query) go(query ? 'records&q=' + encodeURIComponent(query) : 'home', true, true);
+    } else change('q', input.value, true);
+}
+main.addEventListener('submit', (event) => {
+    if (event.target.id !== 'record-query') return;
+    event.preventDefault();
+    if (runSearch) runSearch();
+    else if (main.querySelector('#record-results [data-action=retry]')) render();
+    window.scrollTo(0, 0);
+    event.target.querySelector('input').blur();
 });
-main.addEventListener('input', (e) => {
-    if (e.target.type !== 'search') return;
-    if (ctx.view === 'records') {
-        // Draft text must not label old results or trigger a search.
-        main.querySelector('#record-results').hidden = e.target.value.trim() !== ctx.query;
-    } else change('q', e.target.value, true);
+main.addEventListener('input', (event) => {
+    if (event.target.type === 'search' && !event.isComposing) updateQuery(event.target);
+});
+main.addEventListener('compositionend', (event) => {
+    if (event.target.type === 'search') updateQuery(event.target);
 });
 main.addEventListener('change', (e) => {
     if (e.target.dataset.key === 'forms') {
@@ -299,7 +345,7 @@ document.addEventListener('click', async (event) => {
         main.focus();
         return;
     }
-    if (el.matches('a[href^="#"]')) {
+    if (el.matches('a[href^="#"]') && !el.dataset.doc) {
         event.preventDefault();
         if (el.classList.contains('back-link') && history.state?.previous) return history.back();
         if (el.hash === '#menu' && ctx?.view === 'menu') {
@@ -313,9 +359,11 @@ document.addEventListener('click', async (event) => {
         return;
     }
     if (el.dataset.doc) {
+        event.preventDefault();
         el.focus({ preventScroll: true });
         save();
         ctx.params.set('doc', el.dataset.doc);
+        updateTitle();
         history.pushState({ ...history.state, source: true, quote: el.dataset.quote }, '', route(ctx.params));
         showSource();
         return;
@@ -344,6 +392,13 @@ document.addEventListener('click', async (event) => {
         case 'sort':
             change('reverse', ctx.params.has('reverse') ? '' : '1');
             break;
+        case 'erase': {
+            const input = main.querySelector('input[type=search]');
+            input.value = '';
+            input.focus();
+            updateQuery(input);
+            break;
+        }
         case 'clear': {
             const params = new URLSearchParams(ctx.params);
             for (const key of ['year', 'sender', 'q', 'limit', 'jump']) params.delete(key);

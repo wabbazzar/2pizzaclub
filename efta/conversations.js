@@ -1,5 +1,5 @@
 import {
-    allRecords,
+    archiveSearch,
     back,
     batch,
     button,
@@ -14,7 +14,6 @@ import {
     link,
     number,
     row,
-    search,
     select,
     source,
 } from './ui.js';
@@ -37,8 +36,8 @@ function emailThreads(threads, query, count) {
         )
     );
     return (
-        row(`<span class="meta" role="status">${matches.length} email ${matches.length === 1 ? 'thread' : 'threads'}</span>`,
-            allRecords(query), 'scope') +
+        `<p class="meta scope" role="status">${matches.length} email ${matches.length === 1 ? 'thread' : 'threads'}</p>` +
+        (query ? '<p class="minor">This view searches selected email headers. All records also searches the message text.</p>' : '') +
         batch(
             matches,
             count,
@@ -58,7 +57,8 @@ function emailThreads(threads, query, count) {
     );
 }
 
-export async function messages({ params, query, count }) {
+export async function messages(ctx) {
+    const { params, query, count } = ctx;
     const { imessages, threads } = await json('messages.json');
     const thread = params.get('thread');
     if (thread) {
@@ -81,10 +81,9 @@ export async function messages({ params, query, count }) {
         );
     }
     const email = params.get('messages') === 'email';
-    const tab = (path, text, on) =>
-        link(path + (query ? '&' + field('q', query) : ''), text, on ? 'on' : '');
-    let html = `<h1>Messages</h1><div class="seg">${tab('messages', 'iMessages', !email)}${tab('messages=email', 'Email threads', email)}</div>
-        ${search(email ? 'Search subjects, names or IDs' : 'Search messages', params.get('q'))}`;
+    let html = archiveSearch(ctx);
+    if (!query) html += `<div class="seg">${link('messages', 'iMessages', email ? '' : 'on')}
+        ${link('messages=email', 'Email threads', email ? 'on' : '')}</div>`;
     if (email) return html + emailThreads(threads, query, count);
 
     const sender = params.get('sender');
@@ -104,8 +103,8 @@ export async function messages({ params, query, count }) {
             sender
         )
     );
-    html += allRecords(query);
-    html += '<p class="minor">The other sender’s address is redacted.</p>';
+    html += query ? '<p class="minor">This view includes only the iMessages in the guide.</p>' :
+        '<p class="minor">The other sender’s address is redacted.</p>';
     return (
         html +
         batch(rows, count, (m, i) => {

@@ -45,7 +45,7 @@ export async function checkJourney({ page, name, origin, pointer, oracle, hosted
     const search = page.locator('main input[type=search]');
     const display = new Intl.NumberFormat('en-US');
     const open = async (id, pattern) => {
-        const button = page.locator('.record button[data-doc="' + id + '"]');
+        const button = page.locator('.record a[data-doc="' + id + '"]');
         await button.scrollIntoViewIfNeeded();
         await button.focus();
         const scroll = await page.evaluate(() => scrollY);
@@ -63,13 +63,17 @@ export async function checkJourney({ page, name, origin, pointer, oracle, hosted
     };
 
     await page.goto(origin + '/efta/#messages', { waitUntil: 'domcontentloaded' });
-    await search.fill(grape.query);
-    await exact('0 matches');
+    await search.waitFor();
     assert.equal(await page.locator('[data-key=sender]').inputValue(), '');
     assert.equal(reads.length, 0);
-    await page.locator('.all-records').click();
+    await search.fill(grape.query);
     await exact('9 records');
-    assert(!reads.includes('text.gz'));
+    await page.waitForFunction(() => document.querySelectorAll('.record:has(.preview mark)').length === 9);
+    assert(await search.evaluate(input => input === document.activeElement));
+    for (const passage of await page.locator('.preview').allTextContents()) {
+        assert(/grape\W+soda/i.test(passage) && passage.length > grape.query.length);
+    }
+    assert((await page.locator('.preview mark').allTextContents()).every(text => /^grape\W+soda$/i.test(text)));
     assert.deepEqual(await results.allTextContents(), grape.first.map(row => row[1]));
     await open(phraseID, /grape\W+soda/i);
     assert(reads.includes('text.gz'));
@@ -77,6 +81,8 @@ export async function checkJourney({ page, name, origin, pointer, oracle, hosted
     await page.keyboard.press('Enter');
     await exact(display.format(pizza.count) + ' records');
     assert.deepEqual(await results.allTextContents(), pizza.first.map(row => row[1]));
+    await page.waitForFunction(() => document.querySelectorAll('.record:has(.preview mark)').length === 10);
+    assert((await page.locator('.preview mark').allTextContents()).every(text => /^pizza$/i.test(text)));
     await open(alternate[1], /^pizza$/i);
     assert(checks.length >= 2 && (await Promise.all(checks)).every(Boolean), 'Unexpected release pointer');
     assert(partials > 0 && reads.includes('positions.gz'));

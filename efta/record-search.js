@@ -42,6 +42,10 @@ export class RecordSearch {
         return this.#request({ type: 'page', page });
     }
 
+    previews(rows) {
+        return this.#request({ type: 'previews', rows });
+    }
+
     passage(row, occurrence = 0) {
         return this.#request({ type: 'passage', row, occurrence });
     }

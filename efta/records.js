@@ -1,5 +1,5 @@
 import { RecordSearch } from './record-search.js';
-import { back, button, esc, field, hint, icon, link, number, row, search } from './ui.js';
+import { archiveSearch, button, esc, field, hint, icon, link, number, row } from './ui.js';
 
 export const client = new RecordSearch();
 let pinned;
@@ -9,17 +9,10 @@ export function leaveRecords() {
     client.cancel();
 }
 
-export function records({ query }) {
-    return back('home', 'Back') +
-        `<h1>All records</h1>
-        <p class="tagline">Search for a word, an exact phrase or a document ID.</p>
-        <form id="record-query">
-            ${search('Search all records', query)}
-            <button class="primary" type="submit">Search</button>
-        </form>
-        <section id="record-results" aria-label="Record results">
-            ${query ? '<p role="status" class="empty">Searching all records…</p>' : ''}
-        </section>`;
+export function records(ctx) {
+    return archiveSearch(ctx) + `<section id="record-results" aria-label="Record results">
+        ${ctx.query ? '<p role="status" class="empty">Searching all records…</p>' : ''}
+    </section>`;
 }
 
 export function collection({ dataset, page, volume }) {
@@ -43,19 +36,53 @@ export function failure(error, passage = false) {
         button(passage ? 'retry-source' : 'retry', 'Retry');
 }
 
-function result(record) {
+function result(record, path) {
     const { id, occurrences } = record;
+    const matches = number(occurrences) + (occurrences === 1 ? ' match' : ' matches');
     return `<article class="record">
-        <div>${hint(collection(record))}<code>${esc(id)}</code></div>
-        <button class="link" data-doc="${esc(id)}">
-            Read passage<span class="sr-only"> in ${esc(id)}, ${number(occurrences)} ${occurrences === 1 ? 'match' : 'matches'}</span>
-            ${icon('more')}
-        </button>
+        <a href="#${esc(path + '&' + field('doc', id))}" data-doc="${esc(id)}" aria-haspopup="dialog">
+            <span class="row record-head"><code>${esc(id)}</code>
+                <span>${matches} ${icon('more')}</span></span>
+            <span class="preview" aria-busy="true">Loading passage…</span>
+            <span class="meta">${esc(collection(record))}</span>
+        </a>
     </article>`;
 }
 
+function fillPreview(anchor, hit) {
+    const preview = anchor.querySelector('.preview');
+    if (!hit) {
+        preview.textContent = 'Preview unavailable. Open this record to retry.';
+    } else if (hit.field === 'id') {
+        anchor.querySelector('code').innerHTML = esc(hit.before) + '<mark>' + esc(hit.match) + '</mark>' + esc(hit.after);
+        preview.textContent = hit.idOnly ? 'Only the document ID is available for this record.' : hit.opening;
+    } else {
+        preview.innerHTML = hit.parts.map((text, i) => i % 2 ? '<mark>' + esc(text) + '</mark>' : esc(text)).join('');
+        if (hit.field === 'alternate') anchor.querySelector('.meta').append(' · Alternate transcription');
+    }
+    preview.removeAttribute('aria-busy');
+}
+
+// Limit work to the current page. Yield between batches so opening a record
+// never waits behind the rest of the results. A failed preview keeps its link.
+export async function showPreviews(context, container) {
+    const anchors = container.querySelectorAll('.record a');
+    for (let i = 0; i < anchors.length; i += 3) {
+        if (!container.isConnected) return;
+        const rows = context.results.slice(i, i + 3).map(record => record.row);
+        let hits;
+        try {
+            hits = await client.previews(rows);
+        } catch (error) {
+            if (error.name === 'AbortError') return;
+        }
+        if (!container.isConnected) return;
+        rows.forEach((_, index) => fillPreview(anchors[i + index], hits?.[index]));
+    }
+}
+
 function renderResults({ count, page, results, plurals }, query, forms) {
-    const changePage = n => 'records&' + field('q', query) + (forms ? '&forms=1' : '') + '&page=' + n;
+    const changePage = n => 'records&' + field('q', query) + (forms ? '&forms=1' : '') + (n > 1 ? '&page=' + n : '');
     const last = Math.ceil(count / 10);
     const toggle = plurals ? `<label class="plurals">
         <input type="checkbox" data-key="forms" ${forms ? 'checked' : ''}>
@@ -64,8 +91,9 @@ function renderResults({ count, page, results, plurals }, query, forms) {
     const status = count ? number(count) + (count === 1 ? ' record' : ' records') :
         'No records match this phrase';
     const interval = last > 1 ? number((page - 1) * 10 + 1) + '–' + number((page - 1) * 10 + results.length) : '';
-    return toggle + row(`<h2 role="status">${status}</h2>`, hint(interval), 'record-count') +
-        results.map(result).join('') +
+    return row(`<h2 role="status">${status}</h2>`, hint(interval), 'record-count') + toggle +
+        (count ? '' : '<p class="minor">Try fewer words or a different spelling. Phrases match words in order.</p>') +
+        results.map(record => result(record, changePage(page))).join('') +
         (last > 1 ? row(
             page > 1 ? link(changePage(page - 1), icon('back') + ' Previous') : '<span></span>',
             hint('Page ' + number(page) + ' of ' + number(last)) +

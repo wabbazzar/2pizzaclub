@@ -96,13 +96,12 @@ export class Store {
         this.hash = hash;
         this.manifest = manifest;
         this.cache = new Map();
+        this.inflight = new Map();
         this.size = 0;
     }
 
     // A Store and its decoded-block LRU belong to exactly one verified release.
     async read(name, start, end, ahead) {
-        const { bytes: total, sha256 } = this.manifest.files[name];
-        const whole = start === undefined;
         const key = [name, start, end].join('/');
         if (this.cache.has(key)) {
             const hit = this.cache.get(key);
@@ -110,6 +109,20 @@ export class Store {
             this.cache.set(key, hit);
             return hit;
         }
+        // Nearby results often share one ID block and one text directory.
+        if (this.inflight.has(key)) return this.inflight.get(key);
+        const pending = this.decode(key, name, start, end, ahead);
+        this.inflight.set(key, pending);
+        try {
+            return await pending;
+        } finally {
+            this.inflight.delete(key);
+        }
+    }
+
+    async decode(key, name, start, end, ahead) {
+        const { bytes: total, sha256 } = this.manifest.files[name];
+        const whole = start === undefined;
         const limit = whole ? total : end - start;
         check(limit > 0 && limit <= 8 * MiB);
         if (!whole) check(Number.isSafeInteger(start) && Number.isSafeInteger(end) && start >= 0 && end <= total);

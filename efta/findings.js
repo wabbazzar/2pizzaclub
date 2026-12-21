@@ -1,18 +1,17 @@
 import {
-    allRecords,
+    archiveSearch,
     back,
     batch,
     contains,
     esc,
     field,
     icon,
-    item,
+    highlight,
     json,
     label,
     link,
     pad,
     row,
-    search,
 } from './ui.js';
 
 // Short reading labels from the mobile review. Preserve the published analysis
@@ -33,6 +32,21 @@ async function results({ query, catalog, count }, rows) {
     const findings = rows.filter((r) =>
         contains([title(r), r.headline, r.quote, r.attribution, r.significance, r.doc_id].join(' '), query)
     );
+    const name = key => ({ name }) => link(field(key, name),
+        '<span>' + highlight(name, query) + '</span>' + icon('more'), 'catalog');
+    const excerpt = r => {
+        const hit = [r.quote, r.significance, r.attribution, r.headline, r.doc_id].find(text => contains(text, query));
+        let preview = '';
+        if (hit && hit !== title(r)) {
+            const start = hit.toLowerCase().indexOf(query.toLowerCase());
+            const end = start + query.length;
+            const before = start > 70 ? '…' + hit.slice(start - 70, start).replace(/^\S*\s/, '') : hit.slice(0, start);
+            const after = end + 100 < hit.length ? hit.slice(end, end + 100).replace(/\s\S*$/, '') + '…' : hit.slice(end);
+            preview = '<small class="guide-preview">' + highlight(before + hit.slice(start, end) + after, query) + '</small>';
+        }
+        return link(findingPath(r), `<span class="num">${pad(r.rank)}</span>
+            <span>${highlight(title(r), query)}${preview}</span>${icon('more')}`, 'catalog');
+    };
     const ids = (await json('document-ids.json')).filter((id) => contains(id, query));
     const section = (name, items, render) =>
         items.length
@@ -40,16 +54,15 @@ async function results({ query, catalog, count }, rows) {
             : '';
     const total = people.length + topics.length + findings.length + ids.length;
     const status = total + (total === 1 ? ' result' : ' results') + ' in this guide';
-    return `${row('<span role="status" class="meta">' + status + '</span>', allRecords(query), 'scope')}
-        <div class="sheet">${section('People', people, (p) => item(field('person', p.name), p.name))}
-        ${section('Topics', topics, (p) => item(field('topic', p.name), p.name))}</div>
-        ${section('Findings', findings, entry)}
-        ${section('Documents', ids, (id) => `<button class="link wide person" data-doc="${esc(id)}"><code>${esc(id)}</code>${icon('more')}</button>`)}
-        ${link('messages&' + field('q', query), 'Search in Messages ' + icon('arrow'))}`;
+    return `<p role="status" class="meta scope">${status}</p>
+        <div class="sheet">${section('People', people, name('person'))}
+        ${section('Topics', topics, name('topic'))}</div>
+        ${section('Findings', findings, excerpt)}
+        ${section('Documents', ids, (id) => `<button class="link wide person" data-doc="${esc(id)}" data-quote="${esc(query)}"><code>${highlight(id, query)}</code>${icon('more')}</button>`)}`;
 }
 
 export async function findings(ctx) {
-    const { view, detail, params, query } = ctx;
+    const { view, detail, query } = ctx;
     const {
         page: { rows },
     } = await json('deepread.json');
@@ -80,8 +93,7 @@ export async function findings(ctx) {
     if (view === 'all')
         return back('home', 'Findings') + '<h1>All findings</h1>' + rows.map(entry).join('');
     const first = rows[0];
-    const top = `<h1>The Epstein files</h1><p class="tagline">A guide to the released documents and messages.</p>
-        ${search('Search names, topics or IDs', params.get('q'))}`;
+    const top = archiveSearch(ctx);
     if (query) return top + (await results(ctx, rows));
     return (
         top +

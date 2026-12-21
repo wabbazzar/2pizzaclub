@@ -71,16 +71,19 @@ self.addEventListener('fetch', (event) => {
     // visitor one deploy behind, so deep links to chapters that didn't exist
     // in the cached index.html landed at the top of the page. Cache is the
     // offline fallback only.
-    if (req.mode === 'navigate') {
+    // Archive modules and their stylesheet ship together. Revalidate them
+    // on the first visit after a deploy, including the search worker.
+    const archiveAsset = /^\/efta\/[\w-]+\.(js|css)$/.test(url.pathname);
+    if (req.mode === 'navigate' || archiveAsset) {
         event.respondWith(
             caches.open(CACHE).then((cache) =>
-                fetch(req).then((res) => {
+                fetch(req, archiveAsset ? { cache: 'no-cache' } : {}).then((res) => {
                     if (res && res.ok && res.type === 'basic') {
                         cache.put(req, res.clone());
                     }
                     return res;
                 }).catch(() =>
-                    cache.match(req).then((cached) => cached || cache.match('/index.html'))
+                    cache.match(req).then((cached) => cached || (archiveAsset ? Response.error() : cache.match('/index.html')))
                 )
             )
         );

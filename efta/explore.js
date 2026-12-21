@@ -93,7 +93,7 @@ function directory({ catalog, view, params, query, active }) {
     return (
         row('<h1>' + (people ? 'People' : 'Topics') + '</h1>', filters(active)) +
         `<p class="tagline">${people ? 'A mention in a document does not establish wrongdoing.' : 'Keyword matches include OCR errors and incidental references.'}</p>` +
-        search('Search ' + directoryEntries.length + (people ? ' names' : ' topics'), params.get('q')) +
+        search('Filter ' + directoryEntries.length + (people ? ' names' : ' topics'), params.get('q')) +
         row(
             `<span role="status">${hint(entries(names.length, view))}</span>`,
             people
