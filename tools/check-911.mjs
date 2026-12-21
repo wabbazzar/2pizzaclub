@@ -1,0 +1,48 @@
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import { selectEvents, through } from '../911/chronology.mjs';
+
+const path = name => new URL('../' + name, import.meta.url);
+const read = name => JSON.parse(readFileSync(path(name)));
+const events = read('911/events.json');
+const { records } = read('bundle.json');
+const ids = new Set();
+function checkDate(date, time = false) {
+    assert.match(date, /^\d{4}(-\d\d(-\d\d(T\d\d:\d\d(:\d\d)?)?)?)?$/);
+    assert(time || !date.includes('T'));
+    const utc = new Date(date.includes('T') ? date + 'Z' : date);
+    assert(utc.toISOString().startsWith(date), date);
+}
+for (const e of events) {
+    assert.match(e.id, /^[a-z0-9-]+$/);
+    assert(!ids.has(e.id), e.id);
+    ids.add(e.id);
+    for (const field of ['track', 'title', 'text']) {
+        assert(e[field]?.trim(), e.id);
+        assert.doesNotMatch(e[field], /\breel\b|the (post|video)\b|@\w|\[\[/i);
+    }
+    checkDate(e.date, true);
+    if (e.published !== null) checkDate(e.published);
+    const file = e.record + '.json';
+    const r = records[file];
+    assert.equal(r?.id, e.record);
+    assert(Number.isInteger(e.source));
+    const s = r.sources[e.source];
+    assert(s?.label && s.type !== 'reel', e.id);
+    assert.deepEqual(s, read('sources/evidence/' + file).sources[e.source], e.id);
+    assert.match(s.url, /^https?:\/\//);
+    assert.equal(s.url, e.url, 'Check source order or URL for ' + e.id);
+    if (s.clip) assert(existsSync(path('sources/' + s.clip)), e.id);
+}
+assert.equal(through('2004-02'), '2004-02-29');
+assert.equal(through('2001'), '2001-12-31');
+const zim = events.filter(e => e.record === '2001-zim-001');
+assert.equal(zim.length, 2);
+assert.equal(selectEvents(zim, {until:'2001-10-30'}).length, 0);
+assert.equal(selectEvents(zim, {until:'2001-10-31'}).length, 2);
+assert(!selectEvents(events, {until:'2026-01-01'}).some(e => !e.published));
+assert.equal(selectEvents(events, {order:'source'}).at(-1).published, null);
+const day = selectEvents(events, {period:'day'});
+assert.equal(day[0].id, 'flight-11-departure');
+assert(day.findIndex(e => e.id === 'building-7-collapse') > 0);
+console.log(events.length, 'events,', day.length, 'on September 11,', events.filter(e => !e.published).length, 'undated sources');

@@ -67,3 +67,6 @@ Run with execute-ticket.
 
 1. Plan — compare the full Virginia clipping, capture and card. Narrow the claim, add shared instructions and rebuild. Builder: inline (short edits + independent gates).
    Verified 3,829 indexed sentences, 5/5 fixtures, 474 records and 170 captures. At 390 and 1280 px the root returned 200, rendered April and two weeks, and lexical search found one matching card. External assets blocked.
+
+2. Plan — a279bd1 passed. Join selected events to the exact evidence source, verify date precision, clips and coverage, log exclusions. Builder: subagent (1 agent), integration and gates inline.
+   34 events, 15 on September 11. Thirteen cited sources have no publication date here. Verified the complete Zim passage and the school account against the images and the appointment against the interview quote. The Flight 11 clip distinguishes nine attendants from two pilots.
