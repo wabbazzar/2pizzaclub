@@ -7,7 +7,7 @@
         "september-11",
         "israel"
     ],
-    "claim": "Zim-American Israeli Shipping Co., the U.S. subsidiary of the Israeli national shipping line, vacated its offices on the 16th–17th floors of WTC 1 (North Tower) approximately one week before September 11, 2001 — breaking its lease (which ran through year-end) at a reported $50,000 cost — and relocated its North American headquarters to Norfolk, Virginia.",
+    "claim": "Zim-American Israeli Shipping Co. announced plans in April 2001 to open its U.S. headquarters in Norfolk, Virginia. The Virginia Economic Development Partnership reported in October that the company had completed its move from New York’s World Trade Center two weeks before the September 11 attacks.",
     "sources": [
         {
             "label": "Crain's New York Business — “Zim-American Israeli ships itself out of NY” (Apr 9, 2001)",
@@ -18,7 +18,7 @@
             "label": "Virginia Economic Development Partnership — “Governor Gilmore Welcomes Zim-American Israeli Shipping Co. To Norfolk” (Oct 2001)",
             "type": "primary",
             "url": "https://www.vedp.org/press-release/2001-10/norfolk-zim-american-israeli-shipping",
-            "quote": "The firm completed its move to Norfolk from New York City's World Trade Center two weeks before the September 11th terrorist attacks.",
+            "quote": "Zim-American Israeli Shipping Co. announced in April that it would invest $6.2 million to locate in the new building and would hire 235 people to work in this facility. The firm completed its move to Norfolk from New York City's World Trade Center two weeks before the September 11th terrorist attacks.",
             "clip": "clips/2001-zim-001-01.png",
             "clip_status": "ok-exact"
         },
@@ -28,6 +28,6 @@
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
         }
     ],
-    "status": "primary-link-pending",
-    "notes": "Crain's article (April 2001) is the contemporaneous announcement; VEDP press release confirms the Norfolk arrival. Move timing relative to 9/11 (~1 week before) is consistently reported but I have not yet fetched and verbatim-confirmed either URL — flagged as primary-link-pending. The reel's framing implies foreknowledge; the underlying real-estate move and date are well-documented but the inference of foreknowledge is not. [meta tags removed from themes array, kept here for record state: contested]"
+    "status": "verified",
+    "notes": "Reviewed the saved Virginia release excerpt on 2026-12-21. Coverage limited to the announcement and relocation. See the September research log for disposition of other details."
 }

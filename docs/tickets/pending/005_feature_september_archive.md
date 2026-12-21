@@ -64,3 +64,6 @@ Preflight on 2026-12-21 used a scratch copy, cached transformer, remote fetch di
 ## Ledger
 
 Run with execute-ticket.
+
+1. Plan — compare the full Virginia clipping, capture and card. Narrow the claim, add shared instructions and rebuild. Builder: inline (short edits + independent gates).
+   Verified 3,829 indexed sentences, 5/5 fixtures, 474 records and 170 captures. At 390 and 1280 px the root returned 200, rendered April and two weeks, and lexical search found one matching card. External assets blocked.

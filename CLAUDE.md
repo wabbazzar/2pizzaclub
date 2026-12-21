@@ -2,6 +2,16 @@
 
 A sourced editorial timeline. Static site: plain HTML + CSS + ES modules. No build step. Deployed via GitHub Pages with custom domain `https://2pizzaclub.com`.
 
+## Authoring a shared evidence archive
+
+The timeline and the research assistant are two ways to read the same evidence. A reader should be able to follow each assertion back to the passage that supports it.
+
+- Start with the local archive. Read the surrounding passage, check the speaker and keep stable record IDs. A reel, search hit, model answer or repeated account is a lead. Preserve original captures and provenance. Promote only the independently supported part of a claim.
+- Separate event time from the date of each account, release or correction. Preserve uncertainty and precision. A later recollection belongs to its speaker. Distinguish an observation, an interpretation and a finding. Shared dates, associations and nationality alone establish no intent or coordination.
+- When sources disagree, compare them side by side. Retain material disagreements with attribution. Correct editorial errors at the source. Log discarded details, the reason and what new evidence would reopen them in the research backlog. Check that log before revisiting a lead.
+- Keep reader copy and retrieval grounded in cited evidence. Report gaps explicitly. Keep unreviewed leads separate from answers. Link related events through evidence, preserve source dates in filtered views and rebuild both search artifacts after record edits. Test a supported question and a missing one. Reserve model training until independent evaluation shows a need.
+- For September 11 work, consult `tools/september-research.md` and `911/events.json` before adding material. Keep this section synchronized in AGENTS.md and CLAUDE.md.
+
 ## Repository layout
 
 ```
