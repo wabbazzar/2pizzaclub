@@ -14,7 +14,7 @@ Look through the aisle toward the same window. Three people are visible between 
 **What we have**\
 A saved video reproduces this view. Our archive attributes the photograph to Gelitin’s *The B-Thing* (published in 2001). Match it to the original page, photographer and caption before naming anyone in the frame or dating the exposure. The saved group thumbnail is from 2014. Keep the cartons unlabelled and the wooden platform simple until we can see the original exterior view.
 
-[Studio record](../911/#north-tower-studio) · [Eyewitness excerpt](../sources/clips/2000-gelitin-001-01.png) · [Account of the boxes](../sources/clips/2000-gelitin-boxes-001-00.png) · [Book reference in the archive](https://www.perrotin.com/en/artists/gelitin/artworks/the-b-thing-2001-photography-37482)
+[Play the sketch · 16 seconds](../911/studio/) · [Studio record](../911/#north-tower-studio) · [Eyewitness excerpt](../sources/clips/2000-gelitin-001-01.png) · [Account of the boxes](../sources/clips/2000-gelitin-boxes-001-00.png) · [Book reference in the archive](https://www.perrotin.com/en/artists/gelitin/artworks/the-b-thing-2001-photography-37482)
 
 ## How surprising is it?
 

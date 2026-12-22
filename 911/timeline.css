@@ -171,3 +171,11 @@ footer { padding:2rem 0 4rem }
 
 #passages .why { padding:1rem; border:0; background:var(--paper); max-width:51rem }
 #passages .why a { font-size:.9rem }
+
+.watch { display:inline-flex; align-items:center; width:fit-content; background:var(--yellow); color:var(--ink); font-size:.94rem; border-radius:2rem; padding:.75rem 1.1rem; margin-top:1.15rem; text-decoration:none }
+.watch small { margin-left:.75rem; font:700 .8rem var(--mono) }
+.watch:hover { background:var(--paper) }
+.source > .watch { display:inline-flex; margin:0 0 1rem; color:var(--ink) }
+@media(max-width:850px) {
+    .watch { font-size:.85rem; padding:.7rem .9rem; margin-top:.7rem }
+}

@@ -54,6 +54,9 @@ function eventRow(e, until) {
     summary.append(stamp('Event', e.date), event, stamp('Source', e.published));
 
     const box = element('div', '', 'source');
+    if (e.id === 'north-tower-studio' && !until) {
+        box.append(document.querySelector('.heading .watch').cloneNode(true));
+    }
     // Supplementary context has no publication date.
     if (e.why && !until) box.append(whySection(e));
     const link = element('a', e.citation.label + ' ↗');
