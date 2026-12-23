@@ -1,3 +1,4 @@
+import { questionsFor } from '../questions.js';
 import { drawLine } from './line.js';
 
 const canvas = document.querySelector('canvas');
@@ -6,6 +7,8 @@ const seek = document.querySelector('#time');
 const play = document.querySelector('#play');
 const story = document.querySelector('#story');
 const photo = document.querySelector('figure');
+const questions = document.querySelector('#questions');
+const mark = document.querySelector('.mark path');
 const clock = document.querySelector('output');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const points = drawLine();
@@ -18,6 +21,15 @@ const beats = [
     [13000, 'The book', 'The group published photographs of the project in 2001 in a book called The B-Thing.']
 ];
 let active = -1, elapsed = 0, last = 0, frame, photoReady = false;
+// Keep playback usable while loading the shared event record.
+fetch('../events.json?v=5').then(response => response.json()).then(events => {
+    const studio = events.find(e => e.id === 'north-tower-studio');
+    questions.append(questionsFor(studio, {includeLeads:true}));
+    render(elapsed);
+}).catch(() => {
+    // The permanent record link remains available if the data request fails.
+    console.warn('The studio questions could not load.');
+});
 const controls = beats.map(([,name], i) => {
     const b = document.createElement('button');
     const number = document.createElement('small');
@@ -57,6 +69,13 @@ function render(t) {
         controls.forEach((b,n) => b.setAttribute('aria-current', n===active));
         story.textContent = beats[i][2];
     }
+    const finished = elapsed === end && questions.childElementCount > 0;
+    if (story.hidden !== finished) {
+        story.hidden = finished;
+        questions.hidden = !finished;
+        if (!finished) questions.querySelectorAll('details').forEach(item => item.open = false);
+    }
+    mark.style.strokeDashoffset = 1 - ease(elapsed, 14500, 15750);
     const reveal = photoReady ? ease(elapsed,13000,14400) : 0;
     photo.hidden = reveal===0;
     if (reveal) {
@@ -185,5 +204,12 @@ new ResizeObserver(() => {
     canvas.height = Math.round(canvas.width*560/740);
     render(elapsed);
 }).observe(canvas);
-if (reduced.matches) render(end);
+function showQuestions() {
+    stop();
+    render(end);
+}
+window.addEventListener('hashchange', () => {
+    if (location.hash === '#questions') showQuestions();
+});
+if (reduced.matches || location.hash === '#questions') showQuestions();
 else toggle();

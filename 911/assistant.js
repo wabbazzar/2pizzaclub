@@ -1,3 +1,4 @@
+import { questionsFor } from './questions.js';
 // Static deployments never need to connect to a local model. The preview
 // service returns cited archive text, never generated HTML or executable links.
 const get = id => document.getElementById(id);
@@ -28,7 +29,7 @@ function showPassage(passage) {
     return article;
 }
 
-export function setup(events, whySection, filter) {
+export function setup(events, filter) {
     const form = get('assistant');
     const input = get('question');
     const scope = get('scope');
@@ -87,14 +88,14 @@ export function setup(events, whySection, filter) {
             passages.replaceChildren(...result.map(showPassage));
             const ids = [...new Set(result.map(p => p.record))].filter(id =>
                 events.some(event => event.record === id));
-            // The editor's note belongs to a particular event, even when
+            // The questions belong to a particular event, even when
             // several events share an evidence record.
-            const notes = events.filter(event => event.why && ids.includes(event.record)
+            const notes = events.filter(event => event.questions && ids.includes(event.record)
                 && (!request.events || (request.events.includes(event.id) && !filters.get('until'))));
             if (/\b(why|significan(?:ce|t)|relevan(?:ce|t)|matter|important)\b/i.test(question)) {
-                passages.prepend(...notes.map(whySection));
+                passages.prepend(...notes.map(event => questionsFor(event)));
             } else {
-                passages.append(...notes.map(whySection));
+                passages.append(...notes.map(event => questionsFor(event)));
             }
             show.hidden = !ids.length;
             show.onclick = () => filter(ids, filters);

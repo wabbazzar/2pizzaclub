@@ -36,13 +36,21 @@ for (const e of events) {
     assert.deepEqual(s, read('sources/evidence/' + file).sources[e.source], e.id);
     assert.match(s.url, /^https?:\/\//);
     assert.equal(s.url, e.url, 'Check source order or URL for ' + e.id);
-    if (e.why) {
-        assert(e.why.text.trim());
-        const extra = r.sources[e.why.source];
+    for (const q of e.questions || []) {
+        for (const field of ['prompt','account','credit','gap']) assert(q[field].trim(), e.id);
+        const extra = r.sources[q.source];
         assert(extra.label && extra.type !== 'reel' && extra.type !== 'capture');
-        assert.match(extra.url, /^https?:\/\//);
-        assert.equal(extra.url, e.why.url);
-        assert.deepEqual(extra, read('sources/evidence/' + file).sources[e.why.source]);
+        assert.equal(extra.url, q.url);
+        assert.equal(extra.clip, q.clip);
+        assert(existsSync(path('sources/' + q.clip)));
+        assert.deepEqual(extra, read('sources/evidence/' + file).sources[q.source]);
+        if (q.lead) {
+            assert(q.lead.text.trim() && q.lead.credit.trim());
+            assert.match(q.lead.capture, /^[A-Za-z0-9_-]+$/);
+            const dir = 'sources/captures/' + q.lead.capture;
+            assert(read(dir + '/meta.json').evidence_records.includes(e.record));
+            assert(existsSync(path(dir + '/transcript.txt')));
+        }
     }
     if (s.clip) assert(existsSync(path('sources/' + s.clip)), e.id);
 }

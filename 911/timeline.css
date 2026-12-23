@@ -159,18 +159,13 @@ footer { padding:2rem 0 4rem }
     nav img { display:none }
     nav a:first-child { font-size:.96rem }
 }
-.why { border-bottom:1px solid var(--rule); padding-bottom:1rem; margin:0 0 1rem }
-.why .topic { display:block; margin-bottom:.3rem }
-.source h3, #passages .why h3 { font:bold 1.3rem var(--serif); margin:0 }
-.why p, #passages .why p, #engine p { margin:.45rem 0 }
+#engine p { margin:.45rem 0 }
 #engine { border:0; font-size:.89rem; max-width:48rem }
 #engine summary { display:inline-block; color:var(--blue); font-weight:bold; border:0; padding:.35rem 0 }
 #engine summary::after { font-size:1rem; margin-left:.5rem }
 #passages h3 { margin:.25rem 0; font:bold .82rem var(--sans); color:var(--blue) }
 #passages article:has(blockquote) { border-color:var(--blue) }
 
-#passages .why { padding:1rem; border:0; background:var(--paper); max-width:51rem }
-#passages .why a { font-size:.9rem }
 
 .watch { display:inline-flex; align-items:center; width:fit-content; background:var(--yellow); color:var(--ink); font-size:.94rem; border-radius:2rem; padding:.75rem 1.1rem; margin-top:1.15rem; text-decoration:none }
 .watch small { margin-left:.75rem; font:700 .8rem var(--mono) }

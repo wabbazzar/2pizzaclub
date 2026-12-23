@@ -42,7 +42,15 @@ try {
         await page.mouse.move(rect.x+rect.width*.45,rect.y+60,{steps:6});
         await page.mouse.up();
         assert(Number(await page.inputValue('#time'))<9000);
+        const questions = page.locator('#questions');
+        assert(await questions.isHidden());
         await page.fill('#time','16000');
+        await questions.waitFor();
+        assert.equal(await questions.locator('summary').count(),3);
+        for (const q of await questions.locator('summary').all()) await q.click();
+        assert.match(await questions.innerText(), /contents of the boxes remain unknown/);
+        assert.match(await questions.innerText(), /Who checked deliveries/);
+        assert.equal(await questions.locator('a').count(),4);
         if (preview) {
             await page.locator('figure img').waitFor();
             assert(await page.locator('figure img').evaluate(img => img.naturalWidth>0));
@@ -50,6 +58,10 @@ try {
         await checkFit();
         await page.getByRole('button',{name:'Replay'}).click();
         assert(Number(await page.inputValue('#time'))<2000);
+        assert(await questions.isHidden());
+        await page.goto(new URL('studio/#questions',base).href);
+        await questions.waitFor();
+        assert.equal(await page.inputValue('#time'),'16000');
         await page.emulateMedia({reducedMotion:'reduce'});
         await page.reload();
         await page.waitForSelector('button[aria-label="Replay"]');

@@ -19,11 +19,40 @@
     "track": "Buildings",
     "title": "A balcony on the 91st floor",
     "text": "Wikipedia’s account of the art collective Gelitin describes a temporary wooden balcony at its North Tower studio. The group leased the space through a Lower Manhattan Cultural Council residency.",
-    "why": {
-      "text": "Photos of Gelitin’s studio came up in discussions about who had access to the North Tower before 9/11. Why were there cardboard boxes stacked to the ceiling? According to Spike Art Magazine, the artists used them to hide the balcony they were building.",
-      "source": 0,
-      "url": "https://spikeartmagazine.com/articles/one-work-gelatin-s-the-b-thing"
-    },
+    "questions": [
+      {
+        "prompt": "What was inside the boxes?",
+        "account": "Spike Art Magazine describes how the artists stacked the boxes to hide the balcony they were building.",
+        "source": 0,
+        "clip": "clips/2000-gelitin-boxes-001-00.png",
+        "url": "https://spikeartmagazine.com/articles/one-work-gelatin-s-the-b-thing",
+        "credit": "Spike Art Magazine · Studio account",
+        "gap": "The contents of the boxes remain unknown.",
+        "lead": {
+          "text": "In a recording shared by Jake Shields in September 2026, a speaker interpreted the marking “BB-18” as identifying electrical fuse holders and suggested a possible use in demolition.",
+          "capture": "DdKnybcP6FS",
+          "credit": "Transcript · 0:58–1:22"
+        }
+      },
+      {
+        "prompt": "How did Gelitin get access?",
+        "account": "Wikipedia’s account of Gelitin describes a six-month lease through the Lower Manhattan Cultural Council’s artist residency program.",
+        "source": 1,
+        "clip": "clips/2000-gelitin-boxes-001-01.png",
+        "url": "https://en.wikipedia.org/wiki/Gelitin",
+        "credit": "Wikipedia · Residency and lease",
+        "gap": "What alterations did the lease allow? The archive lacks a copy of the signed agreement."
+      },
+      {
+        "prompt": "What security checks were in place?",
+        "account": "Wikipedia describes the artists removing a window pane on the 91st floor to install the wooden balcony.",
+        "source": 1,
+        "clip": "clips/2000-gelitin-boxes-001-01.png",
+        "url": "https://en.wikipedia.org/wiki/Gelitin",
+        "credit": "Wikipedia · Window removal",
+        "gap": "Who checked deliveries? How often did staff inspect the studio? The archive lacks inspection logs and work orders for this project."
+      }
+    ],
     "url": "https://en.wikipedia.org/wiki/Gelitin"
   },
   {

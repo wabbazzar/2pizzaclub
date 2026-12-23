@@ -57,10 +57,13 @@ try {
             const text = await event.locator('.event').evaluate(el => el.lastChild.textContent);
             const response = await submit('what is the significance of this event: ' + title + ' ' + text);
             assert.equal(response.status(), 200);
-            const note = page.locator('#passages > .why:first-child');
+            const note = page.locator('#passages > .questions:first-child');
             await note.waitFor();
-            assert.equal(await note.locator('p').textContent(), await event.locator('.why p').textContent());
-            assert.equal(await note.locator('a').getAttribute('href'), await event.locator('.why a').getAttribute('href'));
+            assert.equal(await note.locator('.lead').count(), 0);
+            await note.locator('summary').first().click();
+            assert.equal(await note.locator('p').first().textContent(), await event.locator('.questions p').first().textContent());
+            assert.equal(await note.locator('a').first().getAttribute('href'), await event.locator('.questions a').first().getAttribute('href'));
+            assert.doesNotMatch(await page.locator('#passages').textContent(), /BB-18|camouflage, not the cargo/);
             await fits();
             await page.click('#clear-answer');
         }

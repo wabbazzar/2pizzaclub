@@ -10,9 +10,11 @@ Local review, December 21, 2026. This is the author queue for the first edition 
 4. Set `published` to when that particular source became public. Keep only the year or month if needed. Use null if unknown. An internal memo’s drafting date, an accounting period, a court signature and the date a clip was saved are all insufficient on their own. A cutoff can establish only which selected sources are dated by then. It cannot establish what everyone knew.
 5. Run `node tools/check-911.mjs` and read the rendered citation. After changing evidence records, follow the data rebuilds in `.agents/gates.md`. Add the disposition of each discarded claim below. Preserve original captures.
 
-### Why this is here
+### Claims & Questions
 
-When a reader could reasonably wonder why an event belongs, add a short authored `why` object with `text`, `source` and `url`. Name the question that drew attention to the event, then explain what a specific account describes. Use everyday language and positive statements. Keep discarded explanations in the research log. The studio entry shows how to cite a separate account for the context. Its sources are undated in the timeline, so a date cutoff excludes the entry. Review both dates before adding a dated example.
+Use the event’s `questions` array for the sketch ending, timeline and assistant. Write a plain `prompt`, a sourced `account` and a specific `gap`. Check the `source` index, `url`, local `clip` and visible `credit` against the evidence record. The optional `lead` preserves an attributed allegation separately with its capture ID and transcript location. The assistant omits leads. Date-filtered views omit this supplementary material because its source dates vary.
+
+For Gelitin, `DdKnybcP6FS/transcript.txt` lines 17–21 (00:58–01:22) document a speaker’s interpretation of a marking as indicating fuse holders and a suggestion about their possible use. The recording is the source for the allegation only. The box contents remain unknown. Keep studio tenancy, permission to alter windows, and inspections separate. Look for the signed lease, building work orders, delivery logs and inspection records before describing how security operated. The reported council denial needs the original memo. The archive’s saved Spike excerpt and the residency account support the studio scene.
 
 ## Priority 1 · Establish the sequence
 

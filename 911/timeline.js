@@ -1,5 +1,6 @@
-import { selectEvents, periodOf } from './chronology.mjs?v=3';
+import { selectEvents, periodOf } from './chronology.mjs?v=5';
 
+import { questionsFor } from './questions.js';
 import { browse, selectEvent } from './harbor.js';
 
 const byId = id => document.getElementById(id);
@@ -33,17 +34,6 @@ function stamp(label, date) {
     return node;
 }
 
-function whySection(e) {
-    const context = element('section', '', 'why');
-    const reference = element('a', e.why.label + ' ↗');
-    reference.href = e.why.url;
-    reference.target = '_blank';
-    reference.rel = 'noopener noreferrer';
-    context.append(element('small', 'Editor’s note · ' + e.title, 'topic'),
-        element('h3', 'Why this is here'), element('p', e.why.text), reference);
-    return context;
-}
-
 function eventRow(e, until) {
     const item = element('details');
     item.dataset.record = e.record;
@@ -58,7 +48,7 @@ function eventRow(e, until) {
         box.append(document.querySelector('.heading .watch').cloneNode(true));
     }
     // Supplementary context has no publication date.
-    if (e.why && !until) box.append(whySection(e));
+    if (e.questions && !until) box.append(questionsFor(e, {includeLeads:true}));
     const link = element('a', e.citation.label + ' ↗');
     link.href = e.url;
     link.target = '_blank';
@@ -140,15 +130,10 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json'), read('../bundle.json')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=5'), read('../bundle.json?v=5')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);
-        if (e.why) {
-            const context = bundle.records[e.record + '.json'].sources[e.why.source];
-            if (!context || ['capture', 'reel'].includes(context.type) || context.url !== e.why.url) throw Error(e.id);
-            e.why.label = context.label;
-        }
         return { ...e, citation };
     });
     for (const track of [...new Set(events.map(e => e.track))].sort()) {
@@ -156,7 +141,7 @@ async function start() {
     }
     // Only a private Tailscale preview has an inference endpoint.
     if (location.hostname.endsWith('.ts.net') && location.protocol === 'https:') {
-        import('./assistant.js?v=3').then(({setup}) => setup(events, whySection, (ids, filters) => {
+        import('./assistant.js?v=5').then(({setup}) => setup(events, (ids, filters) => {
             filters.set('records', ids.join(','));
             setFilters(filters);
             rows.querySelector('summary')?.focus();

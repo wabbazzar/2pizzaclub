@@ -56,7 +56,13 @@ try {
         await page.locator('#position').press('Home');
         await page.locator('#position').press('ArrowRight');
         await page.locator('#position').press('Enter');
-        await page.locator('#north-tower-studio[open] .why a[href*="spikeartmagazine.com"]').waitFor();
+        const questions = page.locator('#north-tower-studio[open] .questions');
+        await questions.waitFor();
+        assert.equal(await questions.locator('details').count(), 3);
+        await questions.locator('summary').first().click();
+        await questions.locator('a[href*="gelitin-boxes-001-00.png"]').waitFor();
+        assert.match(await questions.locator('.lead').innerText(), /Unverified claim/i);
+        assert.match(await questions.locator('.lead a').getAttribute('href'), /DdKnybcP6FS.*transcript/);
         await fits();
         assert(await page.locator('#status').getAttribute('aria-live'));
         assert.equal(await page.locator('#order').inputValue(), 'event');
