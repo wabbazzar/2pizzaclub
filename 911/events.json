@@ -8,6 +8,37 @@
     "track": "Policy",
     "title": "A proposal for Israel’s regional policy",
     "text": "The authors of A Clean Break described removing Saddam Hussein from power in Iraq as “an important Israeli strategic objective in its own right.”",
+    "questions": [
+      {
+        "prompt": "What did the authors want for Iraq?",
+        "account": "The paper describes removing Saddam Hussein from power as “an important Israeli strategic objective in its own right.”",
+        "source": 0,
+        "url": "https://www.dougfeith.com/docs/Clean_Break.pdf",
+        "credit": "A Clean Break · Full paper",
+        "gap": "How did they expect it to happen, and who would act? The archive links to the paper but has no saved copy of the page."
+      },
+      {
+        "prompt": "Who was in the study group?",
+        "account": "The record names Richard Perle as its leader, with Douglas Feith, James Colbert, Charles Fairbanks Jr., Jonathan Torop, David Wurmser and Meyrav Wurmser.",
+        "source": 0,
+        "url": "https://www.dougfeith.com/docs/Clean_Break.pdf",
+        "credit": "A Clean Break · Full paper",
+        "gap": "Who drafted which section? The archive lacks drafts, meeting notes and a photograph of the group from 1996."
+      },
+      {
+        "prompt": "What did Netanyahu do with it?",
+        "account": "The record describes a paper presented to Benjamin Netanyahu as he became prime minister in 1996.",
+        "source": 0,
+        "url": "https://www.dougfeith.com/docs/Clean_Break.pdf",
+        "credit": "A Clean Break · Full paper",
+        "gap": "Which recommendations did he adopt? The archive has no reply from him and no government decision that cites the paper.",
+        "lead": {
+          "text": "In a recording shared by Cole Soiney in April 2026, a speaker attributed the strategy to Netanyahu and neoconservatives and summarized it as “we have to regime change them.”",
+          "capture": "DW_wtx6jTP5",
+          "credit": "Transcript · 1:50–1:56"
+        }
+      }
+    ],
     "url": "https://www.dougfeith.com/docs/Clean_Break.pdf"
   },
   {

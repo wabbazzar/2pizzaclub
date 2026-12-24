@@ -1,28 +1,9 @@
+import { pen, trace, dot, ease } from '../pen.js?v=3';
+
 // The sheet is 3 panels wide. Each point continues from the previous tip,
 // including the transitions across the gutters. Times mark drawing beats.
-export function drawLine() {
-    const points = [];
-    let offset = 0, start = 0, time = 0, length = 0;
-    function line(...xy) {
-        for (let i = 0; i < xy.length; i += 2) {
-            const x = xy[i] + offset, y = xy[i+1];
-            const last = points.at(-1);
-            if (last) length += Math.hypot(x-last.x, y-last.y);
-            points.push({x, y, length});
-        }
-    }
-    function beat(end) {
-        const base = points[start].length;
-        for (let i = start; i < points.length; i++)
-            points[i].time = time + (end-time) * (points[i].length-base) / (length-base);
-        start = points.length-1;
-        time = end;
-    }
-    function hold(end) {
-        points.push({...points.at(-1), time:end});
-        start++;
-        time = end;
-    }
+function drawLine() {
+    const {line, beat, hold, shift, ink} = pen();
     function tower(x, y, base, antenna) {
         line(x,base, x,y+9, x+24,y, x+109,y, x+109,base, x+24,base, x+24,y);
         if (antenna) {
@@ -82,7 +63,7 @@ export function drawLine() {
     beat(3420);
     hold(3980);
 
-    offset = 840;
+    shift(840);
     line(-86,457, -43,462, 24,462, 37,467, 73,467);
     beat(4600);
     // The street far below, then the projecting wooden platform.
@@ -113,7 +94,7 @@ export function drawLine() {
     beat(7240);
     hold(7980);
 
-    offset = 1680;
+    shift(1680);
     line(-72,477, 0,478,65,485);
     beat(8600);
     // Two walls of cartons converge on the bright window. Each row follows
@@ -172,21 +153,76 @@ export function drawLine() {
         434,402,454,402,573,507,633,508);
     beat(12550);
     hold(16000);
-    // Subdivide long runs and add stable pencil drift. Scrubbing in either
-    // direction visits the same marks, down to the small irregularities.
-    const ink = [points[0]];
-    for (let i=1; i<points.length; i++) {
-        const a=points[i-1], b=points[i];
-        const n=Math.ceil((b.length-a.length)/9);
-        for (let j=1; j<n; j++) {
-            const u=j/n;
-            ink.push({
-                time:a.time+(b.time-a.time)*u,
-                x:a.x+(b.x-a.x)*u+.48*Math.sin(i*32+j*1.4),
-                y:a.y+(b.y-a.y)*u+.48*Math.cos(i*11+j*1.2)
-            });
-        }
-        ink.push(b);
-    }
-    return ink;
+    return ink();
 }
+
+const ink = drawLine();
+
+export default {
+    title:'A balcony on <br>the <em>91st</em> floor',
+    date:'March 2000',
+    place:'North Tower &nbsp; / &nbsp; Manhattan',
+    alt:'A single line traces the Manhattan skyline, a small platform projecting from a tower window and a studio with cartons stacked on both sides.',
+    end:16000,
+    // Start, label, text and the completed frame for a paused selection.
+    beats:[
+        [0, 'Skyline', 'The Austrian art collective Gelitin leased a studio on the 91st floor through the Lower Manhattan Cultural Council.', 3700],
+        [4000, 'Balcony', 'In March 2000, the artists removed a window pane and put a small wooden balcony outside the North Tower.', 7650],
+        [8000, 'Studio', 'Gelitin hid the work behind stacks of cardboard boxes. Visitors could easily take the boxes themselves for the artwork.', 12700],
+        [13000, 'The book', 'The group published photographs of the project in 2001 in a book called The B-Thing.', 16000]
+    ],
+    photo:{
+        src:'scene-02.png',
+        alt:'Three people between walls of boxes, facing a window.',
+        caption:'Studio photograph · Research copy<br>Original date and credit unconfirmed',
+        at:[13000,14400],
+        mark:[14500,15750]
+    },
+    paint(ctx, t, reveal) {
+        const offset = 840 * (ease(t,3980,4820)+ease(t,7980,8820));
+        ctx.save();
+        ctx.translate(-offset,0);
+        ctx.lineWidth = 1.75;
+        ctx.globalAlpha = 1-.84*reveal;
+        const tip = trace(ctx, ink, t);
+        if (t<13000) dot(ctx, tip);
+        ctx.restore();
+        // Red pencil circle picks out the high window before we move inside.
+        const ring = ease(t,2720,3460);
+        if (ring>0 && offset<400) {
+            ctx.beginPath();
+            ctx.ellipse(334-offset,153,27,23,-.18,-.5,ring*6.7-.5);
+            ctx.lineWidth=3;
+            ctx.strokeStyle='#b44123';
+            ctx.stroke();
+            ctx.globalAlpha=ring;
+            ctx.font='italic 24px Georgia,serif';
+            ctx.fillStyle='#b44123';
+            ctx.fillText('91st floor',151-offset,142);
+            ctx.beginPath();
+            ctx.moveTo(249-offset,139);
+            ctx.lineTo(302-offset,150);
+            ctx.stroke();
+            ctx.globalAlpha=1;
+        }
+        if (t>5700 && t<8800) {
+            const u=ease(t,5700,6500);
+            ctx.save();
+            ctx.translate(840-offset,0);
+            ctx.fillStyle='#b44123';
+            ctx.strokeStyle='#b44123';
+            ctx.lineWidth=2.2;
+            ctx.globalAlpha=u;
+            ctx.font='italic 26px Georgia,serif';
+            ctx.fillText('The B-Thing',89,203);
+            ctx.beginPath();
+            ctx.moveTo(231,200);
+            ctx.quadraticCurveTo(260,202,270,211+u*88);
+            ctx.lineTo(263,211+u*81);
+            ctx.moveTo(270,211+u*88);
+            ctx.lineTo(274,211+u*78);
+            ctx.stroke();
+            ctx.restore();
+        }
+    }
+};

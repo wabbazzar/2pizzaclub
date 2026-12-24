@@ -1,6 +1,7 @@
 import { selectEvents, periodOf } from './chronology.mjs?v=5';
 
-import { questionsFor } from './questions.js';
+import { questionsFor } from './questions.js?v=6';
+import { sketches } from './studio/scenes.js?v=3';
 import { browse, selectEvent } from './harbor.js';
 
 const byId = id => document.getElementById(id);
@@ -44,8 +45,12 @@ function eventRow(e, until) {
     summary.append(stamp('Event', e.date), event, stamp('Source', e.published));
 
     const box = element('div', '', 'source');
-    if (e.id === 'north-tower-studio' && !until) {
-        box.append(document.querySelector('.heading .watch').cloneNode(true));
+    if (sketches[e.id] && !until) {
+        const watch = document.querySelector('.heading .watch').cloneNode(true);
+        watch.href = sketches[e.id].href;
+        watch.querySelector('small').textContent = sketches[e.id].length;
+        watch.firstChild.textContent = '▶ \u00a0 Watch the sketch ';
+        box.append(watch);
     }
     // Supplementary context has no publication date.
     if (e.questions && !until) box.append(questionsFor(e, {includeLeads:true}));
@@ -130,7 +135,7 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json?v=5'), read('../bundle.json?v=5')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=6'), read('../bundle.json?v=5')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);
@@ -141,7 +146,7 @@ async function start() {
     }
     // Only a private Tailscale preview has an inference endpoint.
     if (location.hostname.endsWith('.ts.net') && location.protocol === 'https:') {
-        import('./assistant.js?v=5').then(({setup}) => setup(events, (ids, filters) => {
+        import('./assistant.js?v=6').then(({setup}) => setup(events, (ids, filters) => {
             filters.set('records', ids.join(','));
             setFilters(filters);
             rows.querySelector('summary')?.focus();

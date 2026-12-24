@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { selectEvents, through } from '../911/chronology.mjs';
+import { sketches } from '../911/studio/scenes.js';
 
 const path = name => new URL('../' + name, import.meta.url);
 const read = name => JSON.parse(readFileSync(path(name)));
@@ -42,7 +43,8 @@ for (const e of events) {
         assert(extra.label && extra.type !== 'reel' && extra.type !== 'capture');
         assert.equal(extra.url, q.url);
         assert.equal(extra.clip, q.clip);
-        assert(existsSync(path('sources/' + q.clip)));
+        if (q.clip) assert(existsSync(path('sources/' + q.clip)));
+        else assert.match(q.url, /^https:\/\//, 'Link the cited page when no excerpt is saved');
         assert.deepEqual(extra, read('sources/evidence/' + file).sources[q.source]);
         if (q.lead) {
             assert(q.lead.text.trim() && q.lead.credit.trim());
@@ -65,4 +67,16 @@ assert.equal(selectEvents(events, {order:'source'}).at(-1).published, null);
 const day = selectEvents(events, {period:'day'});
 assert.equal(day[0].id, 'flight-11-departure');
 assert(day.findIndex(e => e.id === 'building-7-collapse') > 0);
-console.log(events.length, 'events,', day.length, 'on September 11,', events.filter(e => !e.published).length, 'undated sources');
+for (const [id, {href, length}] of Object.entries(sketches)) {
+    const scene = (await import('../911/studio/scenes/' + id + '.js')).default;
+    assert(ids.has(id), 'Key each scene by its event: ' + id);
+    assert(events.find(e => e.id === id).questions.length, id);
+    assert(href.startsWith('studio/'));
+    assert.equal(length, '0:' + scene.end/1000);
+    assert.equal(scene.beats[0][0], 0);
+    scene.beats.forEach(([start,,text,rest], i) => {
+        assert(text.trim() && start <= rest && rest <= (scene.beats[i+1]?.[0] ?? scene.end), id);
+        assert.doesNotMatch(text, /\breel\b|the (post|video)\b|@\w/i);
+    });
+}
+console.log(events.length, 'events,', day.length, 'on September 11,', events.filter(e => !e.published).length, 'undated sources,', Object.keys(sketches).length, 'sketches');
