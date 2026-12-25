@@ -231,13 +231,162 @@
   },
   {
     "id": "building-7-collapse",
-    "record": "2001-bbc-wtc7-early-report-001",
+    "record": "2001-wtc7-collapse-studies-001",
     "source": 0,
     "date": "2001-09-11T17:20:52",
     "published": "2008-11",
     "track": "Buildings",
     "title": "Building 7 collapses",
     "text": "The National Institute of Standards and Technology put the collapse of 7 World Trade Center at 5:20:52 p.m.",
+    "questions": [
+      {
+        "prompt": "Did it fall freely?",
+        "account": "In August 2008 the National Institute of Standards and Technology (NIST) said the building “did not enter free fall.” Its final report that November describes “a freefall descent over approximately eight stories” lasting about 2.25 seconds.",
+        "source": 2,
+        "clip": "clips/2001-wtc7-collapse-studies-001-02.png",
+        "url": "https://web.archive.org/web/20080824233703/http://www.nist.gov/public_affairs/factsheet/wtc_qa_082108.html",
+        "credit": "NIST answers · August 21, 2008",
+        "also": [
+          {
+            "source": 0,
+            "clip": "clips/2001-wtc7-collapse-studies-001-00.png",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf",
+            "credit": "NIST final report · Page 48"
+          },
+          {
+            "source": 12,
+            "clip": "clips/2001-wtc7-collapse-studies-001-12.png",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=86",
+            "credit": "NIST final report · Page 44"
+          }
+        ],
+        "gap": "The report says the buckled columns gave “negligible support.” It also says that once a kink formed in the north wall, further movement was “beyond the reliability of the physics in the model.” What was happening under those eight stories?"
+      },
+      {
+        "prompt": "Did fire bring it down?",
+        "account": "In 2002 a Federal Emergency Management Agency study suspected fire and said its best hypothesis had “only a low probability of occurrence.” The 2008 federal report settled on fire. In 2020 a University of Alaska Fairbanks team concluded that “fire did not cause the collapse of WTC 7 on 9/11.”",
+        "source": 1,
+        "clip": "clips/2001-wtc7-collapse-studies-001-01.png",
+        "url": "https://files.wtc7report.org/file/public-download/A-Structural-Reevaluation-of-the-Collapse-of-World-Trade-Center-7-March2020.pdf",
+        "credit": "Alaska final report · Page ii",
+        "also": [
+          {
+            "source": 18,
+            "clip": "clips/2001-wtc7-collapse-studies-001-18.png",
+            "url": "https://files.wtc7report.org/file/public-download/A-Structural-Reevaluation-of-the-Collapse-of-World-Trade-Center-7-March2020.pdf#page=16",
+            "credit": "Alaska final report · Page 3"
+          },
+          {
+            "source": 10,
+            "clip": "clips/2001-wtc7-collapse-studies-001-10.png",
+            "url": "https://web.archive.org/web/2010/http://www.fema.gov/pdf/library/fema403_ch5.pdf",
+            "credit": "FEMA study · Page 5-31"
+          },
+          {
+            "source": 13,
+            "clip": "clips/2001-wtc7-collapse-studies-001-13.png",
+            "url": "https://www.ae911truth.org/images/PDFs/UAF-WTC7-Draft-Report-Public-Comments-Updated.pdf#page=14",
+            "credit": "Public comment on the Alaska draft"
+          }
+        ],
+        "gap": "The Alaska report says fires “could not have caused” the local failures blamed for the collapse. It doesn’t use the word “impossible.” Architects & Engineers for 9/11 Truth funded the work, and a public comment objected that it considered fire on only two floors. What made the columns fail? The report doesn’t say.",
+        "lead": {
+          "text": "In a recording shared by Truth By Basya in September 2026, a speaker said the study found it “would have been scientifically impossible” for the building to collapse from fire.",
+          "capture": "DdKUxQDA2lr",
+          "credit": "Transcript · 1:39–1:54"
+        }
+      },
+      {
+        "prompt": "Were explosives considered?",
+        "account": "The federal team modeled charges on one column and estimated 130 to 140 decibels half a mile away. It said no witness reported a noise that loud. The same report says demolition “usually prepares many columns in a building.”",
+        "source": 3,
+        "clip": "clips/2001-wtc7-collapse-studies-001-03.png",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-9.pdf#page=761",
+        "credit": "NIST collapse study · Page 695",
+        "gap": "The report has no calculation for charges on many columns. Its authors thought preparing them unnoticed was even less likely. Barry Jennings, who was trapped inside that morning, described explosions. His account has its own entry on the timeline.",
+        "lead": {
+          "text": "In a recording shared by Truth By Basya in September 2026, a speaker said of the collapse, “This is how a controlled demolition looks.”",
+          "capture": "DdKUxQDA2lr",
+          "credit": "Transcript · 1:18–1:23"
+        }
+      },
+      {
+        "prompt": "What happened to the steel?",
+        "account": "The federal report says the remains of all the World Trade Center buildings “were disposed of” before its investigation was funded. A 2005 volume says no steel was recovered from Building 7. An earlier Federal Emergency Management Agency (FEMA) study tested a beam that “appeared to be from WTC 7” and found severe corrosion with sulfur.",
+        "source": 6,
+        "clip": "clips/2001-wtc7-collapse-studies-001-06.png",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=37",
+        "credit": "NIST final report · Page xxxv",
+        "also": [
+          {
+            "source": 7,
+            "clip": "clips/2001-wtc7-collapse-studies-001-07.png",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-3.pdf#page=46",
+            "credit": "NIST steel report · Page xliv"
+          },
+          {
+            "source": 5,
+            "clip": "clips/2001-wtc7-collapse-studies-001-05.png",
+            "url": "https://www.nist.gov/system/files/documents/2017/05/09/AppendixC-fema403_apc.pdf",
+            "credit": "FEMA study · Page C-13"
+          }
+        ],
+        "gap": "“No clear explanation for the source of the sulfur has been identified,” FEMA’s authors wrote. They said the corrosion could have come from heat in the debris or begun before the collapse. The archive has no later finding."
+      },
+      {
+        "prompt": "Can anyone check the federal model?",
+        "account": "The National Institute of Standards and Technology (NIST) withheld some of its model files, saying their release “might jeopardize public safety.” A federal judge upheld that decision in 2011. The University of Alaska Fairbanks offers all of its study’s data for download.",
+        "source": 8,
+        "clip": "clips/2001-wtc7-collapse-studies-001-08.png",
+        "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation",
+        "credit": "NIST answers · Question 7",
+        "also": [
+          {
+            "source": 9,
+            "clip": "clips/2001-wtc7-collapse-studies-001-09.png",
+            "url": "https://ine.uaf.edu/wtc7",
+            "credit": "Alaska project page"
+          }
+        ],
+        "gap": "NIST says the withheld files hold detailed models of the building’s connections. Would they change the result? The archive has no copy of them and no outside test."
+      },
+      {
+        "prompt": "Has this happened elsewhere?",
+        "account": "The federal report calls it “the first known instance of the total collapse of a tall building primarily due to fires.” It says three earlier towers with similar fires stood because they were designed differently. The 16-story Plasco Building in Tehran collapsed in a fire in 2017.",
+        "source": 11,
+        "clip": "clips/2001-wtc7-collapse-studies-001-11.png",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=89",
+        "credit": "NIST final report · Page 47",
+        "also": [
+          {
+            "source": 14,
+            "clip": "clips/2001-wtc7-collapse-studies-001-14.png",
+            "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/92258/1/CanfirecausethecollapseofPlascoBuildingPrePrint.pdf",
+            "credit": "Plasco study · 2021"
+          },
+          {
+            "source": 15,
+            "url": "https://theses.lib.polyu.edu.hk/bitstream/200/13847/3/8358.pdf",
+            "credit": "Plasco thesis · Section 3.2.2"
+          }
+        ],
+        "gap": "Building 7’s steel had sprayed fire protection. A Hong Kong Polytechnic University thesis says the Plasco Building “had no passive fire protection.” The archive has no other case of a fireproofed steel tower collapsing completely in a fire.",
+        "lead": {
+          "text": "In a recording shared by Truth By Basya in September 2026, a speaker said, “There has never been a case in history of a fireproof steel building collapsing due to fire.”",
+          "capture": "DdKUxQDA2lr",
+          "credit": "Transcript · 0:52–1:02"
+        }
+      },
+      {
+        "prompt": "Did firefighters expect it?",
+        "account": "Deputy Chief Peter Hayden told Firehouse magazine that crews saw a bulge near the southwest corner and measured it with a transit. “We were pretty sure she [WTC 7] was going to collapse,” he said.",
+        "source": 4,
+        "clip": "clips/2001-wtc7-collapse-studies-001-04.png",
+        "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-9.pdf#page=345",
+        "credit": "NIST collapse study · Page 301",
+        "gap": "Who gave the first warning, and what did the transit show? The archive has no log of the readings."
+      }
+    ],
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf"
   },
   {

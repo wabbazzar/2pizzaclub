@@ -39,13 +39,16 @@ for (const e of events) {
     assert.equal(s.url, e.url, 'Check source order or URL for ' + e.id);
     for (const q of e.questions || []) {
         for (const field of ['prompt','account','credit','gap']) assert(q[field].trim(), e.id);
-        const extra = r.sources[q.source];
-        assert(extra.label && extra.type !== 'reel' && extra.type !== 'capture');
-        assert.equal(extra.url, q.url);
-        assert.equal(extra.clip, q.clip);
-        if (q.clip) assert(existsSync(path('sources/' + q.clip)));
-        else assert.match(q.url, /^https:\/\//, 'Link the cited page when no excerpt is saved');
-        assert.deepEqual(extra, read('sources/evidence/' + file).sources[q.source]);
+        for (const cited of [q, ...(q.also || [])]) {
+            const extra = r.sources[cited.source];
+            assert(cited.credit.trim(), e.id);
+            assert(extra.label && extra.type !== 'reel' && extra.type !== 'capture');
+            assert.equal(extra.url, cited.url);
+            assert.equal(extra.clip, cited.clip);
+            if (cited.clip) assert(existsSync(path('sources/' + cited.clip)));
+            else assert.match(cited.url, /^https:\/\//, 'Link the cited page when no excerpt is saved');
+            assert.deepEqual(extra, read('sources/evidence/' + file).sources[cited.source]);
+        }
         if (q.lead) {
             assert(q.lead.text.trim() && q.lead.credit.trim());
             assert.match(q.lead.capture, /^[A-Za-z0-9_-]+$/);

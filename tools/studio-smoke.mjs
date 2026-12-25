@@ -12,6 +12,7 @@ const events = JSON.parse(readFileSync(new URL('../911/events.json', import.meta
 const ids = process.argv.length > 3 ? process.argv.slice(3) : Object.keys(sketches);
 // Wording each scene has to keep in its questions.
 const wording = {
+    'building-7-collapse':[/did not enter free fall/, /fire did not cause the collapse of WTC 7/, /only two floors/, /could not have caused/, /Unverified claim/i, /source of the sulfur/],
     'clean-break':[/no saved copy of the page/, /Unverified claim/i, /photograph of the group from 1996/],
     'north-tower-studio':[/contents of the boxes remain unknown/, /Who checked deliveries/],
     'odigo-haaretz':[/declined to release the text/, /Unverified claim/i, /no published finding from the FBI inquiry/]
@@ -66,7 +67,7 @@ async function check(browser, id, width) {
     for (const q of await questions.locator('summary').all()) await q.click();
     for (const phrase of wording[id]) assert.match(await questions.innerText(), phrase);
     const links = await questions.locator('a').evaluateAll(all => all.map(a => a.href));
-    assert.equal(links.length, event.questions.length+event.questions.filter(q => q.lead).length);
+    assert.equal(links.length, event.questions.reduce((n,q) => n+1+(q.also?.length || 0)+(q.lead ? 1 : 0), 0));
     for (const href of links.filter(href => href.startsWith(base.origin)))
         assert((await page.request.get(href)).ok(), href);
     if (preview && scene.photo) {

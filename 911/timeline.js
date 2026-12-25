@@ -1,7 +1,7 @@
 import { selectEvents, periodOf } from './chronology.mjs?v=5';
 
-import { questionsFor } from './questions.js?v=6';
-import { sketches } from './studio/scenes.js?v=4';
+import { questionsFor } from './questions.js?v=7';
+import { sketches } from './studio/scenes.js?v=5';
 import { browse, selectEvent } from './harbor.js';
 
 const byId = id => document.getElementById(id);
@@ -135,7 +135,7 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json?v=7'), read('../bundle.json?v=6')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=8'), read('../bundle.json?v=7')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);
@@ -146,7 +146,7 @@ async function start() {
     }
     // Only a private Tailscale preview has an inference endpoint.
     if (location.hostname.endsWith('.ts.net') && location.protocol === 'https:') {
-        import('./assistant.js?v=6').then(({setup}) => setup(events, (ids, filters) => {
+        import('./assistant.js?v=7').then(({setup}) => setup(events, (ids, filters) => {
             filters.set('records', ids.join(','));
             setFilters(filters);
             rows.querySelector('summary')?.focus();

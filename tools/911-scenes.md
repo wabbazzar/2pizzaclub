@@ -6,6 +6,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 |---|---|---|---|
 | 01 | `clean-break` | Awaiting review | Missing. See below. |
 | 02 | `north-tower-studio` | Accepted | Research copy. Original page, date and credit unconfirmed. |
+| 16 | `building-7-collapse` | Awaiting review. Drawn ahead of 03 by request. | Library of Congress slide dated September 11, 2001. Photographer unattributed. |
 | 25 | `odigo-haaretz` | Awaiting review. Drawn ahead of 03 by request. | Research copy of the Odigo program. Original page, author and date unconfirmed. |
 | 03–34 | All others, in storyboard order. 03 is next. | Not started | See the storyboard and the leads below |
 
@@ -16,6 +17,16 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 - **Passed over.** The C-SPAN frame in `DWEtPGrkRCF` shows Netanyahu in 2002 and belongs to scene 27.
 - **Source gap.** The archive links to the paper and holds no saved copy of its text. The record `1996-clean-break-001` puts “regime change” in quotation marks. Check that wording against the paper before repeating it. The sketch uses only the Iraq passage already quoted in the event.
 - **Map.** Borders and rivers are plotted by hand from approximate coordinates. Treat them as a sketch.
+
+## 16 · `building-7-collapse`
+
+- **Lead.** `DdKUxQDA2lr`, captured December 25, 2026. The video is saved locally only. Run `node tools/publish-media.mjs DdKUxQDA2lr` before this capture goes public.
+- **Picture.** Slide 61 of 250, LC-DIG-ppmsca-02121-0061, Library of Congress, Prints & Photographs Division. The library received the set from the New York District Attorney’s office and lists it as public domain; privacy and publicity rights may apply. The preview copy is the full frame at 2400 pixels, `storyboard/building-7-loc-61.jpg`. The time of day isn’t recorded. The red bracket is ours.
+- **Fall.** The roof follows the curve the National Institute of Standards and Technology (NIST) fitted to its video measurements in NCSTAR 1A, in real time. One scale, 1.333 units to the foot, is set at the near corner of the roof. The drawing starts with the roofline. The east penthouse sank 6.9 seconds earlier and can’t be seen from this side.
+- **Floor plans.** All 82 columns, plotted from the NIST framing plan. Both models play at three tenths of real time. The federal one spaces the core columns evenly from 4.8 to 7.4 seconds after column 79; the report gives the range and the east-to-west order.
+- **Separate from the towers.** The 2.25 seconds belongs to Building 7 only.
+- **Source gaps.** The model files NIST withheld, the source of the sulfur in the steel and any cause named by the Alaska team.
+- **Not used.** `storyboard/scene-16.png` is a frame from a repost and shows a stranger’s face.
 
 ## 25 · `odigo-haaretz`
 
@@ -31,11 +42,11 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 These are frames from reposts. Dates and credits are unknown unless stated.
 
 - **14 · `south-tower-impact`** — `DWZbkWuiv4r/frames/f001.png` at 0:00, top half. Wide skyline with a fireball at the towers. The color looks graded.
-- **16 · `building-7-collapse`** — `DWj5sjVjpK9/frames/f054.png` at 1:46. The full facade and roofline, clear of overlays. The transcript names Building 7 just before it. `DdJv0GDONgc/frames/f012.png` at 0:22 carries a NIST (National Institute of Standards and Technology) mark, which may lead to an original.
+- **21 · `jennings-evacuation`** — No picture yet. The Internet Archive item `BarryJennings` holds two interview recordings, `1034.Barry_jennings1.mp3` (9:57) and `BarryJenningsUncut.mp3` (20:44). Neither has been checked against an original.
 - **23 · `passport-recovery`** — `DYHf6vexwiv/frames/f036.png` at 1:10. A CNN banner about the passport. Shows the coverage. The storyboard asks for Detective Chin or the recovery area.
 - **09 · `options-review`** — `DYHf6vexwiv/frames/f067.png` at 2:12. C-SPAN coverage of the Commission report’s release. Speaker unidentified.
-- **Nothing usable found** for scenes 03–08, 10, 11, 13, 17, 21, 26, 28 and 30–34.
+- **Nothing usable found** for scenes 03–08, 10, 11, 13, 17, 26, 28 and 30–34.
 
 ## Adding a scene
 
-Add `911/studio/scenes/<event-id>.js`, list it in `911/studio/scenes.js` and give the event its `questions`. A scene supplies its text, beats and a `paint` function. `911/studio/pen.js` has the shared line helpers. A picture can bring its own `ring` for the red pencil mark and its own `label` for the last beat. Keep captions near 115 characters so they hold to three lines on a phone. Run `node tools/check-911.mjs` and `node tools/studio-smoke.mjs <origin> <event-id>`. Scene 01 ends with its line running out of frame as water, close to where scene 02 begins.
+Add `911/studio/scenes/<event-id>.js`, list it in `911/studio/scenes.js` and give the event its `questions`. A scene supplies its text, beats and a `paint` function. `911/studio/pen.js` has the shared line helpers. A picture can bring its own `ring` for the red pencil mark, its own `label` for the last beat and its own `frame` size. Set `traced` when the drawing lines up with it. A question can cite more than one passage of its record through `also`. Keep captions near 115 characters so they hold to three lines on a phone. Run `node tools/check-911.mjs` and `node tools/studio-smoke.mjs <origin> <event-id>`. Scene 01 ends with its line running out of frame as water, close to where scene 02 begins.

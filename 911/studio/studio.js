@@ -1,6 +1,6 @@
-import { questionsFor } from '../questions.js?v=6';
+import { questionsFor } from '../questions.js?v=7';
 import { ease } from './pen.js?v=4';
-import { sketches } from './scenes.js?v=4';
+import { sketches } from './scenes.js?v=5';
 
 // Scenes are keyed by event ID. The balcony stays at the plain address.
 const asked = new URLSearchParams(location.search).get('scene');
@@ -30,7 +30,7 @@ for (const a of document.querySelectorAll('.record')) a.href = record;
 
 let active = -1, elapsed = 0, last = 0, frame, photoReady = false;
 // Keep playback usable while loading the shared event record.
-fetch('../events.json?v=7').then(response => response.json()).then(events => {
+fetch('../events.json?v=8').then(response => response.json()).then(events => {
     questions.append(questionsFor(events.find(e => e.id === id), {includeLeads:true}));
     render(elapsed);
 }).catch(() => {
@@ -62,9 +62,16 @@ if (privatePreview && scene.photo) {
         beats.at(-1)[1] = controls.at(-1).lastChild.textContent = scene.photo.label || 'Photograph';
         render(elapsed);
     };
+    // A picture can set its own size and shape, so nothing is cropped.
+    if (scene.photo.frame) {
+        const {ratio, ...size} = scene.photo.frame;
+        Object.assign(photo.style, size);
+        photo.querySelector('a').style.aspectRatio = ratio;
+    }
     if (scene.photo.ring) {
-        const {path, view, ...position} = scene.photo.ring;
+        const {path, view, weight, ...position} = scene.photo.ring;
         mark.setAttribute('d', path);
+        if (weight) mark.style.strokeWidth = weight;
         mark.ownerSVGElement.setAttribute('viewBox', view);
         Object.assign(mark.ownerSVGElement.style, position);
     }
@@ -89,7 +96,9 @@ function render(t) {
     photo.hidden = reveal===0;
     if (reveal) {
         photo.style.opacity = reveal;
-        photo.style.transform = 'rotate('+(8-10*reveal)+'deg) translateY('+(16*(1-reveal))+'%)';
+        // A traced picture fades in already lined up with the drawing.
+        const u = scene.photo.traced ? 1 : reveal;
+        photo.style.transform = 'rotate('+(8-10*u)+'deg) translateY('+(16*(1-u))+'%)';
     }
     seek.value = elapsed;
     seek.style.setProperty('--fill', (elapsed/end*100)+'%');

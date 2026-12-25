@@ -16,6 +16,7 @@
 .questions p, #passages .questions p { margin:.25rem 0 .55rem }
 .questions p:last-child, #passages .questions p:last-child { margin:.8rem 0 1rem }
 .questions a, #passages .questions a { display:inline; color:#1b3fb5; font-size:.89rem; font-weight:bold }
+.questions a + a { display:block; width:fit-content; margin-top:.4rem }
 .questions .lead { margin:.9rem 0; border-left:2px solid #a5371b; padding-left:.85rem }
 .questions .lead strong { color:#963219; font:bold .79rem var(--mono); text-transform:uppercase; letter-spacing:.06em }
 #passages .questions { padding:1rem; background:var(--paper) }
