@@ -7,7 +7,7 @@
         "september-11",
         "engineering"
     ],
-    "claim": "The North Tower of the World Trade Center collapsed in approximately 10–12 seconds from initiation to ground; an absolute free-fall time for the same height under gravity alone would be approximately 9.2 seconds. World Trade Center 7 collapsed in approximately 6.5 seconds, with NIST acknowledging in its final report (NCSTAR 1A, 2008) that the building experienced an approximately 2.25-second period of pure free-fall acceleration during its collapse. Critics — including the architects-and-engineers organization AE911Truth and the late physicist Steven Jones — have argued that achieving observed collapse speeds while simultaneously breaking apart the structure below would violate conservation of momentum and conservation of energy without an additional energy input not accounted for in the official fire-induced-collapse model. NIST's position is that the energy released by the upper-section impact so greatly exceeded the strength capacity of the lower structure that observed acceleration is consistent with conventional physics.",
+    "claim": "The North Tower of the World Trade Center collapsed in approximately 10–12 seconds from initiation to ground; an absolute free-fall time for the same height under gravity alone would be approximately 9.2 seconds. At 7 World Trade Center, the 18 stories visible on video took about 5.4 seconds to fall. That measurement comes from the National Institute of Standards and Technology (NIST) final report (NCSTAR 1A, 2008), which includes about 2.25 seconds at free-fall acceleration. Critics — including the architects-and-engineers organization AE911Truth and the late physicist Steven Jones — have argued that achieving observed collapse speeds while simultaneously breaking apart the structure below would violate conservation of momentum and conservation of energy without an additional energy input not accounted for in the official fire-induced-collapse model. NIST's position is that the energy released by the upper-section impact so greatly exceeded the strength capacity of the lower structure that observed acceleration is consistent with conventional physics.",
     "sources": [
         {
             "label": "NIST — FAQs, World Trade Center Towers Investigation",
@@ -33,11 +33,16 @@
             "url": "https://www.ae911truth.org/evidence/free-fall-acceleration"
         },
         {
+            "label": "NIST NCSTAR 1A — “Final Report on the Collapse of World Trade Center Building 7” (Nov 2008), pp. 44–45",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=86"
+        },
+        {
             "label": "Instagram reel DWwmUSRDs5p — surfacing source (a physics-based critique of the official collapse mechanism)",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DWwmUSRDs5p/"
         }
     ],
     "status": "verified",
-    "notes": "Two facts are uncontested across the official and dissenting positions: the observed collapse times (10–12 seconds for the Twin Towers, ~6.5 seconds for WTC 7) and NIST's acknowledgment of a 2.25-second free-fall period for WTC 7 (NCSTAR 1A). The remaining question — whether the observed acceleration is reconcilable with the official fire-and-impact model or requires an additional energy source — is the substance of the engineering debate. The Europhysics News piece is a peer-reviewed treatment that frames the physics challenges. The reel restates these arguments at a high-school-physics introductory level."
+    "notes": "Two facts are uncontested across the official and dissenting positions: the observed collapse times (10–12 seconds for the Twin Towers, 5.4 seconds for the 18 visible stories of WTC 7) and NIST's acknowledgment of a 2.25-second free-fall period for WTC 7 (NCSTAR 1A). The remaining question — whether the observed acceleration is reconcilable with the official fire-and-impact model or requires an additional energy source — is the substance of the engineering debate. The Europhysics News piece is a peer-reviewed treatment that frames the physics challenges. The reel restates these arguments at a high-school-physics introductory level. Corrected 2026-12-25: an earlier version gave ~6.5 seconds for WTC 7 with no source; NCSTAR 1A pp. 44-45 gives 5.4 seconds for 242 ft."
 }

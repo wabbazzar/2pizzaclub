@@ -6,7 +6,7 @@
     "themes": [
         "september-11"
     ],
-    "claim": "Barry Jennings died on August 19, 2008, at age 53. The only formal notification was a one-line announcement at his workplace; no public cause of death, autopsy, or death certificate has been released. Two days later, on August 21, 2008, the National Institute of Standards and Technology (NIST) released its final report on the collapse of 7 World Trade Center (NCSTAR 1A), which did not include Jennings's lobby-explosion testimony among the witness accounts it cited.",
+    "claim": "Barry Jennings died on August 19, 2008, at age 53. The only formal notification was a one-line announcement at his workplace; no public cause of death, autopsy, or death certificate has been released. Two days later, on August 21, 2008, the National Institute of Standards and Technology (NIST) released its draft report on the collapse of 7 World Trade Center (NCSTAR 1A) for public comment. The final version followed that November. A companion volume (NCSTAR 1-9) describes two unnamed city employees trapped on the 8th floor and rescued, and does not include Jennings's account of explosions.",
     "sources": [
         {
             "label": "BanderasNews — “Key Witness to WTC 7 Explosions Dead at 53”",
@@ -17,9 +17,9 @@
             "clip_status": "ok-exact"
         },
         {
-            "label": "NIST NCSTAR 1A — “Final Report on the Collapse of World Trade Center Building 7” (Aug 21, 2008)",
+            "label": "NIST NCSTAR 1A — “Final Report on the Collapse of World Trade Center Building 7” (draft Aug 21, 2008; final Nov 2008)",
             "type": "primary",
-            "url": null
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf"
         },
         {
             "label": "The Corbett Report — “9/11 Whistleblowers: Barry Jennings”",
@@ -30,8 +30,14 @@
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "NIST NCSTAR 1-9 — “Structural Fire Response and Probable Collapse Sequence of World Trade Center Building 7” (Nov 2008), p. 298",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-9.pdf#page=342",
+            "quote": "The two men went back to the 8th floor, broke out two windows, and called for help."
         }
     ],
     "status": "primary-link-pending",
-    "notes": "Documented: date of death (Aug 19 2008), absence of public death record, proximity (2 days) to NIST WTC 7 final report release. The reel narrates Jennings's death as a murder by 'heart attack pellet' — this is fictional within the artist's confessional frame, not in any documented record. The record here documents what IS public: the timing coincidence and the absence of a death certificate. NIST report URL pending (nist.gov canonical). [meta tags removed from themes array, kept here for record state: contested]"
+    "notes": "Documented: date of death (Aug 19 2008), absence of public death record, proximity (2 days) to the release of NIST's WTC 7 draft report. The reel narrates Jennings's death as a murder by 'heart attack pellet' — this is fictional within the artist's confessional frame, not in any documented record. The record here documents what IS public: the timing coincidence and the absence of a death certificate. Corrected 2026-12-25: August 21, 2008 was the draft for public comment and the final report came out that November (NIST FAQ; NIST news release, Nov 25, 2008). [meta tags removed from themes array, kept here for record state: contested]"
 }

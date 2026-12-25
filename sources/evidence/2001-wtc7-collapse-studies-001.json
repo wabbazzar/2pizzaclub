@@ -1,0 +1,159 @@
+{
+    "id": "2001-wtc7-collapse-studies-001",
+    "anchor": "y2001-attack",
+    "year": 2001,
+    "era": "iii",
+    "themes": [
+        "september-11",
+        "engineering"
+    ],
+    "claim": "7 World Trade Center (WTC 7), a 47-story office building about 350 feet north of the North Tower, collapsed at 5:20:52 p.m. on September 11, 2001, by the timing of the National Institute of Standards and Technology (NIST), the federal agency that investigated it. No plane hit the building, and it burned for almost seven hours. In August 2008 NIST told the public that WTC 7 \"did not enter free fall.\" Its final report that November described \"a freefall descent over approximately eight stories at gravitational acceleration for approximately 2.25 s.\" The report attributed the collapse to fires that led one interior column, Column 79, to buckle first. A four-year study by engineers at the University of Alaska Fairbanks, published in March 2020 and funded by Architects & Engineers for 9/11 Truth, concluded that \"fire did not cause the collapse of WTC 7 on 9/11\" and described \"the near-simultaneous failure of every column in the building.\" It did not say what made the columns fail. A public comment on its draft objected that it considered fire on only two floors. NIST says the remains of the World Trade Center buildings were disposed of before its investigation was funded. It has withheld some computer-model files, saying their release \"might jeopardize public safety.\"",
+    "sources": [
+        {
+            "label": "NIST NCSTAR 1A — “Final Report on the Collapse of World Trade Center Building 7” (Nov 2008), p. 48",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf",
+            "quote": "a freefall descent over approximately eight stories at gravitational acceleration for approximately 2.25 s",
+            "clip": "clips/2001-wtc7-collapse-studies-001-00.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "University of Alaska Fairbanks (Hulsey, Quan and Xiao) — “A Structural Reevaluation of the Collapse of World Trade Center 7,” final report INE 18.17 (Mar 2020), p. ii",
+            "type": "primary",
+            "url": "https://files.wtc7report.org/file/public-download/A-Structural-Reevaluation-of-the-Collapse-of-World-Trade-Center-7-March2020.pdf",
+            "quote": "The principal conclusion of our study is that fire did not cause the collapse of WTC 7 on 9/11, contrary to the conclusions of NIST and private engineering firms that studied the collapse. The secondary conclusion of our study is that the collapse of WTC 7 was a global failure involving the near-simultaneous failure of every column in the building.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-01.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST — “Questions and Answers about the NIST WTC 7 Investigation” (Aug 21, 2008), copy archived Aug 24, 2008",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20080824233703/http://www.nist.gov/public_affairs/factsheet/wtc_qa_082108.html",
+            "quote": "WTC 7 did not enter free fall.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-02.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "NIST NCSTAR 1-9 — “Structural Fire Response and Probable Collapse Sequence of World Trade Center Building 7” (Nov 2008), Appendix D, p. 695",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-9.pdf#page=761",
+            "quote": "While the selected blast scenario considered one column, demolition with explosive charges usually prepares many columns in a building.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-03.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST NCSTAR 1-9 (Nov 2008), p. 301 — Deputy Chief Peter Hayden, quoted from Firehouse Magazine (Apr 2002)",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-9.pdf#page=345",
+            "quote": "Early on, we saw a bulge in the southwest corner between Floors 10 and 13, and we had put a transit on that, and we were pretty sure she [WTC 7] was going to collapse.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-04.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "FEMA 403, World Trade Center Building Performance Study (May 2002), Appendix C, p. C-13 — copy hosted by NIST",
+            "type": "primary",
+            "url": "https://www.nist.gov/system/files/documents/2017/05/09/AppendixC-fema403_apc.pdf",
+            "quote": "The severe corrosion and subsequent erosion of Samples 1 and 2 are a very unusual event. No clear explanation for the source of the sulfur has been identified.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-05.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST NCSTAR 1A (Nov 2008), p. xxxv",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=37",
+            "quote": "the remains of all the WTC buildings were disposed of before congressional action and funding was available for this Investigation to begin",
+            "clip": "clips/2001-wtc7-collapse-studies-001-06.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST NCSTAR 1-3 — “Mechanical and Metallurgical Analysis of Structural Steel” (Sep 2005), p. xliv",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-3.pdf#page=46",
+            "quote": "No steel was recovered from WTC 7",
+            "clip": "clips/2001-wtc7-collapse-studies-001-07.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST — “FAQs: NIST WTC 7 Investigation,” question 7 (added Nov 20, 2019)",
+            "type": "primary",
+            "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation",
+            "quote": "release of the files might jeopardize public safety",
+            "clip": "clips/2001-wtc7-collapse-studies-001-08.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "University of Alaska Fairbanks, Institute of Northern Engineering — project page with the study’s data, funding and dates",
+            "type": "primary",
+            "url": "https://ine.uaf.edu/wtc7",
+            "quote": "All input data, results data, and simulations that were used or generated during this study can be downloaded as a ZIP file",
+            "clip": "clips/2001-wtc7-collapse-studies-001-09.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "FEMA 403, World Trade Center Building Performance Study (May 2002), chapter 5, p. 5-31 — archived copy",
+            "type": "primary",
+            "url": "https://web.archive.org/web/2010/http://www.fema.gov/pdf/library/fema403_ch5.pdf",
+            "quote": "The specifics of the fires in WTC 7 and how they caused the building to collapse remain unknown at this time. Although the total diesel fuel on the premises contained massive potential energy, the best hypothesis has only a low probability of occurrence.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-10.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST NCSTAR 1A (Nov 2008), p. 47",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=89",
+            "quote": "The collapse of WTC 7 represents the first known instance of the total collapse of a tall building primarily due to fires.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-11.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "NIST NCSTAR 1A (Nov 2008), p. 44",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1a.pdf#page=86",
+            "quote": "The simulations do show the formation of the kink, but any subsequent movement of the building is beyond the reliability of the physics in the model.",
+            "clip": "clips/2001-wtc7-collapse-studies-001-12.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Public comments on the University of Alaska Fairbanks draft report (Sep–Nov 2019), commenters’ names removed, PDF p. 14",
+            "type": "primary",
+            "url": "https://www.ae911truth.org/images/PDFs/UAF-WTC7-Draft-Report-Public-Comments-Updated.pdf#page=14",
+            "quote": "Fire load and structural response were considered on 2 floors only",
+            "clip": "clips/2001-wtc7-collapse-studies-001-13.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Khan, Khan, Usmani and Huang — “Can fire cause the collapse of Plasco Building: A numerical investigation,” Fire and Materials (2021), preprint",
+            "type": "secondary",
+            "url": "https://ira.lib.polyu.edu.hk/bitstream/10397/92258/1/CanfirecausethecollapseofPlascoBuildingPrePrint.pdf",
+            "quote": "the whole building crumbled to the ground within three hours of fire ignition",
+            "clip": "clips/2001-wtc7-collapse-studies-001-14.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Domada — “Multidisciplinary Forensic Investigation of Buildings in Fire: The Case of the Plasco Tower,” PhD thesis, The Hong Kong Polytechnic University (2025), section 3.2.2",
+            "type": "secondary",
+            "url": "https://theses.lib.polyu.edu.hk/bitstream/200/13847/3/8358.pdf",
+            "quote": "The structure had no passive fire protection, and at the time of the fire accident, the active fire protection system failed due to a lack of maintenance."
+        },
+        {
+            "label": "Library of Congress, Prints & Photographs Division — unattributed slide of 7 World Trade Center, Sep 11, 2001 (LC-DIG-ppmsca-02121-0061), copy on Wikimedia Commons",
+            "type": "primary",
+            "url": "https://commons.wikimedia.org/wiki/File:LOC_unattributed_Ground_Zero_photos,_September_11,_2001_-_item_61.jpg"
+        },
+        {
+            "label": "Truth By Basya / @truthbybasya4, Instagram reel DdKUxQDA2lr (Sep 11, 2026) — surfacing source",
+            "type": "reel",
+            "url": "https://www.instagram.com/reel/DdKUxQDA2lr/"
+        },
+        {
+            "label": "University of Alaska Fairbanks — “A Structural Reevaluation of the Collapse of World Trade Center 7,” final report (Mar 2020), p. 3",
+            "type": "primary",
+            "url": "https://files.wtc7report.org/file/public-download/A-Structural-Reevaluation-of-the-Collapse-of-World-Trade-Center-7-March2020.pdf#page=16",
+            "quote": "fires could not have caused weakening or displacement of structural members capable of initiating any of the hypothetical local failures alleged to have triggered the total collapse of the building",
+            "clip": "clips/2001-wtc7-collapse-studies-001-18.png",
+            "clip_status": "ok-pdf-page-render"
+        }
+    ],
+    "status": "verified",
+    "notes": "Verified 2026-12-25 against saved copies of every document listed. NIST timing: NCSTAR 1A p. 45 fits z(t) to video of the north roofline: 7 ft by 1.75 s, 105 ft at gravitational acceleration between 1.75 and 4.0 s, 5.4 s for the 18 visible stories. The August 21, 2008 Q&A gave 5.3 s and said the collapse took 40 percent longer than free fall; the draft for public comment came out the same day and the final in November 2008. East penthouse began to sink 6.9 s before the roofline moved (Table 3-1). NIST sequence: Column 79, then 80 and 81, then core columns from 76 westward (3.5 to 6.1 s after the east penthouse in the model with debris damage), then the exterior. Alaska: simultaneous failure of all core columns over 8 stories, exterior 1.3 s later, 'produces almost exactly the behavior observed'; 'We cannot completely rule out the possibility that an alternative scenario may have caused the observed collapse'; girder A2001 moved less than 1 inch in its model against 5.5, later 6.25, inches in NIST's; its fire model covers Floors 12 and 13. That sentence (p. 3) is about alternatives to the simultaneous failure of the columns. On fire the same page says fires 'could not have caused' the local failures proposed as triggers. The word 'impossible' does not appear in the report's 125 pages, and it names no cause. Project budget $316,153; external reviewers Gregory Szuladzinski and Robert Korol; no journal publication of the full study was found. Blast: NIST examined six column or truss sections and modeled charges on Column 79 (4 kg RDX); 130 to 140 dB at half a mile; 'no witness reports of such a loud noise'. Barry Jennings's account of explosions that morning is in 2001-jennings-001; NCSTAR 1-9 p. 298 describes two city employees trapped on the 8th floor and mentions no explosion. Steel: FEMA Appendix C says one beam 'appeared to be from WTC 7' and allows heating in the debris pile or an earlier start for the corrosion; WTC 7 had sprayed fire-resistive material, bid at 3 h for columns and 2 h for floors. NIST says One New York Plaza (1970), First Interstate Bank (1988) and One Meridian Plaza (1991) stood because of different structural designs. Withheld files: upheld in Quick v. Dept. of Commerce, D.D.C., Apr 7, 2011 (per NIST FAQ 7). A suit asking NIST to correct the report was dismissed for lack of standing and affirmed, D.C. Cir. No. 22-5267, Oct 3, 2023; the court did not reach the cause. The surfacing source says '84% of Americans have never even heard of Building 7'. No poll with that figure was found: Siena (643 New Yorkers, May 2011) had 1 in 3 unaware and 86 percent unable to name the building; YouGov (2013) had 46 percent of Americans unaware of a third collapse. Photo: LOC lists the slides as received from the New York District Attorney's office from an unattributed photographer, public domain; privacy and publicity rights may apply. Local release search, Dec 20, 2026 snapshot: 'wtc 7' has 2 hits, both about an event at the rebuilt address; 'building seven' has 3 hits, all one passage about a police officer and a flag; nothing on the collapse or either study."
+}

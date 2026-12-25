@@ -1,0 +1,37 @@
+{
+    "id": "DdKUxQDA2lr",
+    "url": "https://www.instagram.com/reel/DdKUxQDA2lr/",
+    "platform": "instagram",
+    "captured_at": "2026-12-25",
+    "handle": "@truthbybasya4",
+    "author_display_name": "Truth By Basya",
+    "posted_at": "2026-09-11",
+    "engagement": {
+        "likes": 20912,
+        "comments": 353
+    },
+    "caption": "The ONLY proof you need, that 9-11 was an inside job. ⬆️\nIf you want to see the full slides of the ‘side point’ slides in the beginning, stay tuned for a highlight with all of them @truthbybasya4 😊",
+    "hashtags": [],
+    "audio_track_actual": "Original narration, one speaker off camera.",
+    "video_overlay_text_observed": "Phrase-by-phrase captions and a '@TruthByBasya' mark over stills and clips. 0:34: a June 8, 2011 press release on a Siena Research Institute poll of 643 New Yorkers. 0:54–1:02: an AI chat answer about steel buildings lost to fire, listing the Plasco Building and noting it had no fire protection. 1:06–1:22: four videos of the collapse with a running counter that reaches 6.6. 1:42: the NIST (National Institute of Standards and Technology) news release of November 25, 2008. 1:44: a card calling the Alaska study a '4-year-long investigation'. 1:48: an Express article, '9/11 mystery solved'. 1:52: the University of Alaska Fairbanks project page. Closing card: 'Here is a video of a controlled demolition compared to the fall of Building 7'.",
+    "audio_content_summary": "The speaker says one proof is enough to know September 11 was an inside job: Building 7. They say three towers fell, the third seven hours after the Twin Towers, and that 84% of Americans have never heard of it according to polls. They say the building was made of fireproof steel, that no fireproof steel building had ever collapsed from fire, that all 47 stories (600 feet) came down in six seconds, that this is how a controlled demolition looks, and that a five-year University of Alaska study found it would have been scientifically impossible for the building to collapse due to fire.",
+    "implied_frame": "The caption calls Building 7 'the ONLY proof you need, that 9-11 was an inside job'. Verified and recorded: a third tower fell; it fell almost seven hours after the North Tower; it had 47 stories and stood 610 feet; its steel had sprayed fire protection; and a University of Alaska Fairbanks team concluded that fire did not cause the collapse. Group B: the 84% figure (the Siena poll on screen has one in three New Yorkers unaware of the collapse and 86 percent unable to name the building, and a 2013 YouGov poll has 46 percent of Americans unaware of it); that this had never happened (NIST calls Building 7 itself the first known case and cites design differences from earlier fires); six seconds (NIST measured 5.4 seconds for the 18 visible stories, about seven seconds after a rooftop structure sank); that it was a controlled demolition (NIST disputes it); 'scientifically impossible' (the report says fire did not cause the collapse and that fires 'could not have caused' the local failures blamed for it, and does not use the word; NIST attributes the collapse to fire); and that September 11 was an inside job. Nothing placed in Group C.",
+    "capture_method": "Pristine original media + metadata pulled from Instagram's CDN via yt-dlp; delivery webm derived once (VP9 video copied, audio normalized to -16 LUFS / -1.5 dBTP off the source AAC — no re-recording, no in-place re-encode).",
+    "video_download_status": "Original pulled via yt-dlp (~8.7 MB); delivery ~9.1 MB webm.",
+    "audio_transcription_status": "Transcribed with openai-whisper.",
+    "evidence_records": [
+        "2001-wtc7-collapse-studies-001",
+        "2001-wtc-collapse-physics-001",
+        "2001-wtc7-name-and-shape-001"
+    ],
+    "supporting_research_links": [
+        "https://scri.siena.edu/wp-content/uploads/2018/07/Building_7_Poll_Results.pdf",
+        "https://yougov.com/en-us/articles/7198-new-poll-finds-most-americans-open-alternative-911"
+    ],
+    "editorial_split": {
+        "a": 5,
+        "b": 6,
+        "c": 0
+    },
+    "notes": "Captured for the private September 11 sketches. Media not published to the release. Lead for scene 16."
+}
