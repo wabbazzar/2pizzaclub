@@ -1,4 +1,4 @@
-import { pen, trace, dot, ease } from '../pen.js?v=3';
+import { pen, trace, dot, ease } from '../pen.js?v=4';
 
 // The spread is three letter-shaped leaves, 230 by 297. The first crease is
 // at x=0 and the second at x=230. The map covers the two leaves on the right.

@@ -1,0 +1,33 @@
+{
+    "id": "DhGRb4Wyg0N",
+    "url": "https://www.instagram.com/reel/DhGRb4Wyg0N/",
+    "platform": "instagram",
+    "captured_at": "2026-12-25",
+    "handle": "@dannyclipshq",
+    "author_display_name": "DannyClipsHQ",
+    "posted_at": "2026-12-18",
+    "engagement": {
+        "likes": 7853,
+        "comments": 250
+    },
+    "caption": "He Says Odigo Workers Got A Warning 2 Hours Before 9/11😳\n\nThe speaker says was the Howard Lutnick thing? The story about Howard Lutnick? That was like the one day where he decided to show up to work late because he had to take his kid to school. I think this is real that there's a Israeli messaging service called Odigo. Somebody warned get out of the tower there's going to be an attack on that messaging app and Haaretz covered it. Really? Yeah. I'm pretty sure that that's confirmed. Odigo built Odigo was an early instant messaging and social networking service founded in Israel around nineteen eighty-eight. Odigo, the Instant Messaging Service says that two of its workers received messages two hours before the Twin Towers attack on September 11th predicting the attack would happen and the company has been cooperating with Israeli and American law enforcement including the FBI and trying to find out the original sender of the message predicting the attack. Dude, that's nuts. I've never heard of this.",
+    "hashtags": [],
+    "audio_track_actual": "Original podcast audio: host and one guest in conversation.",
+    "video_overlay_text_observed": "Word-by-word captions and a 'DANNY JONES' watermark. Lower panel, 0:08–0:14: two screenshots of the Odigo program, one with a French contact list and one titled 'Odigo skins' that pans across the People Finder dial, a profile form and the Communication Center message window with an empty message box. Then a search summary reading 'founded in Israel around 1998–1999' and the Haaretz page 'Odigo Says Workers Were Warned of Attack'.",
+    "audio_content_summary": "A different edit of the Danny Jones podcast conversation in Dg8Ap8OQc66. The host raises Howard Lutnick being late to work on September 11 because he took his child to school. The guest (not named in the clip) says an Israeli messaging service, Odigo, carried a warning to get out of the tower before the attack and that Haaretz covered it. The host then reads a search summary of Odigo (spoken as 'around 1988'; the screen shows 1998–1999) and the Haaretz lede: two workers received messages two hours before the attack, and the company was cooperating with Israeli and American law enforcement, including the FBI.",
+    "implied_frame": "The caption opens 'He Says Odigo Workers Got A Warning 2 Hours Before 9/11', and the Lutnick story is raised in the same breath. Verified and recorded: Lutnick's own account of taking his son to kindergarten that morning; Odigo being an Israeli instant-messaging company; Haaretz's September 2001 coverage; Odigo's statement that two workers received messages two hours before the attacks; and its statement that it was cooperating with Israeli and American law enforcement, including the FBI. The message text was never released and no outcome was published. Group B: the guest's wording that the message said to 'get out of the tower' (no source says this; an Odigo vice president said the message did not mention the World Trade Center, while one wire report said it did); the suggestion that Lutnick's lateness was more than coincidence; and the spoken founding date of 1988 (the on-screen text reads 1998–1999). Nothing placed in Group C.",
+    "capture_method": "Pristine original media + metadata pulled from Instagram's CDN via yt-dlp; delivery webm derived once (VP9 video copied, audio normalized to -16 LUFS / -1.5 dBTP off the source AAC — no re-recording, no in-place re-encode).",
+    "video_download_status": "Original pulled via yt-dlp (~9.0 MB); delivery ~9.2 MB webm.",
+    "audio_transcription_status": "Transcribed with openai-whisper.",
+    "evidence_records": [
+        "2001-odigo-001",
+        "2001-lutnick-kindergarten-001"
+    ],
+    "supporting_research_links": [],
+    "editorial_split": {
+        "a": 5,
+        "b": 3,
+        "c": 0
+    },
+    "notes": "Captured for the private September 11 sketches. Media not published to the release. The Odigo screenshots at 0:10–0:14 are the picture lead for scene 25; original page, author and date unknown."
+}

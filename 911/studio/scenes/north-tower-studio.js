@@ -1,4 +1,4 @@
-import { pen, trace, dot, ease } from '../pen.js?v=3';
+import { pen, trace, dot, ease } from '../pen.js?v=4';
 
 // The sheet is 3 panels wide. Each point continues from the previous tip,
 // including the transitions across the gutters. Times mark drawing beats.

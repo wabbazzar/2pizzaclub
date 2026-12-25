@@ -13,7 +13,8 @@ const ids = process.argv.length > 3 ? process.argv.slice(3) : Object.keys(sketch
 // Wording each scene has to keep in its questions.
 const wording = {
     'clean-break':[/no saved copy of the page/, /Unverified claim/i, /photograph of the group from 1996/],
-    'north-tower-studio':[/contents of the boxes remain unknown/, /Who checked deliveries/]
+    'north-tower-studio':[/contents of the boxes remain unknown/, /Who checked deliveries/],
+    'odigo-haaretz':[/declined to release the text/, /Unverified claim/i, /no published finding from the FBI inquiry/]
 };
 
 async function check(browser, id, width) {

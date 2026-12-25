@@ -1,11 +1,11 @@
 import { questionsFor } from '../questions.js?v=6';
-import { ease } from './pen.js?v=3';
-import { sketches } from './scenes.js?v=3';
+import { ease } from './pen.js?v=4';
+import { sketches } from './scenes.js?v=4';
 
 // Scenes are keyed by event ID. The balcony stays at the plain address.
 const asked = new URLSearchParams(location.search).get('scene');
 const id = Object.hasOwn(sketches, asked) ? asked : 'north-tower-studio';
-const {default:scene} = await import('./scenes/' + id + '.js?v=3');
+const {default:scene} = await import('./scenes/' + id + '.js?v=4');
 const {beats, end} = scene;
 const record = '../#' + id;
 
@@ -30,7 +30,7 @@ for (const a of document.querySelectorAll('.record')) a.href = record;
 
 let active = -1, elapsed = 0, last = 0, frame, photoReady = false;
 // Keep playback usable while loading the shared event record.
-fetch('../events.json?v=6').then(response => response.json()).then(events => {
+fetch('../events.json?v=7').then(response => response.json()).then(events => {
     questions.append(questionsFor(events.find(e => e.id === id), {includeLeads:true}));
     render(elapsed);
 }).catch(() => {
@@ -59,9 +59,15 @@ if (privatePreview && scene.photo) {
     photo.querySelector('figcaption').innerHTML = scene.photo.caption;
     img.onload = () => {
         photoReady = true;
-        beats.at(-1)[1] = controls.at(-1).lastChild.textContent = 'Photograph';
+        beats.at(-1)[1] = controls.at(-1).lastChild.textContent = scene.photo.label || 'Photograph';
         render(elapsed);
     };
+    if (scene.photo.ring) {
+        const {path, view, ...position} = scene.photo.ring;
+        mark.setAttribute('d', path);
+        mark.ownerSVGElement.setAttribute('viewBox', view);
+        Object.assign(mark.ownerSVGElement.style, position);
+    }
     img.src = document.querySelector('#frame').href = '../../storyboard/' + scene.photo.src;
 }
 function render(t) {

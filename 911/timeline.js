@@ -1,7 +1,7 @@
 import { selectEvents, periodOf } from './chronology.mjs?v=5';
 
 import { questionsFor } from './questions.js?v=6';
-import { sketches } from './studio/scenes.js?v=3';
+import { sketches } from './studio/scenes.js?v=4';
 import { browse, selectEvent } from './harbor.js';
 
 const byId = id => document.getElementById(id);
@@ -135,7 +135,7 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json?v=6'), read('../bundle.json?v=5')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=7'), read('../bundle.json?v=6')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);

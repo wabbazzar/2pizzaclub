@@ -2,14 +2,14 @@
 // the time the pen reaches it, so scrubbing either way revisits the same ink.
 export function pen() {
     const points = [];
-    let offset = 0, start = 0, time = 0, length = 0, part;
+    let offset = 0, start = 0, time = 0, length = 0, part, size = 1;
     return {
         line(...xy) {
             for (let i = 0; i < xy.length; i += 2) {
                 const x = xy[i] + offset, y = xy[i+1];
                 const last = points.at(-1);
                 if (last) length += Math.hypot(x-last.x, y-last.y);
-                points.push({x, y, length, part});
+                points.push({x, y, length, part, size});
             }
         },
         // Spread everything drawn since the last beat evenly up to this time.
@@ -27,6 +27,8 @@ export function pen() {
         },
         shift(x) { offset = x; },
         part(name) { part = name; },
+        // Details meant for a close view get a proportionally finer hand.
+        size(n) { size = n; },
         ink: () => roughen(points)
     };
 }
@@ -37,13 +39,13 @@ function roughen(points) {
     const ink = [points[0]];
     for (let i=1; i<points.length; i++) {
         const a=points[i-1], b=points[i];
-        const n=Math.ceil((b.length-a.length)/9);
+        const n=Math.ceil((b.length-a.length)/(9*b.size)), drift=.48*b.size;
         for (let j=1; j<n; j++) {
             const u=j/n;
             ink.push({
                 time:a.time+(b.time-a.time)*u,
-                x:a.x+(b.x-a.x)*u+.48*Math.sin(i*32+j*1.4),
-                y:a.y+(b.y-a.y)*u+.48*Math.cos(i*11+j*1.2),
+                x:a.x+(b.x-a.x)*u+drift*Math.sin(i*32+j*1.4),
+                y:a.y+(b.y-a.y)*u+drift*Math.cos(i*11+j*1.2),
                 part:b.part
             });
         }

@@ -1,0 +1,34 @@
+Source: reel.orig.mkv (Instagram original)
+Audio: source AAC extracted to 16kHz mono WAV
+Transcribed: 2026-12-25, openai-whisper base.en
+
+— FULL TEXT —
+
+What was the Howard Lutnik thing?
+The story about Howard Lutnik.
+That was like the one day where he decided to show up to work late,
+because he had to take his kid to school.
+I think this is real.
+That there's an Israeli messaging service called O2Go.
+Somebody warned.
+Get out of the tower.
+There's going to be an attack on that messaging app.
+And how Rhett's covered it.
+Really?
+Yeah.
+I'm pretty sure that that's confirmed.
+Odigo, spelled O-D-I-G-O.
+Was an early instant messaging and social networking service
+founded in Israel around 1988.
+Odigo, the instant messaging service,
+says that two of its workers received messages
+two hours before the twin towers attack on September 11th,
+predicting the attack would happen.
+And the company has been cooperating with
+Israeli and American law enforcement,
+including the FBI and trying to find out
+the original sender of the message predicting the attack.
+Dude, that's nuts.
+I've never heard of this.
+
+— END —

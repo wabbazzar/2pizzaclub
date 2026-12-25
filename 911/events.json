@@ -337,6 +337,39 @@
     "track": "Reporting",
     "title": "Haaretz reports a warning",
     "text": "Haaretz reported that two employees of the messaging service Odigo had received messages predicting the attack two hours before the Twin Towers were struck.",
+    "questions": [
+      {
+        "prompt": "What did the message say?",
+        "account": "Odigo vice president Alex Diamandis told a reporter for Computerworld it was a nonspecific threat that didn’t mention the World Trade Center. “It was the timing that made it unusual,” he said.",
+        "source": 3,
+        "clip": "clips/2001-odigo-001-03.png",
+        "url": "https://www.computerworld.com/article/1344074/fbi-probes-advance-im-warnings-on-attacks.html",
+        "credit": "Computerworld · September 28, 2001",
+        "gap": "A Newsbytes report one day earlier described a warning of an attack on the World Trade Center. Odigo declined to release the text, and the archive has no copy.",
+        "lead": {
+          "text": "In a recording shared by DannyClipsHQ in December 2026, a speaker said the message warned people to “get out of the tower.”",
+          "capture": "DhGRb4Wyg0N",
+          "credit": "Transcript · 0:11–0:16"
+        }
+      },
+      {
+        "prompt": "When did Odigo report it?",
+        "account": "Newsbytes reported that the two employees notified their management after the attacks. Management contacted Israeli security services, and the FBI was then informed.",
+        "source": 4,
+        "clip": "clips/2001-odigo-001-04.png",
+        "url": "https://911timeline.s3.amazonaws.com/2001/wpost092701c.html",
+        "credit": "Newsbytes · September 27, 2001",
+        "gap": "What did the two employees make of the messages during those two hours? The archive has no statement from either of them."
+      },
+      {
+        "prompt": "Who sent it?",
+        "account": "Chief executive Micha Macover told Haaretz the two workers didn’t know the sender. “It may just have been someone who was joking and turned out they accidentally got it right,” he said.",
+        "source": 1,
+        "url": "https://web.archive.org/web/2012/https://www.haaretz.com/print-edition/news/odigo-says-workers-were-warned-of-attack-1.70579",
+        "credit": "Haaretz · Full text, archived copy",
+        "gap": "Odigo said it passed on the sender’s internet address. Who was using it? The archive has no published finding from the FBI inquiry."
+      }
+    ],
     "url": "https://www.haaretz.com/2001-09-26/ty-article/odigo-says-workers-were-warned-of-attack/0000017f-dbc4-df62-a9ff-dfd7beff0000"
   },
   {
