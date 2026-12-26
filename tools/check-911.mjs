@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { selectEvents, through } from '../911/chronology.mjs';
-import { sketches } from '../911/studio/scenes.js';
+import { sketches, covered } from '../911/studio/scenes.js';
 
 const path = name => new URL('../' + name, import.meta.url);
 const read = name => JSON.parse(readFileSync(path(name)));
@@ -70,10 +70,16 @@ assert.equal(selectEvents(events, {order:'source'}).at(-1).published, null);
 const day = selectEvents(events, {period:'day'});
 assert.equal(day[0].id, 'flight-11-departure');
 assert(day.findIndex(e => e.id === 'building-7-collapse') > 0);
+const drawn = new Set();
 for (const [id, {href, length}] of Object.entries(sketches)) {
     const scene = (await import('../911/studio/scenes/' + id + '.js')).default;
-    assert(ids.has(id), 'Key each scene by its event: ' + id);
-    assert(events.find(e => e.id === id).questions.length, id);
+    for (const event of covered(id)) {
+        assert(ids.has(event), 'Key each scene by its event: ' + event);
+        assert(events.find(e => e.id === event).questions.length, event);
+        // Each event opens one sketch, so its link always leads to the same place.
+        assert(!drawn.has(event), 'Already drawn: ' + event);
+        drawn.add(event);
+    }
     assert(href.startsWith('studio/'));
     assert.equal(length, '0:' + scene.end/1000);
     assert.equal(scene.beats[0][0], 0);

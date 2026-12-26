@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { chromium } from 'playwright';
-import { sketches } from '../911/studio/scenes.js';
+import { sketches, covered } from '../911/studio/scenes.js';
 
 const base = new URL('/911/', process.argv[2]);
 const preview = base.hostname.endsWith('.ts.net') && base.protocol === 'https:';
@@ -12,6 +12,7 @@ const events = JSON.parse(readFileSync(new URL('../911/events.json', import.meta
 const ids = process.argv.length > 3 ? process.argv.slice(3) : Object.keys(sketches);
 // Wording each scene has to keep in its questions.
 const wording = {
+    'bowman-speech':[/part 1 of 2/, /nine minutes’ notice/, /The archive has no copy of that order/, /no explanation from them/, /does not necessarily represent/, /48 percent sided/, /911truth.org sponsored/, /Unverified claim/i],
     'building-7-collapse':[/did not enter free fall/, /fire did not cause the collapse of WTC 7/, /only two floors/, /could not have caused/, /Unverified claim/i, /source of the sulfur/],
     'clean-break':[/no saved copy of the page/, /Unverified claim/i, /photograph of the group from 1996/],
     'north-tower-studio':[/contents of the boxes remain unknown/, /Who checked deliveries/],
@@ -20,7 +21,7 @@ const wording = {
 
 async function check(browser, id, width) {
     const {default:scene} = await import('../911/studio/scenes/' + id + '.js');
-    const event = events.find(e => e.id === id);
+    const asked = covered(id).flatMap(name => events.find(e => e.id === name).questions);
     const end = String(scene.end);
     const page = await browser.newPage({
         viewport:{width, height:width===390 ? 844 : 900},
@@ -63,11 +64,11 @@ async function check(browser, id, width) {
     assert(await questions.isHidden());
     await page.fill('#time',end);
     await questions.waitFor();
-    assert.equal(await questions.locator('summary').count(),event.questions.length);
+    assert.equal(await questions.locator('summary').count(),asked.length);
     for (const q of await questions.locator('summary').all()) await q.click();
     for (const phrase of wording[id]) assert.match(await questions.innerText(), phrase);
     const links = await questions.locator('a').evaluateAll(all => all.map(a => a.href));
-    assert.equal(links.length, event.questions.reduce((n,q) => n+1+(q.also?.length || 0)+(q.lead ? 1 : 0), 0));
+    assert.equal(links.length, asked.reduce((n,q) => n+1+(q.also?.length || 0)+(q.lead ? 1 : 0), 0));
     for (const href of links.filter(href => href.startsWith(base.origin)))
         assert((await page.request.get(href)).ok(), href);
     if (preview && scene.photo) {
@@ -88,6 +89,13 @@ async function check(browser, id, width) {
     await page.click('.citation');
     await page.waitForSelector(`#${id}[open] .source .watch`);
     await checkFit();
+    // Every other event the sketch covers links back to it.
+    for (const name of covered(id).slice(1)) {
+        await page.goto(base.href + '#' + name);
+        const link = page.locator(`#${name}[open] .source .watch`);
+        await link.waitFor();
+        assert.equal(await link.getAttribute('href'), sketches[id].href);
+    }
     assert.deepEqual(errors,[]);
     console.log(id,width,'drawing, chapters, drag, replay, questions, reduced motion and evidence link passed');
     await page.close();

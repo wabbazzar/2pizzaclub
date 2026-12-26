@@ -1,7 +1,7 @@
 import { selectEvents, periodOf } from './chronology.mjs?v=5';
 
 import { questionsFor } from './questions.js?v=7';
-import { sketches } from './studio/scenes.js?v=5';
+import { sketchOf } from './studio/scenes.js?v=6';
 import { browse, selectEvent } from './harbor.js';
 
 const byId = id => document.getElementById(id);
@@ -45,10 +45,11 @@ function eventRow(e, until) {
     summary.append(stamp('Event', e.date), event, stamp('Source', e.published));
 
     const box = element('div', '', 'source');
-    if (sketches[e.id] && !until) {
+    const sketch = sketchOf(e.id);
+    if (sketch && !until) {
         const watch = document.querySelector('.heading .watch').cloneNode(true);
-        watch.href = sketches[e.id].href;
-        watch.querySelector('small').textContent = sketches[e.id].length;
+        watch.href = sketch.href;
+        watch.querySelector('small').textContent = sketch.length;
         watch.firstChild.textContent = '▶ \u00a0 Watch the sketch ';
         box.append(watch);
     }
@@ -135,7 +136,7 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json?v=8'), read('../bundle.json?v=7')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=9'), read('../bundle.json?v=8')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);

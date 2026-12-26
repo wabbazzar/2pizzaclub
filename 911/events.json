@@ -87,6 +87,99 @@
     "url": "https://en.wikipedia.org/wiki/Gelitin"
   },
   {
+    "id": "new-pearl-harbor-report",
+    "record": "2000-pnac-new-pearl-harbor-001",
+    "source": 0,
+    "date": "2000-09",
+    "published": "2000-09",
+    "track": "Policy",
+    "title": "A report mentions “a new Pearl Harbor”",
+    "text": "The Project for the New American Century wrote that the process of transforming the U.S. military “is likely to be a long one, absent some catastrophic and catalyzing event – like a new Pearl Harbor.”",
+    "questions": [
+      {
+        "prompt": "What was the sentence about?",
+        "account": "It’s on page 51 of “Rebuilding America’s Defenses,” in a passage about moving the U.S. military to new technology: “the process of transformation, even if it brings revolutionary change, is likely to be a long one, absent some catastrophic and catalyzing event – like a new Pearl Harbor.” The page goes on to aircraft carriers, the F-22 fighter and defense spending.",
+        "source": 0,
+        "clip": "clips/2000-pnac-new-pearl-harbor-001-00.png",
+        "url": "https://web.archive.org/web/20020923154604/http://www.newamericancentury.org/RebuildingAmericasDefenses.pdf#page=63",
+        "credit": "2000 report · Page 51",
+        "also": [
+          {
+            "source": 1,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-01.png",
+            "url": "https://web.archive.org/web/20020923154604/http://www.newamericancentury.org/RebuildingAmericasDefenses.pdf#page=26",
+            "credit": "The same report on Iraq · Page 14"
+          },
+          {
+            "source": 6,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-06.png",
+            "url": "https://web.archive.org/web/20031205045839/http://www.abcnews.go.com/sections/nightline/DailyNews/pnac_030310.html",
+            "credit": "ABC News · March 10, 2003"
+          }
+        ],
+        "gap": "In 2003 ABC News connected the sentence to a more assertive policy in the Middle East and wrote, “That event came on Sept. 11, 2001.” What did the authors have in mind? The archive has no explanation from them."
+      },
+      {
+        "prompt": "Who was behind it?",
+        "account": "The report lists 27 participants, among them Paul Wolfowitz and I. Lewis Libby. Dick Cheney, Donald Rumsfeld and Jeb Bush aren’t on the list. They signed the group’s 1997 founding statement. Richard Perle signed its 1998 letter on Iraq. By 2003, ABC News reported, 10 of that letter’s 18 signers were in the Bush administration.",
+        "source": 2,
+        "clip": "clips/2000-pnac-new-pearl-harbor-001-02.png",
+        "url": "https://web.archive.org/web/20020923154604/http://www.newamericancentury.org/RebuildingAmericasDefenses.pdf#page=90",
+        "credit": "2000 report · Participants",
+        "also": [
+          {
+            "source": 3,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-03.png",
+            "url": "https://web.archive.org/web/20030210082215/http://www.newamericancentury.org/statementofprinciples.htm",
+            "credit": "1997 statement and signers"
+          },
+          {
+            "source": 4,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-04.png",
+            "url": "https://web.archive.org/web/20021204050549/http://www.newamericancentury.org/iraqclintonletter.htm",
+            "credit": "1998 letter and signers"
+          },
+          {
+            "source": 8,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-08.png",
+            "url": "https://web.archive.org/web/20031205045839/http://www.abcnews.go.com/sections/nightline/DailyNews/pnac_030310.html",
+            "credit": "ABC News · March 10, 2003"
+          }
+        ],
+        "gap": "The report says it “does not necessarily represent the views of the project participants.” Who read page 51 before it was printed? The archive has no drafts or meeting notes.",
+        "lead": {
+          "text": "In a recording shared by The Watcher in December 2026, a narrator called Dick Cheney, Donald Rumsfeld, Paul Wolfowitz and Richard Perle “some of the founders” of the group.",
+          "capture": "Dg3AV7Xv_gv",
+          "credit": "Transcript · 1:47–2:08"
+        }
+      },
+      {
+        "prompt": "What did the group want after 9/11?",
+        "account": "On September 20, 2001, it wrote to President Bush that “even if evidence does not link Iraq directly to the attack,” any strategy against terrorism “must include a determined effort to remove Saddam Hussein from power in Iraq.” It had asked President Clinton for the same thing in 1998.",
+        "source": 5,
+        "clip": "clips/2000-pnac-new-pearl-harbor-001-05.png",
+        "url": "https://web.archive.org/web/20020203082701/http://newamericancentury.org:80/Bushletter.htm",
+        "credit": "Letter to President Bush · September 20, 2001",
+        "also": [
+          {
+            "source": 4,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-04.png",
+            "url": "https://web.archive.org/web/20021204050549/http://www.newamericancentury.org/iraqclintonletter.htm",
+            "credit": "Letter to President Clinton · January 26, 1998"
+          },
+          {
+            "source": 7,
+            "clip": "clips/2000-pnac-new-pearl-harbor-001-07.png",
+            "url": "https://web.archive.org/web/20031205045839/http://www.abcnews.go.com/sections/nightline/DailyNews/pnac_030310.html",
+            "credit": "William Kristol to ABC News · 2003"
+          }
+        ],
+        "gap": "The group’s chairman, William Kristol, dismissed talk of a conspiracy in 2003 and said of its advice to the president, “We made it very public.” How did the White House answer the letter? The archive has no reply."
+      }
+    ],
+    "url": "https://web.archive.org/web/20020923154604/http://www.newamericancentury.org/RebuildingAmericasDefenses.pdf#page=63"
+  },
+  {
     "id": "lease-approval",
     "record": "2001-silverstein-insurance-lenders-001",
     "source": 2,
@@ -544,6 +637,73 @@
     "url": "https://www.govinfo.gov/content/pkg/CHRG-107hhrg83514/html/CHRG-107hhrg83514.htm"
   },
   {
+    "id": "bowman-speech",
+    "record": "2004-bowman-toronto-speech-001",
+    "source": 0,
+    "date": "2004-05-30",
+    "published": "2013-08-26",
+    "track": "Public debate",
+    "title": "Robert Bowman speaks in Toronto",
+    "text": "The retired Air Force lieutenant colonel told a citizens’ inquiry that the planners of the Iraq war knew Americans would not stand for it without “a new Pearl Harbor.” He added, “9-11 supplied that.”",
+    "questions": [
+      {
+        "prompt": "What did he say, and when?",
+        "account": "On May 30, 2004, Robert Bowman told a citizens’ inquiry at the University of Toronto that the planners of the Iraq war knew Americans “would not stand for” it unless there was “a new Pearl Harbor. 9-11 supplied that.” He named Dick Cheney, Donald Rumsfeld, Paul Wolfowitz, I. Lewis Libby, Richard Perle and Jeb Bush. He was reading from an article he had published the previous November.",
+        "source": 0,
+        "url": "https://www.youtube.com/watch?v=SMqqdL6tbTM&t=80s",
+        "credit": "Recording of the talk · From 1:20",
+        "also": [
+          {
+            "source": 1,
+            "clip": "clips/2004-bowman-toronto-speech-001-01.png",
+            "url": "https://web.archive.org/web/20070204111708/http://www.911inquiry.org:80/Past_Events.htm",
+            "credit": "Inquiry program · May 30, 2004"
+          },
+          {
+            "source": 2,
+            "clip": "clips/2004-bowman-toronto-speech-001-02.png",
+            "url": "https://web.archive.org/web/20041010054106/http://www.rmbowman.com/ssn/Treason.htm",
+            "credit": "His article · November 2003"
+          }
+        ],
+        "gap": "The recording ends on a card that reads “part 1 of 2.” The second part hasn’t turned up. A documentary, The New American Century, uses a shorter cut that joins remarks almost a minute apart and leaves out Jeb Bush."
+      },
+      {
+        "prompt": "What was he accusing them of?",
+        "account": "Bowman called September 11 and the Iraq war “both, in my opinion, treason.” He said the government ignored warnings and “made sure no fighter jets were scrambled to stop it.” Later in the talk he put the first scramble order at 8:46 a.m. and argued that it was due at 8:26, soon enough to meet the first plane. The 9/11 Commission also gives 8:46. It says the air defenders had nine minutes’ notice of that plane and none of the other three.",
+        "source": 7,
+        "url": "https://www.youtube.com/watch?v=SMqqdL6tbTM&t=699s",
+        "credit": "Recording of the talk · From 11:39",
+        "also": [
+          {
+            "source": 3,
+            "clip": "clips/2004-bowman-toronto-speech-001-03.png",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=38",
+            "credit": "9/11 Commission · Page 20"
+          },
+          {
+            "source": 4,
+            "clip": "clips/2004-bowman-toronto-speech-001-04.png",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=49",
+            "credit": "9/11 Commission · Page 31"
+          },
+          {
+            "source": 6,
+            "url": "https://www.youtube.com/watch?v=CprEo_wozhM&t=547s",
+            "credit": "The New American Century · From 9:07"
+          }
+        ],
+        "gap": "Bowman said an order from June 2001 made intercepts wait for the defense secretary’s approval. The archive has no copy of that order. When was each call made that morning, and who decided?",
+        "lead": {
+          "text": "In a recording shared by The Watcher in December 2026, a narrator said the evidence for “an inside job” points to “a small group of people, the so-called neocons,” and not to the American government.",
+          "capture": "Dg3AV7Xv_gv",
+          "credit": "Transcript · 1:28–1:44"
+        }
+      }
+    ],
+    "url": "https://www.youtube.com/watch?v=SMqqdL6tbTM&t=80s"
+  },
+  {
     "id": "insurance-verdict",
     "record": "2001-silverstein-002",
     "source": 3,
@@ -575,6 +735,53 @@
     "title": "An economist examines options trading",
     "text": "In The Journal of Business, Allen Poteshman described the pattern of options trading before the attacks as consistent with trading by informed investors. His study did not identify the traders.",
     "url": "https://www.jstor.org/stable/10.1086/503645"
+  },
+  {
+    "id": "zogby-survey",
+    "record": "2006-zogby-911-survey-001",
+    "source": 0,
+    "date": "2006-05",
+    "published": "2006-05-24",
+    "track": "Public debate",
+    "title": "A national poll asks about a cover-up",
+    "text": "Zogby International reported that 42 percent of U.S. adults were more likely to agree with people who say there was a cover-up of September 11, 48 percent with people who say there wasn’t, and 10 percent weren’t sure.",
+    "questions": [
+      {
+        "prompt": "Did almost half believe in a cover-up?",
+        "account": "In May 2006 Zogby International asked 1,200 U.S. adults whom they were more likely to agree with. 42 percent sided with people who say the government and its 9/11 Commission covered something up. 48 percent sided with people who say they had no reason to. 10 percent weren’t sure. The website 911truth.org sponsored the poll and approved the questions. Zogby said it had the final say on the wording.",
+        "source": 0,
+        "clip": "clips/2006-zogby-911-survey-001-00.png",
+        "url": "https://web.archive.org/web/20060721054406/http://www.zogby.com:80/features/features.dbm?ID=231",
+        "credit": "Zogby International · Question 24",
+        "also": [
+          {
+            "source": 1,
+            "clip": "clips/2006-zogby-911-survey-001-01.png",
+            "url": "https://web.archive.org/web/20060721054406/http://www.zogby.com:80/features/features.dbm?ID=231",
+            "credit": "Zogby on its sponsor and method"
+          },
+          {
+            "source": 2,
+            "clip": "clips/2006-zogby-911-survey-001-02.png",
+            "url": "https://web.archive.org/web/20070111232001/http://newspolls.org/story.php?story_id=55",
+            "credit": "Scripps Howard poll · July 2006"
+          },
+          {
+            "source": 3,
+            "clip": "clips/2006-zogby-911-survey-001-03.png",
+            "url": "https://web.archive.org/web/20080110200522/http://www.angus-reid.com/polls/view/13469",
+            "credit": "New York Times and CBS News poll · October 2006"
+          }
+        ],
+        "gap": "Two other polls that year asked different questions. 36 percent told Scripps Howard it was at least somewhat likely that federal officials took part in the attacks or took no action to stop them. Asked what the administration knew beforehand, 53 percent told The New York Times and CBS News it was mostly telling the truth but hiding something, and 28 percent said it was mostly lying. The archive has no later poll that repeats Zogby’s question.",
+        "lead": {
+          "text": "In a recording shared by The Watcher in December 2026, a narrator said that in 2006 “almost half of Americans believed that the Bush administration covered up the truth about 9-11.”",
+          "capture": "Dg3AV7Xv_gv",
+          "credit": "Transcript · 1:15–1:22"
+        }
+      }
+    ],
+    "url": "https://web.archive.org/web/20060721054406/http://www.zogby.com:80/features/features.dbm?ID=231"
   },
   {
     "id": "clark-interview",

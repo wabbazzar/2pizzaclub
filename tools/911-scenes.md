@@ -8,6 +8,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 | 02 | `north-tower-studio` | Accepted | Research copy. Original page, date and credit unconfirmed. |
 | 16 | `building-7-collapse` | Awaiting review. Drawn ahead of 03 by request. | Library of Congress slide dated September 11, 2001. Photographer unattributed. |
 | 25 | `odigo-haaretz` | Awaiting review. Drawn ahead of 03 by request. | Research copy of the Odigo program. Original page, author and date unconfirmed. |
+| New | `bowman-speech`, with `new-pearl-harbor-report` and `zogby-survey` | Awaiting review. Drawn ahead of 03 by request. | Research copy of a film frame. Camera operator unconfirmed. |
 | 03–34 | All others, in storyboard order. 03 is next. | Not started | See the storyboard and the leads below |
 
 ## 01 · `clean-break`
@@ -37,6 +38,18 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 - **Source gaps.** The text of the messages, any statement by the two employees and any result from the FBI inquiry. Newsbytes and Computerworld disagree on whether the message mentioned the World Trade Center.
 - **Scene 26.** `odigo-diamandis` covers the second account. This scene already uses it, so 26 could become a short continuation.
 
+## New · `bowman-speech`
+
+- **Lead.** `Dg3AV7Xv_gv`, captured December 26, 2026. The video is saved locally only. Run `node tools/publish-media.mjs Dg3AV7Xv_gv` before this capture goes public.
+- **One scene, three events.** The line goes from the 2004 speech to the sentence it quotes, then to the 2006 survey and back to the hall. The other two events list their questions here and link to this scene from the timeline.
+- **Speech.** The 28-minute recording is `SMqqdL6tbTM` on YouTube, uploaded in 2013. It ends on a card that reads “part 1 of 2”. Part 2 is wanted. The documentary shortens the passage. The record has both versions and their times.
+- **Picture.** One frame at about 9:07 of Massimo Mazzucco’s documentary, from his own upload `CprEo_wozhM`, taken before the film’s caption fades in. It is the whole picture without the black bars, kept in the private preview as `storyboard/bowman-toronto-2004.jpg`. Find who filmed the inquiry in Convocation Hall, then ask for a still. The red ring is ours.
+- **Banner.** The frame cuts through the letter before “.org” and shows its right arm. John McMurtry’s recording that day shows “911in” on the same banner, and the inquiry’s site was 911inquiry.org, so the drawing completes the “y”.
+- **Page 51.** Line breaks and line lengths come from the 2002 archived copy. The sentence and the print around it are typed out. The rest is squiggle.
+- **Cord.** 48, 42 and 10 coils, all the same width.
+- **Drawn as context.** The battleship, the aircraft and the telephone are generic.
+- **Source gaps.** Part 2 of the talk, the June 2001 order on intercepts, any explanation of the sentence by its authors and any reply from the White House to the letter of September 20, 2001.
+
 ## New photo leads from the local search
 
 These are frames from reposts. Dates and credits are unknown unless stated.
@@ -49,4 +62,4 @@ These are frames from reposts. Dates and credits are unknown unless stated.
 
 ## Adding a scene
 
-Add `911/studio/scenes/<event-id>.js`, list it in `911/studio/scenes.js` and give the event its `questions`. A scene supplies its text, beats and a `paint` function. `911/studio/pen.js` has the shared line helpers. A picture can bring its own `ring` for the red pencil mark, its own `label` for the last beat and its own `frame` size. Set `traced` when the drawing lines up with it. A question can cite more than one passage of its record through `also`. Keep captions near 115 characters so they hold to three lines on a phone. Run `node tools/check-911.mjs` and `node tools/studio-smoke.mjs <origin> <event-id>`. Scene 01 ends with its line running out of frame as water, close to where scene 02 begins.
+Add `911/studio/scenes/<event-id>.js`, list it in `911/studio/scenes.js` and give the event its `questions`. A scene supplies its text, beats and a `paint` function. `911/studio/pen.js` has the shared line helpers. A picture can bring its own `ring` for the red pencil mark, its own `label` for the last beat and its own `frame` size. Set `traced` when the drawing lines up with it. A question can cite more than one passage of its record through `also`. A scene can cover more than one event through `also` in `scenes.js`. It then ends with the questions from all of them, and each event links to it from the timeline. Keep captions near 115 characters so they hold to three lines on a phone. Run `node tools/check-911.mjs` and `node tools/studio-smoke.mjs <origin> <event-id>`. Scene 01 ends with its line running out of frame as water, close to where scene 02 begins.

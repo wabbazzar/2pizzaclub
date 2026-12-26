@@ -1,11 +1,11 @@
 import { questionsFor } from '../questions.js?v=7';
 import { ease } from './pen.js?v=4';
-import { sketches } from './scenes.js?v=5';
+import { sketches, covered } from './scenes.js?v=6';
 
 // Scenes are keyed by event ID. The balcony stays at the plain address.
 const asked = new URLSearchParams(location.search).get('scene');
 const id = Object.hasOwn(sketches, asked) ? asked : 'north-tower-studio';
-const {default:scene} = await import('./scenes/' + id + '.js?v=4');
+const {default:scene} = await import('./scenes/' + id + '.js?v=5');
 const {beats, end} = scene;
 const record = '../#' + id;
 
@@ -30,8 +30,9 @@ for (const a of document.querySelectorAll('.record')) a.href = record;
 
 let active = -1, elapsed = 0, last = 0, frame, photoReady = false;
 // Keep playback usable while loading the shared event record.
-fetch('../events.json?v=8').then(response => response.json()).then(events => {
-    questions.append(questionsFor(events.find(e => e.id === id), {includeLeads:true}));
+fetch('../events.json?v=9').then(response => response.json()).then(events => {
+    const list = covered(id).flatMap(name => events.find(e => e.id === name).questions);
+    questions.append(questionsFor({questions:list}, {includeLeads:true}));
     render(elapsed);
 }).catch(() => {
     // The permanent record link remains available if the data request fails.
