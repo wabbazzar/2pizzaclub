@@ -4,7 +4,7 @@
     {
       "slug": "all",
       "topic": "All threads",
-      "count": 170,
+      "count": 172,
       "seconds": 16026
     },
     {
@@ -154,7 +154,7 @@
     {
       "slug": "engineering",
       "topic": "Engineering",
-      "count": 9,
+      "count": 10,
       "seconds": 634
     },
     {
@@ -190,7 +190,7 @@
     {
       "slug": "finance",
       "topic": "Finance",
-      "count": 37,
+      "count": 39,
       "seconds": 3419
     },
     {
@@ -310,7 +310,7 @@
     {
       "slug": "israel",
       "topic": "Israel",
-      "count": 46,
+      "count": 47,
       "seconds": 4238
     },
     {
@@ -508,7 +508,7 @@
     {
       "slug": "september-11",
       "topic": "September 11",
-      "count": 23,
+      "count": 25,
       "seconds": 2050
     },
     {
