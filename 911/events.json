@@ -213,6 +213,126 @@
     "url": "https://antiwar.com/rep/DEA_Report_redactedxx.pdf"
   },
   {
+    "id": "hijacking-order",
+    "record": "2001-hijacking-order-001",
+    "source": 0,
+    "date": "2001-06-01",
+    "published": null,
+    "track": "Policy",
+    "title": "The Pentagon reissues its hijacking order",
+    "text": "The instruction sends requests for military help in a hijacking to the secretary of defense for approval, “with the exception of immediate responses.” The 1997 version it replaced has the same rule and the same exception.",
+    "questions": [
+      {
+        "prompt": "Was the approval rule new in June 2001?",
+        "account": "Robert Bowman, a retired Air Force lieutenant colonel, said in 2004 that a new June 2001 directive sent every intercept request to the defense secretary: “All he had to do to stop things was do nothing.” The order did send requests for military help to the secretary, “with the exception of immediate responses.” The July 1997 version has the same rule and, on page 3, the same exception. The new version repeats the exception on its first page. Its own list of changes doesn’t mention approval.",
+        "source": 2,
+        "clip": "clips/2001-hijacking-order-001-02.png",
+        "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=2",
+        "credit": "June 2001 order · Page 2",
+        "also": [
+          {
+            "source": 3,
+            "clip": "clips/2001-hijacking-order-001-03.png",
+            "url": "https://web.archive.org/web/20040713234143/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01.pdf#page=5",
+            "credit": "July 1997 order · Page 3"
+          },
+          {
+            "source": 4,
+            "clip": "clips/2001-hijacking-order-001-04.png",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=3",
+            "credit": "June 2001 order · List of changes"
+          },
+          {
+            "source": 11,
+            "url": "https://www.youtube.com/watch?v=SMqqdL6tbTM&t=983s",
+            "credit": "Robert Bowman · From 16:23"
+          }
+        ],
+        "gap": "The 1997 order replaced three documents from 1990 and 1992 that aren’t in the archive. When did the approval rule first appear?"
+      },
+      {
+        "prompt": "Could commanders act without approval?",
+        "account": "The exception points to a 1997 Pentagon directive. It describes an immediate response as action by a commander “to save lives, prevent human suffering, or mitigate great property damage under imminently serious conditions.” The order’s section on escort aircraft forwards those requests to the secretary under the same directive. The 9/11 Commission wrote that the rules “required multiple levels of notification and approval at the highest levels of government.”",
+        "source": 6,
+        "clip": "clips/2001-hijacking-order-001-06.png",
+        "url": "https://biotech.law.lsu.edu/blaw/DOD/manual/full%20text%20documents/Agencies%20Documents/DODD-3025.15.pdf#page=4",
+        "credit": "Pentagon directive · February 1997",
+        "also": [
+          {
+            "source": 5,
+            "clip": "clips/2001-hijacking-order-001-05.png",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=8",
+            "credit": "June 2001 order · Escort aircraft"
+          },
+          {
+            "source": 8,
+            "clip": "clips/2001-hijacking-order-001-08.png",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=35",
+            "credit": "9/11 Commission · Page 17"
+          }
+        ],
+        "gap": "The order gives no example of an immediate response. Did a hijacked airliner count, and who was meant to decide?"
+      },
+      {
+        "prompt": "Did anyone wait for approval that morning?",
+        "account": "Maj. Gen. Larry Arnold told the 9/11 Commission that “if you follow the book,” permission came from “someone representing the secretary of Defense.” He said he didn’t wait: “I told them to go ahead and scramble the airplanes and we’d get permission later.” The Commission puts that scramble at 8:46 a.m. It has the secretary, Donald Rumsfeld, joining the Pentagon’s conference call shortly before 10:30.",
+        "source": 7,
+        "clip": "clips/2001-hijacking-order-001-07.png",
+        "url": "https://www.9-11commission.gov/archive/hearing2/9-11Commission_Hearing_2003-05-23.pdf#page=33",
+        "credit": "Larry Arnold · May 23, 2003",
+        "also": [
+          {
+            "source": 9,
+            "clip": "clips/2001-hijacking-order-001-09.png",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=38",
+            "credit": "9/11 Commission · Page 20"
+          },
+          {
+            "source": 10,
+            "clip": "clips/2001-hijacking-order-001-10.png",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=56",
+            "credit": "9/11 Commission · Page 38"
+          }
+        ],
+        "gap": "Arnold said the air defense command would call the Pentagon for the clearances. The archive has no record of that call. Who took it, and what was the answer?",
+        "lead": {
+          "text": "In a recording shared by NewsToTrust in May 2026, a narrator said the planes flew “wildly off course for over an hour without being molested by a single fighter interceptor.”",
+          "capture": "DYHf6vexwiv",
+          "credit": "Transcript · 0:17–0:26"
+        }
+      },
+      {
+        "prompt": "Who else had a copy?",
+        "account": "The order was approved for public release, and a Defense Department website carried it by November 2001. In 2017 the CIA released files recovered from Osama bin Laden’s compound in Pakistan. One of them, “NORAD_Intercept_Procedure.pdf,” is identical to the copy from that website.",
+        "source": 13,
+        "clip": "clips/2001-hijacking-order-001-13.png",
+        "url": "https://www.cia.gov/library/abbottabad-compound/index_documents.html",
+        "credit": "CIA · List of recovered files",
+        "also": [
+          {
+            "source": 14,
+            "clip": "clips/2001-hijacking-order-001-14.png",
+            "url": "https://www.cia.gov/library/abbottabad-compound/index.html",
+            "credit": "CIA · Release of November 2017"
+          },
+          {
+            "source": 15,
+            "url": "https://www.cia.gov/library/abbottabad-compound/46/4606FCD86093D9FBC8FAE6D67856796D_NORAD_Intercept_Procedure.pdf",
+            "credit": "CIA · Its copy of the order"
+          },
+          {
+            "source": 12,
+            "clip": "clips/2001-hijacking-order-001-12.png",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=3",
+            "credit": "June 2001 order · Public release"
+          }
+        ],
+        "gap": "The CIA’s list gives no date for the file. When was it saved, and by whom?"
+      }
+    ],
+    "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf"
+  },
+  {
     "id": "tower-leases",
     "record": "2001-silverstein-001",
     "source": 0,
@@ -221,7 +341,67 @@
     "track": "Finance",
     "title": "The Port Authority leases four buildings",
     "text": "The Port Authority of New York and New Jersey recorded net leases for buildings 1, 2, 4 and 5 at the World Trade Center.",
+    "questions": [
+      {
+        "prompt": "Why did the lease close in July 2001?",
+        "account": "The Port Authority began seeking bids in spring 2000. Silverstein Properties began negotiating in March 2001, when a deal with Vornado Realty Trust fell through, and reached an agreement in April. The lease closed on July 24, after insurers had committed $3.26 billion, a federal court wrote.",
+        "source": 6,
+        "clip": "clips/2001-silverstein-001-06.png",
+        "url": "https://web.archive.org/web/20170909184922/http://law.justia.com/cases/federal/district-courts/FSupp2/222/385/2305379/",
+        "credit": "Federal court · 2002",
+        "also": [
+          {
+            "source": 4,
+            "clip": "clips/2001-silverstein-001-04.png",
+            "url": "https://web.archive.org/web/20240910135204/https://www.globest.com/2001/07/24/globest-com-special-done-deal-silverstein-jv-takes-possession-of-wtc/",
+            "credit": "GlobeSt · July 24, 2001"
+          },
+          {
+            "source": 5,
+            "clip": "clips/2001-silverstein-001-05.png",
+            "url": "https://web.archive.org/web/20140729022851/http://money.cnn.com/2001/04/26/deals/wtc/",
+            "credit": "CNN · April 26, 2001"
+          }
+        ],
+        "gap": "The archive has no copy of the closing papers. What set the date?",
+        "lead": {
+          "text": "In a recording shared by Tinfoil Goy in July 2026, a speaker said Larry Silverstein bought the lease “six weeks before 9-11.”",
+          "capture": "DbYt5MCiUXR",
+          "credit": "Transcript · 0:05–0:13"
+        }
+      }
+    ],
     "url": "https://www.panynj.gov/content/dam/corporate/financial-statements/financial-statement-2007.pdf"
+  },
+  {
+    "id": "risk-assessment",
+    "record": "2001-wtc-risk-assessment-001",
+    "source": 0,
+    "date": "2001-07",
+    "published": "2003-05",
+    "track": "Finance",
+    "title": "A risk study for the lease describes an aircraft strike",
+    "text": "Federal investigators later quoted a property risk study prepared for Silverstein Properties before it leased the World Trade Center. It called an aircraft striking a tower “within the realm of the possible, but highly unlikely.”",
+    "questions": [
+      {
+        "prompt": "What did the study say about aircraft?",
+        "account": "A property risk study prepared for Silverstein Properties before the 2001 lease listed an aircraft striking a tower among the “maximum foreseeable losses.” It called that “within the realm of the possible, but highly unlikely.” It cited the towers’ designers, who had said either one could withstand a large passenger aircraft, and expected spilled fuel to fall to the plaza, where firefighters would put it out.",
+        "source": 0,
+        "clip": "clips/2001-wtc-risk-assessment-001-00.png",
+        "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=860495#page=22",
+        "credit": "Federal investigators · May 2003",
+        "also": [
+          {
+            "source": 1,
+            "clip": "clips/2001-wtc-risk-assessment-001-01.png",
+            "url": "https://web.archive.org/web/20021219024406/http://www.law.com/jsp/article.jsp?id=1030343783307",
+            "credit": "The American Lawyer · September 2002"
+          }
+        ],
+        "gap": "The investigators gave no author or date. The American Lawyer reported that insurers were sent “risk analysis documentation” on the World Trade Center. Was it this study? The archive has no copy."
+      }
+    ],
+    "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=860495#page=22"
   },
   {
     "id": "zim-relocation",
@@ -491,6 +671,30 @@
     "track": "Finance",
     "title": "Temporary agreements still in force",
     "text": "Scott G. Johnson’s review of the World Trade Center insurance dispute says only one insurer had issued a final policy by September 11. The other insurers were bound by the terms of their temporary agreements, known as binders.",
+    "questions": [
+      {
+        "prompt": "Why was only one policy final?",
+        "account": "The lease closed on July 24 with insurers bound by temporary agreements, known as binders. By September 11 only one had issued its final policy, a federal appeals court wrote. Business Insurance reported in 2005 that the Port Authority’s own $1.5 billion program, renewed as of June 1, 2001, had no final wording either, according to insurers.",
+        "source": 12,
+        "clip": "clips/2001-silverstein-insurance-lenders-001-12.png",
+        "url": "https://web.archive.org/web/20110308123736/http://caselaw.findlaw.com/us-2nd-circuit/1370404.html",
+        "credit": "Appeals court · 2003",
+        "also": [
+          {
+            "source": 11,
+            "clip": "clips/2001-silverstein-insurance-lenders-001-11.png",
+            "url": "https://www.businessinsurance.com/port-authority-seeks-double-wtc-limits/",
+            "credit": "Business Insurance · 2005"
+          },
+          {
+            "source": 1,
+            "url": "https://www.robinskaplan.com/assets/htmldocuments/uploads/pdfs/d42e6cdb09fe444292312fcbc458318e__ten-years-after-9-11-property-insurance-lessons-learned.pdf",
+            "credit": "Scott G. Johnson · 2011"
+          }
+        ],
+        "gap": "The archive has no copies of the binders. What did each one say counted as a single occurrence?"
+      }
+    ],
     "url": "https://www.robinskaplan.com/assets/htmldocuments/uploads/pdfs/d42e6cdb09fe444292312fcbc458318e__ten-years-after-9-11-property-insurance-lessons-learned.pdf"
   },
   {
@@ -502,6 +706,58 @@
     "track": "Finance",
     "title": "The insurance covering the World Trade Center",
     "text": "In a review of the insurance litigation, Scott G. Johnson wrote that the lease required Silverstein Properties to insure the complex. The company obtained about $3.5 billion in coverage per occurrence.",
+    "questions": [
+      {
+        "prompt": "Who decided how much insurance to buy?",
+        "account": "The lease required insurance, a federal appeals court wrote. The American Lawyer reported in 2002 that the lenders asked for $2.3 billion, then $3.2 billion, “and then, right before the lease deal closed, $3.55 billion.” It said the Port Authority had carried $1.5 billion on all of its buildings, the three New York City area airports included.",
+        "source": 9,
+        "clip": "clips/2001-silverstein-insurance-lenders-001-09.png",
+        "url": "https://web.archive.org/web/20021219024406/http://www.law.com/jsp/article.jsp?id=1030343783307",
+        "credit": "The American Lawyer · September 2002",
+        "also": [
+          {
+            "source": 6,
+            "clip": "clips/2001-silverstein-insurance-lenders-001-06.png",
+            "url": "https://web.archive.org/web/20110308123736/http://caselaw.findlaw.com/us-2nd-circuit/1370404.html",
+            "credit": "Appeals court · 2003"
+          },
+          {
+            "source": 7,
+            "clip": "clips/2001-silverstein-insurance-lenders-001-07.png",
+            "url": "https://static.case.law/f3d/467/html/0107-01.html",
+            "credit": "Appeals court · 2006"
+          }
+        ],
+        "gap": "The archive has no copy of the lease or the lenders’ letters. How did the lenders arrive at each figure?",
+        "lead": {
+          "text": "In a recording shared by Tinfoil Goy in July 2026, a speaker said the insurance company valued the World Trade Center at $1.5 billion and Larry Silverstein asked “to pay more insurance than he needed to.”",
+          "capture": "DbYt5MCiUXR",
+          "credit": "Transcript · 0:44–1:08"
+        }
+      },
+      {
+        "prompt": "Did it cover terrorism?",
+        "account": "In 2002 the General Accounting Office told Congress that before the attacks insurers had “considered the risk so low that they did not identify or price potential losses from terrorist activity separately” from general coverage. In court, the insurers disputed whether the attacks counted as one occurrence or two.",
+        "source": 10,
+        "clip": "clips/2001-silverstein-insurance-lenders-001-10.png",
+        "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-472T/html/GAOREPORTS-GAO-02-472T.htm",
+        "credit": "Testimony to Congress · February 2002",
+        "also": [
+          {
+            "source": 12,
+            "clip": "clips/2001-silverstein-insurance-lenders-001-12.png",
+            "url": "https://web.archive.org/web/20110308123736/http://caselaw.findlaw.com/us-2nd-circuit/1370404.html",
+            "credit": "Appeals court · 2003"
+          }
+        ],
+        "gap": "The archive has no copy of the insurers’ agreements from that summer. Did any of them name terrorism?",
+        "lead": {
+          "text": "In a recording shared by Based Whiteboy in June 2026, a speaker said of the lease, “And he added terrorism insurance.”",
+          "capture": "DZGE-psgUw1",
+          "credit": "Transcript · 0:22–0:30"
+        }
+      }
+    ],
     "url": "https://www.robinskaplan.com/assets/htmldocuments/uploads/pdfs/d42e6cdb09fe444292312fcbc458318e__ten-years-after-9-11-property-insurance-lessons-learned.pdf"
   },
   {
@@ -693,7 +949,7 @@
             "credit": "The New American Century · From 9:07"
           }
         ],
-        "gap": "Bowman said an order from June 2001 made intercepts wait for the defense secretary’s approval. The archive has no copy of that order. When was each call made that morning, and who decided?",
+        "gap": "Bowman also said an order from June 2001 made intercepts wait for the defense secretary’s approval. The archive now has that order, listed under June 1, 2001. When was each call made that morning, and who decided?",
         "lead": {
           "text": "In a recording shared by The Watcher in December 2026, a narrator said the evidence for “an inside job” points to “a small group of people, the so-called neocons,” and not to the American government.",
           "capture": "Dg3AV7Xv_gv",

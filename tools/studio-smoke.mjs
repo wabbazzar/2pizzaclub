@@ -12,9 +12,10 @@ const events = JSON.parse(readFileSync(new URL('../911/events.json', import.meta
 const ids = process.argv.length > 3 ? process.argv.slice(3) : Object.keys(sketches);
 // Wording each scene has to keep in its questions.
 const wording = {
-    'bowman-speech':[/part 1 of 2/, /nine minutes’ notice/, /The archive has no copy of that order/, /no explanation from them/, /does not necessarily represent/, /48 percent sided/, /911truth.org sponsored/, /Unverified claim/i],
+    'bowman-speech':[/part 1 of 2/, /nine minutes’ notice/, /The archive now has that order/, /no explanation from them/, /does not necessarily represent/, /48 percent sided/, /911truth.org sponsored/, /Unverified claim/i],
     'building-7-collapse':[/did not enter free fall/, /fire did not cause the collapse of WTC 7/, /only two floors/, /could not have caused/, /Unverified claim/i, /source of the sulfur/],
     'clean-break':[/no saved copy of the page/, /Unverified claim/i, /photograph of the group from 1996/],
+    'hijacking-order':[/All he had to do to stop things was do nothing/, /highly unlikely/, /Unverified claim/i],
     'north-tower-studio':[/contents of the boxes remain unknown/, /Who checked deliveries/],
     'odigo-haaretz':[/declined to release the text/, /Unverified claim/i, /no published finding from the FBI inquiry/]
 };

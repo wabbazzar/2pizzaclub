@@ -9,6 +9,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 | 16 | `building-7-collapse` | Awaiting review. Drawn ahead of 03 by request. | Library of Congress slide dated September 11, 2001. Photographer unattributed. |
 | 25 | `odigo-haaretz` | Awaiting review. Drawn ahead of 03 by request. | Research copy of the Odigo program. Original page, author and date unconfirmed. |
 | New | `bowman-speech`, with `new-pearl-harbor-report` and `zogby-survey` | Awaiting review. Drawn ahead of 03 by request. | Research copy of a film frame. Camera operator unconfirmed. |
+| New, with 06, 17 and 18 | `hijacking-order`, with `risk-assessment`, `insurance-requirement`, `insurance-coverage` and `tower-leases` | Awaiting review. Drawn ahead of 03 by request. | Research copy of the key ceremony, July 24, 2001. Photographer and reuse status unknown. |
 | 03–34 | All others, in storyboard order. 03 is next. | Not started | See the storyboard and the leads below |
 
 ## 01 · `clean-break`
@@ -48,7 +49,18 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 - **Page 51.** Line breaks and line lengths come from the 2002 archived copy. The sentence and the print around it are typed out. The rest is squiggle.
 - **Cord.** 48, 42 and 10 coils, all the same width.
 - **Drawn as context.** The battleship, the aircraft and the telephone are generic.
-- **Source gaps.** Part 2 of the talk, the June 2001 order on intercepts, any explanation of the sentence by its authors and any reply from the White House to the letter of September 20, 2001.
+- **June 2001 order.** Found on December 26, 2026. It has its own scene, `hijacking-order`.
+- **Source gaps.** Part 2 of the talk, any explanation of the sentence by its authors and any reply from the White House to the letter of September 20, 2001.
+
+## New · `hijacking-order`
+
+- **One scene, five events.** The June 1, 2001 order and the insurance on the World Trade Center share one drawing, under the title requested for it, “Preparing for the event”. It covers storyboard scenes 06, 17 and 18. Each of those events links here from the timeline.
+- **Order.** The first page of CJCSI 3610.01A, with the July 1997 version under it and moved so the shared words line up. Both are plotted from the positions in the PDFs. The lines around the shared words are typed out. The rest is squiggle.
+- **Difference.** On page 1 the 1997 sentence has no exception for immediate responses and the 2001 sentence does. In the section on responsibilities the two versions match word for word. The scene underlines only the words both pages share.
+- **Study.** The archive has no copy of the risk study. The two phrases in red are the ones federal investigators quoted. The airliner is generic, its line stops at the wall and no impact is drawn. The quoted passage names no tower.
+- **Insurance.** The height of the north tower stands for $3.55 billion. The marks at $2.3 billion and $3.2 billion are to scale.
+- **Picture.** `amny.com`, September 2021, credited “Courtesy of Silverstein Properties”. The preview copy is the full frame at 1776 pixels, `storyboard/silverstein-keys-2001.jpg`. The published caption gives the date and says the keys are to the World Trade Center. The file name says “7WTC”. The embedded description names Roger, Lisa, Klara and Larry Silverstein and Lenny Boxer. The scene names only Larry Silverstein. Find the photographer and the reuse terms. The red ring is ours.
+- **Source gaps.** The 1990 and 1992 documents the 1997 order replaced, the record of the air defense command’s call to the Pentagon that morning, the risk study, the lease, the lenders’ letters and the insurers’ binders.
 
 ## New photo leads from the local search
 
