@@ -7,14 +7,14 @@
         "september-11",
         "finance"
     ],
-  "claim": "On July 24, 2001, the Port Authority entered into 99-year net leases for World Trade Center Towers 1, 2, 4, and 5 with entities established by Silverstein Properties — 49 days before the September 11 attacks.",
-  "sources": [
-    {
-      "label": "Port Authority of New York and New Jersey — 2007 Financial Statements, World Trade Center net leases",
-      "type": "primary",
-      "url": "https://www.panynj.gov/content/dam/corporate/financial-statements/financial-statement-2007.pdf",
-      "quote": "On July 24, 2001, the Port Authority entered into net leases with respect to One, Two, Four and Five World Trade Center"
-    },
+    "claim": "On July 24, 2001, 49 days before the September 11 attacks, the Port Authority of New York and New Jersey entered into 99-year net leases for World Trade Center Towers 1, 2, 4 and 5 with entities established by Silverstein Properties. The Port Authority had begun seeking bids in spring 2000. Silverstein Properties began negotiating in March 2001, when a deal with Vornado Realty Trust fell through, and closed after insurers had committed $3.26 billion in temporary agreements, a federal court wrote in 2002.",
+    "sources": [
+        {
+            "label": "Port Authority of New York and New Jersey — 2007 Financial Statements, World Trade Center net leases",
+            "type": "primary",
+            "url": "https://www.panynj.gov/content/dam/corporate/financial-statements/financial-statement-2007.pdf",
+            "quote": "On July 24, 2001, the Port Authority entered into net leases with respect to One, Two, Four and Five World Trade Center"
+        },
         {
             "label": "Snopes — “Did a WTC Leaseholder Buy Terrorism Insurance Just Before 9/11?” (fact-check)",
             "type": "secondary",
@@ -32,8 +32,40 @@
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "GlobeSt — “Silverstein JV Takes Possession of WTC” (July 24, 2001), archived copy",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20240910135204/https://www.globest.com/2001/07/24/globest-com-special-done-deal-silverstein-jv-takes-possession-of-wtc/",
+            "quote": "In spring 2000, the Port Authority of New York and New Jersey began seeking bids for a company to lease, manage and operate the complex",
+            "clip": "clips/2001-silverstein-001-04.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "CNN Money — report on the lease agreement (Apr 26, 2001), archived copy",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20140729022851/http://money.cnn.com/2001/04/26/deals/wtc/",
+            "quote": "In March, Silverstein began negotiating with the Port Authority of New York & New Jersey for the lease when a deal with Vornado Realty Trust fell through",
+            "clip": "clips/2001-silverstein-001-05.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "SR International Business Insurance Co. v. World Trade Center Properties, 222 F. Supp. 2d 385, 391 (S.D.N.Y. 2002), archived copy — on the closing",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20170909184922/http://law.justia.com/cases/federal/district-courts/FSupp2/222/385/2305379/",
+            "quote": "On July 24, 2001, the Silverstein Parties and Westfield closed on their leases with the Port Authority, after receiving binders and slips of coverage totaling $3.26 billion.",
+            "clip": "clips/2001-silverstein-001-06.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "amNewYork — photograph of the key ceremony, courtesy of Silverstein Properties",
+            "type": "secondary",
+            "url": "https://www.amny.com/news/rebuilding-the-world-trade-center-in-a-transformed-lower-manhattan/",
+            "quote": "receives the ceremonial keys to the World Trade Center on July 24, 2001.",
+            "clip": "clips/2001-silverstein-001-07.png",
+            "clip_status": "ok-exact"
         }
     ],
-  "status": "verified",
-  "notes": "Verified against the Port Authority's 2007 financial statement. July 24 to September 11, 2001 is 49 days. The lease timing is documented; the record makes no inference about foreknowledge."
+    "status": "verified",
+    "notes": "Verified against the Port Authority's 2007 financial statement. July 24 to September 11, 2001 is 49 days. The lease timing is documented; the record makes no inference about foreknowledge. Extended 2026-12-26 with the 2001 coverage, the 2002 opinion and the caption of the key-ceremony photograph. The photograph (5981 by 4072 pixels) is at amny.com/wp-content/uploads/2021/09/Larry-Silverstein-and-his-family-receive-the-keys-to-7WTC-2001.jpg, credited \"Courtesy of Silverstein Properties\"; its embedded description names Roger, Lisa, Klara and Larry Silverstein and Lenny Boxer. Reuse status is unknown, so the image stays out of the repository."
 }

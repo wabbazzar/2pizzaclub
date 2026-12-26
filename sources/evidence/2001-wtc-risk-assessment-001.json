@@ -1,0 +1,32 @@
+{
+    "id": "2001-wtc-risk-assessment-001",
+    "anchor": "y2001-attack",
+    "year": 2001,
+    "era": "iii",
+    "themes": [
+        "september-11",
+        "finance",
+        "engineering"
+    ],
+    "claim": "In May 2003 the National Institute of Standards and Technology (NIST), the federal agency investigating the World Trade Center collapses, quoted a property risk assessment \"prepared for Silverstein Properties prior to leasing the WTC towers in 2001.\" The assessment listed \"the scenario of an aircraft striking a tower\" as one of the \"maximum foreseeable losses\" and called it \"within the realm of the possible, but highly unlikely.\" It said the towers' structural designers had stated publicly that either tower could withstand such an impact \"from a large modern passenger aircraft,\" and that the fire would damage the skin of the building \"as the spilled fuel would fall to the Plaza level where it would have to be extinguished by the NYC Fire Department.\" NIST gave no author or date for the assessment. The American Lawyer reported in 2002 that the insurance broker's packets for insurers featured \"the risk analysis documentation on the World Trade Center.\" The article doesn't identify the documents.",
+    "sources": [
+        {
+            "label": "National Institute of Standards and Technology — Progress Report on the Federal Building and Fire Safety Investigation of the World Trade Center Disaster, Special Publication 1000-3 (May 2003), p. 16",
+            "type": "primary",
+            "url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=860495#page=22",
+            "quote": "A property risk assessment report prepared for Silverstein Properties prior to leasing the WTC towers in 2001 identifies the scenario of an aircraft striking a tower as one of the “maximum foreseeable losses.” The assessment states: “This scenario is within the realm of the possible, but highly unlikely.",
+            "clip": "clips/2001-wtc-risk-assessment-001-00.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Alison Frankel, “Double Indemnity,” The American Lawyer (Sep 3, 2002), archived copy — on the packets sent to insurers",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20021219024406/http://www.law.com/jsp/article.jsp?id=1030343783307",
+            "quote": "Willis distributed to many, but not all, of the carriers underwriting packets that featured not only the risk analysis documentation on the World Trade Center, but also a 37-page sample property insurance policy that Willis had developed, a form called the WilProp 2000.",
+            "clip": "clips/2001-wtc-risk-assessment-001-01.png",
+            "clip_status": "ok-exact"
+        }
+    ],
+    "status": "verified",
+    "notes": "Verified 2026-12-26 against the saved PDF (printed p. 16 is PDF p. 22). Full passage: \"A property risk assessment report prepared for Silverstein Properties prior to leasing the WTC towers in 2001 identifies the scenario of an aircraft striking a tower as one of the “maximum foreseeable losses.” The assessment states: “This scenario is within the realm of the possible, but highly unlikely. …In the event [of] such an unlikely occurrence, what might result? The structural designers of the towers have publicly stated that in their opinion that either of the Towers could withstand such an impact from a large modern passenger aircraft. The ensuing fire would damage the ‘skin’ in this scenario, as the spilled fuel would fall to the Plaza level where it would have to be extinguished by the NYC Fire Department.”\" The passage was not found in NIST SP 1000-5 volume 1, NCSTAR 1 or NCSTAR 1-1. The archive has no copy of the assessment itself. The timeline dates it July 2001, the month the lease closed, because NIST says only that it was prepared before the lease."
+}

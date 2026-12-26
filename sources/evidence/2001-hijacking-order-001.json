@@ -1,0 +1,138 @@
+{
+    "id": "2001-hijacking-order-001",
+    "anchor": "y2001-attack",
+    "year": 2001,
+    "era": "iii",
+    "themes": [
+        "september-11",
+        "defense"
+    ],
+    "claim": "On June 1, 2001, the Joint Chiefs of Staff reissued the Pentagon's instruction for hijackings, \"Aircraft Piracy (Hijacking) and Destruction of Derelict Airborne Objects.\" It says the National Military Command Center, the Pentagon's command post, \"will, with the exception of immediate responses as authorized by reference d, forward requests for DOD assistance to the Secretary of Defense for approval.\" DOD is the Department of Defense. The version it replaced, dated July 31, 1997, has the same rule, and both state the exception for immediate responses in their sections on responsibilities. Reference d is a 1997 Pentagon directive that describes an immediate response as action by a commander \"to save lives, prevent human suffering, or mitigate great property damage under imminently serious conditions.\" The 2001 instruction lists its own changes, which concern unmanned vehicles, legal references and names, and the list doesn't mention approval. Its section on escort aircraft forwards those requests to the secretary under the same directive. In 2003 Maj. Gen. Larry Arnold, who commanded the continental region of the North American Aerospace Defense Command (NORAD), told the 9/11 Commission that \"if you follow the book\" permission came from \"someone representing the secretary of Defense.\" He said he did not wait on September 11: \"I told them to go ahead and scramble the airplanes and we'd get permission later.\" The Commission puts that scramble at 8:46 a.m. and says the secretary, Donald Rumsfeld, joined the Pentagon's conference call shortly before 10:30. In a 2004 talk Robert Bowman, a retired Air Force lieutenant colonel, said that under the June 2001 directive all Rumsfeld \"had to do to stop things was do nothing.\" The instruction was approved for public release. In 2017 the Central Intelligence Agency (CIA) released files recovered from Osama bin Laden's compound in Pakistan. One of them, named \"NORAD_Intercept_Procedure.pdf,\" is an identical copy.",
+    "sources": [
+        {
+            "label": "Joint Chiefs of Staff — CJCSI 3610.01A, “Aircraft Piracy (Hijacking) and Destruction of Derelict Airborne Objects” (June 1, 2001), p. 1, copy archived in November 2001",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf",
+            "quote": "The NMCC will, with the exception of immediate responses as authorized by reference d, forward requests for DOD assistance to the Secretary of Defense for approval.",
+            "clip": "clips/2001-hijacking-order-001-00.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Joint Chiefs of Staff — CJCSI 3610.01, the version it replaced (July 31, 1997), p. 1, archived copy",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20040713234143/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01.pdf#page=3",
+            "quote": "The NMCC will monitor the situation and forward all requests or proposals for DOD military assistance for aircraft piracy (hijacking) to the Secretary of Defense for approval.",
+            "clip": "clips/2001-hijacking-order-001-01.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Hijacking instruction of June 1, 2001, p. 2, on responsibilities",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=2",
+            "quote": "As such, the DDO will forward all requests or proposals for DOD military assistance to the Secretary of Defense for approval, with the exception of immediate responses as defined by reference d.",
+            "clip": "clips/2001-hijacking-order-001-02.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Hijacking instruction of July 31, 1997, p. 3, on responsibilities",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20040713234143/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01.pdf#page=5",
+            "quote": "As such, the DDO will forward all requests or proposals for DOD military assistance to the Secretary of Defense for approval, with the exception of immediate responses as defined by reference b.",
+            "clip": "clips/2001-hijacking-order-001-03.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Hijacking instruction of June 1, 2001, p. 3, summary of changes",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=3",
+            "quote": "Unmanned vehicles (UAV, ROV) added to the description of possible derelict airborne objects.",
+            "clip": "clips/2001-hijacking-order-001-04.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Hijacking instruction of June 1, 2001, p. A-2, on escort aircraft",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=8",
+            "quote": "When notified that military escort aircraft are needed in conjunction with an aircraft piracy (hijacking) emergency, the DDO, NMCC, will notify the appropriate unified command or USELEMNORAD to determine if suitable aircraft are available and forward the request to the Secretary of Defense for approval in accordance with DODD 3025.15, paragraph D.7 (reference d).",
+            "clip": "clips/2001-hijacking-order-001-05.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Department of Defense — Directive 3025.15, “Military Assistance to Civil Authorities” (Feb 18, 1997), p. 4",
+            "type": "primary",
+            "url": "https://biotech.law.lsu.edu/blaw/DOD/manual/full%20text%20documents/Agencies%20Documents/DODD-3025.15.pdf#page=4",
+            "quote": "Requests for an immediate response (i.e., any form of immediate action taken by a DoD Component or military commander to save lives, prevent human suffering, or mitigate great property damage under imminently serious conditions) may be made to any Component or Command.",
+            "clip": "clips/2001-hijacking-order-001-06.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "9/11 Commission — public hearing of May 23, 2003, testimony of Maj. Gen. Larry Arnold",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/archive/hearing2/9-11Commission_Hearing_2003-05-23.pdf#page=33",
+            "quote": "I told them to go ahead and scramble the airplanes and we'd get permission later.",
+            "clip": "clips/2001-hijacking-order-001-07.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), p. 17",
+            "type": "primary",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=35",
+            "quote": "required multiple levels of notification and approval at the highest levels of government",
+            "clip": "clips/2001-hijacking-order-001-08.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), p. 20",
+            "type": "primary",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=38",
+            "quote": "F-15 fighters were scrambled at 8:46 from Otis Air Force Base.",
+            "clip": "clips/2001-hijacking-order-001-09.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), p. 38",
+            "type": "primary",
+            "url": "https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf#page=56",
+            "quote": "The Vice Chairman joined the conference shortly before 10:00; the Secretary, shortly before 10:30.",
+            "clip": "clips/2001-hijacking-order-001-10.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Robert Bowman — “A Fighter Pilot Looks at 9/11,” recording of his talk to the International Citizens’ Inquiry into 9/11, Toronto (May 2004), 16:23–17:10",
+            "type": "primary",
+            "url": "https://www.youtube.com/watch?v=SMqqdL6tbTM&t=983s",
+            "quote": "One clue is that in June of 2001, just three months before 9-11, a new directive came out at the Pentagon, and it stated that all requests to NORAD for intercepting hijacked airliners had to be approved by the Secretary of Defense, Mr. Rumsfeld. All he had to do to stop things was do nothing."
+        },
+        {
+            "label": "Hijacking instruction of June 1, 2001, p. 3, on public release",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20011127041429/http://www.dtic.mil:80/doctrine/jel/cjcsd/cjcsi/3610_01a.pdf#page=3",
+            "quote": "This instruction is approved for public release; distribution is unlimited.",
+            "clip": "clips/2001-hijacking-order-001-12.png",
+            "clip_status": "ok-pdf-page-render"
+        },
+        {
+            "label": "Central Intelligence Agency — list of documents recovered from Osama bin Laden’s compound, DOC-005090",
+            "type": "primary",
+            "url": "https://www.cia.gov/library/abbottabad-compound/index_documents.html",
+            "quote": "NORAD_Intercept_Procedure.pdf",
+            "clip": "clips/2001-hijacking-order-001-13.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Central Intelligence Agency — release page for the compound files",
+            "type": "primary",
+            "url": "https://www.cia.gov/library/abbottabad-compound/index.html",
+            "quote": "released additional materials recovered in the 2 May 2011 raid on Usama Bin Ladin's compound in Abbottabad, Pakistan",
+            "clip": "clips/2001-hijacking-order-001-14.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Central Intelligence Agency — its copy of the instruction, DOC-005090",
+            "type": "primary",
+            "url": "https://www.cia.gov/library/abbottabad-compound/46/4606FCD86093D9FBC8FAE6D67856796D_NORAD_Intercept_Procedure.pdf"
+        }
+    ],
+    "status": "verified",
+    "notes": "Verified 2026-12-26 against saved copies of every document listed. CJCSI stands for Chairman of the Joint Chiefs of Staff Instruction. The 2001 PDF has 20 pages, was created on August 2, 2001, and was first archived on November 27, 2001; it is signed for the chairman by S. A. Fry, vice admiral, director of the Joint Staff. The 1997 PDF has 24 pages (its page 1 is PDF page 3) and is signed by Dennis C. Blair. The 2001 file and the CIA file have the same SHA-256: 0dcd40b55c1b998c79f9a71261380052553eeedb27ea7a308996930b57231c8c. Paragraph 6 is word for word the same in both versions apart from the reference letter (b in 1997, d in 2001). Paragraph 4.a differs: the 1997 sentence has no exception on page 1, the 2001 sentence adds it. The four listed changes are unmanned vehicles, removal of the statutory authority enclosure, NORAD for USELEMNORAD, and FAA Order 7610.4J (November 3, 1998) as a reference; USELEMNORAD still appears in places. The 1997 version cancelled MCM-102-92 (July 24, 1992), CJCS MOP 51 (April 13, 1992) and MCM-173-90 (September 14, 1990); none is in the archive. The word \"immediate\" appears in the 2001 text only in the exceptions in paragraphs 4.a, 4.b and 6; the instruction gives no example of an immediate response. Commission endnote 101 (p. 458) cites this instruction for the approval step. Page 18 says the protocols \"did not contemplate an intercept\" and describes the fighter escort as five miles behind the hijacked aircraft. Arnold continued: \"The route, if you follow the book, is they go to the duty officer of the national military center, who in turn makes an inquiry to NORAD for the availability of fighters, who then gets permission from someone representing the secretary of Defense.\" \"We didn't wait for that.\" He said NORAD's deputy commander for operations answered, \"I understand, and we'll call the Pentagon for those particular clearances.\" At the same hearing Commissioner Lehman cited \"JCS instruction 3610 on aircraft piracy\" and Commissioner Gorelick said of following the book, \"It probably could have gotten you court-martialed.\" The CIA list gives no date for its file, and copies under the same name circulate elsewhere, so the name was not necessarily given by the person who saved it. No relevant hits in the Dec 20, 2026 release snapshot."
+}

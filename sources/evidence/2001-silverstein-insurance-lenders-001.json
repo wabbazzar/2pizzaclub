@@ -7,7 +7,7 @@
         "september-11",
         "finance"
     ],
-    "claim": "The World Trade Center leasehold was insured for about $3.55 billion per occurrence, and the figure is usually described as Larry Silverstein overpaying for coverage he did not need on a building an insurer valued at $1.5 billion. Both halves of that are wrong. Insuring the complex was a condition of the lease, not an option: the Second Circuit's account of the transaction records that Silverstein Properties, having leased the World Trade Center from the Port Authority, \"was required to insure it,\" and procured a primary layer plus eleven excess layers totalling roughly $3.5 billion on a per-occurrence basis. The amount was set by his lenders, who raised their requirement as the deal progressed — $2.3 billion, then $3.2 billion, then $3.55 billion immediately before closing. Silverstein's broker, Willis of New York, placed that cover across some two dozen carriers. The $1.5 billion was never an insurer's valuation of the towers; it was the coverage the Port Authority had previously carried across its entire property portfolio, the World Trade Center included. The program was also unfinished. By September 11 only one carrier in it, Allianz, had issued a final policy; every other insurer was still on a binder, which is why the coverage terms had to be litigated at all. The coverage tracked the price of the asset: the 99-year net lease was worth about $3.2 billion. Silverstein was not the sole leaseholder — he led a consortium including GMAC Commercial Mortgage and Westfield America — and the lease left him owing the Port Authority roughly $10 million a month in ground rent and obliged to rebuild. The two-occurrence litigation that followed, and the approximately $4.55 billion settlement reached in 2007, are documented separately.",
+    "claim": "The 99-year lease of the World Trade Center required insurance. A federal appeals court wrote in 2003 that, as a condition of the lease, Silverstein Properties \"was required to obtain first-party property insurance on the property,\" and in 2006 that the program came to \"a primary layer and eleven excess insurance layers providing a total of $3.54 billion in insurance coverage\" for each occurrence. The American Lawyer reported in 2002 that Larry Silverstein's lenders insisted on more coverage, \"first demanding $2.3 billion, then $3.2 billion, and then, right before the lease deal closed, $3.55 billion.\" The same article says the Port Authority of New York and New Jersey, the owner, had carried $1.5 billion on all of its buildings, the three New York City area airports included. Willis, the insurance broker, sent one insurer a packet on June 7, 2001, and placed the coverage with about two dozen carriers. The Port Authority estimated the lease was worth $3.2 billion. Silverstein led a group that included Westfield America and GMAC Commercial Mortgage, and it owed the Port Authority about $10 million a month. By September 11 one insurer, Allianz, had issued its final policy. The others were bound by temporary agreements, known as binders. Business Insurance reported in 2005 that the Port Authority's own $1.5 billion program, renewed as of June 1, 2001, had no final wording on September 11 either, according to insurers. In 2002 the General Accounting Office (GAO) told Congress that before the attacks insurers \"did not identify or price potential losses from terrorist activity separately\" from general coverage. The dispute over whether the attacks were one occurrence or two, and the 2007 settlement, are documented separately.",
     "sources": [
         {
             "label": "Scott G. Johnson, \"Ten Years After 9/11: Property Insurance Lessons Learned,\" Tort Trial & Insurance Practice Law Journal 46:3-4 (Spring-Summer 2011), 687-88 — summarizing World Trade Center Properties, L.L.C. v. Hartford Fire Insurance Co., 345 F.3d 154, 159-60 (2d Cir. 2003).",
@@ -43,8 +43,64 @@
             "label": "AM Best News — \"Three Insurers Win Ruling That WTC Disaster Was One Event,\" on the one-occurrence-versus-two litigation.",
             "type": "secondary",
             "url": "https://news.ambest.com/newscontent.aspx?refnum=52954&altsrc=174"
+        },
+        {
+            "label": "World Trade Center Properties v. Hartford Fire Insurance Co., 345 F.3d 154, 159 (2d Cir. 2003), archived copy",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20110308123736/http://caselaw.findlaw.com/us-2nd-circuit/1370404.html",
+            "quote": "As a condition of its 99-year lease of the WTC, Silverstein Properties was required to obtain first-party property insurance on the property.",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-06.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "SR International Business Insurance Co. v. World Trade Center Properties, 467 F.3d 107, 115 (2d Cir. 2006)",
+            "type": "primary",
+            "url": "https://static.case.law/f3d/467/html/0107-01.html",
+            "quote": "which consisted of a primary layer and eleven excess insurance layers providing a total of $3.54 billion in insurance coverage on a “per occurrence” basis.",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-07.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "SR International Business Insurance Co. v. World Trade Center Properties, 222 F. Supp. 2d 385, 390 (S.D.N.Y. 2002), archived copy",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20170909184922/http://law.justia.com/cases/federal/district-courts/FSupp2/222/385/2305379/",
+            "quote": "On June 7, 2001, Willis broker Timothy Boyd sent a property underwriting submission, including a copy of the WilProp form, to Hartford underwriter John Gemma.",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-08.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Alison Frankel, “Double Indemnity,” The American Lawyer (Sep 3, 2002), archived copy — on the lenders",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20021219024406/http://www.law.com/jsp/article.jsp?id=1030343783307",
+            "quote": "Silverstein's lenders insisted on more coverage, first demanding $2.3 billion, then $3.2 billion, and then, right before the lease deal closed, $3.55 billion.",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-09.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "General Accounting Office — testimony to Congress on terrorism insurance, GAO-02-472T (Feb 27, 2002)",
+            "type": "primary",
+            "url": "https://www.govinfo.gov/content/pkg/GAOREPORTS-GAO-02-472T/html/GAOREPORTS-GAO-02-472T.htm",
+            "quote": "Insurance companies considered the risk so low that they did not identify or price potential losses from terrorist activity separately from the general property and liability coverage provided to businesses.",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-10.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Business Insurance — “Port Authority seeks double WTC limits” (2005)",
+            "type": "secondary",
+            "url": "https://www.businessinsurance.com/port-authority-seeks-double-wtc-limits/",
+            "quote": "Through Willis, the Port Authority renewed a $1.5 billion program covering all of its New York-area properties as of June 1, 2001. Like Silverstein, though, the Port Authority had not agreed to final policy wording as of the Sept. 11 attack, according to insurers.",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-11.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "World Trade Center Properties v. Hartford Fire Insurance Co., 345 F.3d 154, 158 (2d Cir. 2003), archived copy — on the final policies",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20110308123736/http://caselaw.findlaw.com/us-2nd-circuit/1370404.html",
+            "quote": "as of September 11, 2001, only one of the many insurers that bound coverage on the WTC had issued a final policy",
+            "clip": "clips/2001-silverstein-insurance-lenders-001-12.png",
+            "clip_status": "ok-exact"
         }
     ],
     "status": "verified",
-    "notes": "Backstage. Upgraded 2026-08-22 off the litigation record rather than press. Alison Frankel's \"Double Indemnity\" (The American Lawyer, September 3, 2002) is the origin of the lender-minimum fact and remains behind a paywall, but the Second Circuit's own account of the transaction turned out to be the stronger citation and says the thing that matters more plainly: Silverstein \"was required to insure\" the complex. That reframes the whole over-insured story — the argument is about the size of a mandatory policy, not about a man volunteering to buy cover. The binders detail is new here and is the most useful fact recovered: on September 11 the program was still unfinished, with only Allianz on a final policy and everyone else on binders whose occurrence definitions differed. A scheme premised on collecting a defined limit does not leave the limit undefined, and the entire multi-year litigation exists because it was. That cuts against the foreknowledge reading and the record states it without saying so. Group A on the correction; the foreknowledge inference the claim builds toward is Group B."
+    "notes": "Backstage. Upgraded 2026-08-22 off the litigation record rather than press, and again 2026-12-26 with the opinions themselves, the archived text of Alison Frankel's \"Double Indemnity\" (The American Lawyer, September 3, 2002), the GAO testimony and the Business Insurance report. The claim was rewritten the same day to state each account and its source without a verdict. The dollar totals differ by source: $3.54 billion (2d Cir. 2006), approximately $3.5 billion (2d Cir. 2003), $3.55 billion (Frankel, the lenders' last figure), and $3.26 billion in binders and slips received by the July 24 closing (S.D.N.Y. 2002). The free case-law scans at static.case.law misread some 3s as 8s in the 2002 and 2003 opinions; the Justia and FindLaw copies read 3. The 2003 opinion says about two dozen insurers were approached in July 2001 and that the insurers in that appeal had bound by July 20. Frankel says 25 carriers, that the broker's team \"hustled in June and July,\" that Travelers refused the broker's form, and that talks with Travelers over final wording ran through August 2001. The archive has no copy of the lease, the binders or the lenders' letters. Group A on the requirement, the lenders and the binders; the inference of foreknowledge from the amount or the timing is Group B."
 }
