@@ -1,0 +1,42 @@
+{
+    "id": "Dg3AV7Xv_gv",
+    "url": "https://www.instagram.com/reel/Dg3AV7Xv_gv/",
+    "platform": "instagram",
+    "captured_at": "2026-12-26",
+    "handle": "@thehidden0rder",
+    "author_display_name": "The Watcher",
+    "posted_at": "2026-12-12",
+    "engagement": {
+        "likes": 1194,
+        "comments": 112
+    },
+    "caption": "A year before September 11, the Project for the New American Century published a strategic document suggesting that a catastrophic event like a “new Pearl Harbor” could accelerate America’s military transformation.\n\nAmong its supporters were Dick Cheney, Donald Rumsfeld and Paul Wolfowitz.\n\nPolitical ambitions existed long before the tragedy. That does not establish responsibility for the attacks, but it raises a fundamental question about the relationship between crisis and power.\n\nA tragedy can change history. Political decisions determine what follows.\n\n#EmpireOfFear #HiddenHistory #Geopolitics",
+    "hashtags": [
+        "EmpireOfFear",
+        "HiddenHistory",
+        "Geopolitics"
+    ],
+    "audio_track_actual": "Narration from the English version of Massimo Mazzucco’s documentary The New American Century, followed by Robert Bowman speaking in Toronto in May 2004.",
+    "video_overlay_text_observed": "An \"Empire of Fear Part 2\" title, a \"The Hidden Order\" mark and word-by-word captions over documentary footage. 0:22: the 911Truth.org home page. 0:52: a bagged red bandana with an evidence label. 1:12: World Trade Center 7 beside a controlled demolition. 1:14–1:21: Zogby International’s page dated 5/24/2006, then its table: \"US government and 9/11 Commission are NOT covering up 48%\", \"are covering up 42\", \"Not sure 10\". 1:26: a sign reading \"9/11 was an inside job\". 1:54: a PNAC card with drawn portraits. 2:10: \"Dr. Robert Bowman, Presidential Candidate (D) 2004\".",
+    "audio_content_summary": "The narrator says the official account of September 11 has so many faults that independent researchers suspect the U.S. administration had a role. He lists amateur pilots flying acrobatic maneuvers, passports, wills and bandanas found where no plane could be seen, a Boeing 757 vanishing into a 15-foot hole, and steel buildings collapsing against the laws of physics. He says that in 2006 almost half of Americans believed the Bush administration had covered up the truth. He says the evidence for an inside job points to a small group of neoconservatives and calls Dick Cheney, Donald Rumsfeld, Paul Wolfowitz and Richard Perle some of the founders of the Project for the New American Century (PNAC). Robert Bowman then says that the planners of the Iraq war knew Americans would not stand for it without \"a new Pearl Harbor\" and that \"9-11 supplied that.\"",
+    "implied_frame": "The caption says PNAC published a document a year before the attacks suggesting that an event like \"a new Pearl Harbor\" could speed up military transformation, and adds: \"That does not establish responsibility for the attacks.\" Verified and recorded: the sentence is on page 51 of the September 2000 report; Cheney, Rumsfeld and Wolfowitz signed the group’s 1997 founding statement; and Zogby’s May 2006 poll had 42 percent siding with people who say there was a cover-up, 48 percent against and 10 percent unsure. The question named the government and its 9/11 Commission, where the narrator says the Bush administration. Group B: that the administration had a role in the attacks; that a small group of neoconservatives carried out an inside job (PNAC’s chairman William Kristol dismissed talk of a conspiracy in 2003); that the pilots were flight amateurs who had never flown a jet (the 9/11 Commission, pp. 226–227, describes commercial licenses and simulator training on large jets); that the passports, wills and bandanas turned up conveniently (a Commission staff report describes how one passport was handed in, and the Commission report says callers on Flight 93 saw red bandanas); that a 757 disappeared into a 15-foot hole (the Commission says Flight 77 struck the Pentagon); that steel buildings fell against the laws of physics (the National Institute of Standards and Technology attributes the collapses to impact damage and fire); that Richard Perle was a founder of PNAC (he is not among the 1997 signers or the directors; he signed its 1998 letter on Iraq); and Bowman’s charge that the attacks supplied what the war’s planners needed. Nothing placed in Group C. Not checked separately: that protests were growing by the day, and that the four men’s political alliance went back 30 years.",
+    "capture_method": "Pristine original media + metadata pulled from Instagram's CDN via yt-dlp; delivery webm derived once (VP9 video copied, audio normalized to -16 LUFS / -1.5 dBTP off the source AAC — no re-recording, no in-place re-encode).",
+    "video_download_status": "Original pulled via yt-dlp (~9.7 MB); delivery ~10.2 MB webm.",
+    "audio_transcription_status": "Transcribed with openai-whisper.",
+    "evidence_records": [
+        "2000-pnac-new-pearl-harbor-001",
+        "2004-bowman-toronto-speech-001",
+        "2006-zogby-911-survey-001"
+    ],
+    "supporting_research_links": [
+        "https://www.youtube.com/watch?v=SMqqdL6tbTM",
+        "https://web.archive.org/web/20060721054406/http://www.zogby.com:80/features/features.dbm?ID=231",
+        "https://web.archive.org/web/20020923154604/http://www.newamericancentury.org/RebuildingAmericasDefenses.pdf"
+    ],
+    "editorial_split": {
+        "a": 3,
+        "b": 8,
+        "c": 0
+    },
+    "notes": "Captured for the private September 11 sketches. Media not published to the release. Lead for the scene on the speech, the report and the survey. The speech is a shortened cut: the documentary plays 0:28–0:32 of the full recording, jumps to 1:24, then to 1:51, and drops \"Jeb Bush, even before W became president\". The transcript was made by machine and spells Perle \"Pearl\" and cabal \"Kabul\"."
+}
