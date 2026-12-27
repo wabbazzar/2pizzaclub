@@ -2,7 +2,7 @@
 // Pass event IDs after the origin to run only those scenes.
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { chromium } from 'playwright';
+import { chromium, webkit } from 'playwright';
 import { sketches, covered } from '../911/studio/scenes.js';
 
 const base = new URL('/911/', process.argv[2]);
@@ -102,9 +102,43 @@ async function check(browser, id, width) {
     await page.close();
 }
 
-const browser = await chromium.launch();
+// WebKit, the engine in Safari, once drew the first playback at the wrong size.
+// A moment has to look the same then as it does after more drawing.
+async function steady(browser, id) {
+    const page = await browser.newPage({viewport:{width:390, height:844}, deviceScaleFactor:3, serviceWorkers:'block'});
+    page.setDefaultTimeout(8000);
+    await page.route('**/*', route =>
+        new URL(route.request().url()).origin === base.origin ? route.continue() : route.abort());
+    await page.goto(new URL(sketches[id].href, base).href);
+    await page.waitForFunction(() => document.querySelector('#time')?.valueAsNumber>800);
+    await page.click('#play');
+    const chapters = page.locator('#chapters button');
+    const ink = async i => {
+        await chapters.nth(i).click();
+        // Let the frame reach the screen, which is where it went wrong.
+        await page.waitForTimeout(150);
+        return page.evaluate(() => {
+            const small = document.createElement('canvas').getContext('2d');
+            small.canvas.width = 148;
+            small.canvas.height = 112;
+            small.drawImage(document.querySelector('canvas'), 0, 0, 148, 112);
+            return [...small.getImageData(0, 0, 148, 112).data].filter((_,i) => i%4===3);
+        });
+    };
+    const first = await ink(0);
+    assert(first.some(Boolean), 'Nothing drawn: ' + id);
+    await ink(1);
+    await ink(2);
+    const again = await ink(0);
+    const change = first.reduce((sum,value,i) => sum+Math.abs(value-again[i]), 0)/first.length;
+    assert(change<1, id + ' changes size after the first playback in WebKit: ' + change.toFixed(1));
+    console.log(id,'first playback in WebKit passed');
+    await page.close();
+}
+
+const [browser, safari] = await Promise.all([chromium.launch(), webkit.launch()]);
 try {
-    for (const id of ids) await Promise.all([390,1280].map(width => check(browser, id, width)));
+    for (const id of ids) await Promise.all([...[390,1280].map(width => check(browser, id, width)), steady(safari, id)]);
 } finally {
-    await browser.close();
+    await Promise.all([browser.close(), safari.close()]);
 }

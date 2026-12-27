@@ -106,10 +106,14 @@ function render(t) {
     const text = '0:'+String(Math.floor(elapsed/1000)).padStart(2,'0');
     if (clock.textContent !== text) clock.textContent = text;
     seek.setAttribute('aria-valuetext', beats[i][1]+' at '+text);
+    // Scale inside a saved state. WebKit drew the first playback at the wrong
+    // size when the scale was set outright.
     const scale = canvas.width/740;
-    ctx.setTransform(scale,0,0,scale,0,0);
+    ctx.save();
+    ctx.scale(scale,scale);
     ctx.clearRect(0,0,740,560);
     scene.paint(ctx, elapsed, reveal);
+    ctx.restore();
     play.setAttribute('aria-label', elapsed===end ? 'Replay' : frame ? 'Pause' : 'Play');
 }
 
