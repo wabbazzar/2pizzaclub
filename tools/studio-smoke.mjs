@@ -15,7 +15,7 @@ const wording = {
     'bowman-speech':[/part 1 of 2/, /nine minutes’ notice/, /The archive now has that order/, /no explanation from them/, /does not necessarily represent/, /48 percent sided/, /911truth.org sponsored/, /Unverified claim/i],
     'building-7-collapse':[/did not enter free fall/, /fire did not cause the collapse of WTC 7/, /only two floors/, /could not have caused/, /Unverified claim/i, /source of the sulfur/],
     'clean-break':[/no saved copy of the page/, /Unverified claim/i, /photograph of the group from 1996/],
-    'hijacking-order':[/All he had to do to stop things was do nothing/, /highly unlikely/, /Unverified claim/i],
+    'hijacking-order':[/What the records show/i, /Not in this archive/, /All he had to do to stop things was do nothing/, /highly unlikely/, /Unverified claim/i],
     'north-tower-studio':[/contents of the boxes remain unknown/, /Who checked deliveries/],
     'odigo-haaretz':[/declined to release the text/, /Unverified claim/i, /no published finding from the FBI inquiry/]
 };
@@ -48,6 +48,7 @@ async function check(browser, id, width) {
         await chapters.nth(i).click();
         assert.equal(await page.inputValue('#time'), String(scene.beats[i][3]));
         assert.equal(await page.locator('#story').innerText(), scene.beats[i][2]);
+        assert.equal(await page.getAttribute('.citation','href'), '../#' + (scene.records?.[i] || id));
         await checkFit();
         drawings.add(await pixels());
     }
@@ -63,8 +64,17 @@ async function check(browser, id, width) {
     assert(Number(await page.inputValue('#time'))<scene.beats.at(-2)[3]-3000);
     const questions = page.locator('#questions');
     assert(await questions.isHidden());
+    const heading = async () => (await page.locator('h1').boundingBox()).y;
+    const top = await heading();
     await page.fill('#time',end);
     await questions.waitFor();
+    // A scene with facts ends on its summary, and nothing above it moves.
+    if (scene.groups) {
+        assert.equal(await page.locator('#story').innerText(), scene.summary);
+        assert.equal(await heading(), top);
+        assert.doesNotMatch(await questions.innerText(), /\?/);
+        assert.equal(await questions.locator('h3').count(), scene.groups.length);
+    } else assert(await page.locator('#story').isHidden());
     assert.equal(await questions.locator('summary').count(),asked.length);
     for (const q of await questions.locator('summary').all()) await q.click();
     for (const phrase of wording[id]) assert.match(await questions.innerText(), phrase);
@@ -72,6 +82,22 @@ async function check(browser, id, width) {
     assert.equal(links.length, asked.reduce((n,q) => n+1+(q.also?.length || 0)+(q.lead ? 1 : 0), 0));
     for (const href of links.filter(href => href.startsWith(base.origin)))
         assert((await page.request.get(href)).ok(), href);
+    // A term shows its meaning, opens it as a note, and leads back to the word.
+    for (const word of await questions.locator('.term').all()) {
+        const note = questions.locator('.note', {has:page.locator('#' + await word.getAttribute('aria-describedby'))});
+        const focused = target => target.evaluate(node => node === document.activeElement);
+        assert(await note.isHidden());
+        await (width===390 ? word.tap() : word.click());
+        assert(await note.isVisible() && await focused(note));
+        assert.equal(await word.evaluate(node => getComputedStyle(node,'::after').display), 'none');
+        assert.equal((await note.locator('span').innerText()).trim(), await word.getAttribute('data-meaning'));
+        await checkFit();
+        await page.keyboard.press('Tab');
+        await page.keyboard.press('Enter');
+        assert(await note.isHidden() && await focused(word));
+        assert.equal(await word.evaluate(node => getComputedStyle(node,'::after').display), 'block');
+        await checkFit();
+    }
     if (preview && scene.photo) {
         await page.locator('figure img').waitFor();
         assert(await page.locator('figure img').evaluate(img => img.naturalWidth>0));
@@ -88,7 +114,7 @@ async function check(browser, id, width) {
     await page.reload();
     await page.waitForSelector('button[aria-label="Replay"]');
     await page.click('.citation');
-    await page.waitForSelector(`#${id}[open] .source .watch`);
+    await page.waitForSelector(`#${scene.records?.at(-1) || id}[open] .source .watch`);
     await checkFit();
     // Every other event the sketch covers links back to it.
     for (const name of covered(id).slice(1)) {

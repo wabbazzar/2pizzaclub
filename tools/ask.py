@@ -44,6 +44,8 @@ def reviewed(root, events):
             row = hit(rec['id'], 'event', '911/events.json#' + event['id'],
                       event['text'], rec['status'], refs)
             row.update({k: event[k] for k in ('title', 'date', 'published')})
+            if event.get('before'):
+                row['date'] = 'before ' + row['date']
             yield row
     for name, rec in records.items():
         refs = list(sources(rec['sources']))

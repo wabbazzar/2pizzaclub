@@ -21,7 +21,7 @@ function show(index) {
     const progress = index / Math.max(1, events.length - 1);
     position.style.setProperty('--progress', progress * 100 + '%');
     pan(progress);
-    const date = sourceOrder ? 'Source · ' + displayDate(event.published) : displayDate(event.date);
+    const date = sourceOrder ? 'Source · ' + displayDate(event.published) : displayDate(event.date, event.before);
     const label = (index + 1) + ' / ' + events.length + ' · ' + date;
     position.setAttribute('aria-valuetext', label + ' · ' + event.title);
     get('when').textContent = label;

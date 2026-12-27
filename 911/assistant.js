@@ -1,4 +1,4 @@
-import { questionsFor } from './questions.js?v=7';
+import { questionsFor } from './questions.js?v=8';
 // Static deployments never need to connect to a local model. The preview
 // service returns cited archive text, never generated HTML or executable links.
 const get = id => document.getElementById(id);

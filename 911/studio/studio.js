@@ -1,11 +1,11 @@
-import { questionsFor } from '../questions.js?v=7';
+import { questionsFor } from '../questions.js?v=8';
 import { ease } from './pen.js?v=4';
 import { sketches, covered } from './scenes.js?v=7';
 
 // Scenes are keyed by event ID. The balcony stays at the plain address.
 const asked = new URLSearchParams(location.search).get('scene');
 const id = Object.hasOwn(sketches, asked) ? asked : 'north-tower-studio';
-const {default:scene} = await import('./scenes/' + id + '.js?v=6');
+const {default:scene} = await import('./scenes/' + id + '.js?v=7');
 const {beats, end} = scene;
 const record = '../#' + id;
 
@@ -25,14 +25,22 @@ document.querySelector('h1').innerHTML = scene.title;
 document.querySelector('.date').textContent = scene.date;
 document.querySelector('.place').innerHTML = scene.place;
 canvas.setAttribute('aria-label', scene.alt);
+story.classList.toggle('long', !!scene.summary);
 seek.max = end;
 for (const a of document.querySelectorAll('.record')) a.href = record;
 
 let active = -1, elapsed = 0, last = 0, frame, photoReady = false;
 // Keep playback usable while loading the shared event record.
-fetch('../events.json?v=10').then(response => response.json()).then(events => {
-    const list = covered(id).flatMap(name => events.find(e => e.id === name).questions);
-    questions.append(questionsFor({questions:list}, {includeLeads:true}));
+fetch('../events.json?v=11').then(response => response.json()).then(events => {
+    const panel = (names, heading) => questionsFor(
+        {questions:names.flatMap(name => events.find(e => e.id === name).questions)}, {includeLeads:true, heading});
+    if (scene.groups) {
+        // Facts go below the controls, so the drawing and its caption stay put.
+        const title = document.createElement('h2');
+        title.textContent = 'What the records show';
+        questions.append(title, ...scene.groups.map(([heading, names]) => panel(names, heading)));
+        document.querySelector('main').append(questions);
+    } else questions.append(panel(covered(id)));
     render(elapsed);
 }).catch(() => {
     // The permanent record link remains available if the data request fails.
@@ -84,11 +92,14 @@ function render(t) {
     if (i !== active) {
         active = i;
         controls.forEach((b,n) => b.setAttribute('aria-current', n===active));
-        story.textContent = beats[i][2];
+        // A scene with several events links to the one being drawn.
+        document.querySelector('.citation').href = '../#' + (scene.records?.[i] || id);
     }
     const finished = elapsed === end && questions.childElementCount > 0;
-    if (story.hidden !== finished) {
-        story.hidden = finished;
+    const caption = finished && scene.summary || beats[i][2];
+    if (story.textContent !== caption) story.textContent = caption;
+    if (questions.hidden === finished) {
+        story.hidden = finished && !scene.summary;
         questions.hidden = !finished;
         if (!finished) questions.querySelectorAll('details').forEach(item => item.open = false);
     }

@@ -1,8 +1,8 @@
-import { selectEvents, periodOf } from './chronology.mjs?v=5';
+import { selectEvents, periodOf } from './chronology.mjs?v=6';
 
-import { questionsFor } from './questions.js?v=7';
+import { questionsFor } from './questions.js?v=8';
 import { sketchOf } from './studio/scenes.js?v=7';
-import { browse, selectEvent } from './harbor.js';
+import { browse, selectEvent } from './harbor.js?v=2';
 
 const byId = id => document.getElementById(id);
 const controls = ['query', 'track', 'order', 'until'].map(byId);
@@ -19,19 +19,19 @@ function element(tag, text, style) {
     return node;
 }
 
-function displayDate(value) {
+function displayDate(value, before) {
     if (!value) return 'Undated';
     const day = value.slice(0, 10);
     const date = new Date(day).toLocaleDateString('en-US', {
         timeZone: 'UTC', year:'numeric', month:day.length > 4 ? 'short' : undefined,
         day:day.length > 7 ? 'numeric' : undefined
     });
-    return value.includes('T') ? date + ' ' + value.slice(11) : date;
+    return (before ? 'Before ' : '') + (value.includes('T') ? date + ' ' + value.slice(11) : date);
 }
 
-function stamp(label, date) {
+function stamp(label, ...date) {
     const node = element('span', '', 'stamp');
-    node.append(element('small', label), displayDate(date));
+    node.append(element('small', label), displayDate(...date));
     return node;
 }
 
@@ -42,7 +42,7 @@ function eventRow(e, until) {
     const summary = element('summary');
     const event = element('span', '', 'event');
     event.append(element('span', e.track, 'topic'), element('span', e.title, 'title'), e.text);
-    summary.append(stamp('Event', e.date), event, stamp('Source', e.published));
+    summary.append(stamp('Event', e.date, e.before), event, stamp('Source', e.published));
 
     const box = element('div', '', 'source');
     const sketch = sketchOf(e.id);
@@ -136,7 +136,7 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json?v=10'), read('../bundle.json?v=9')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=11'), read('../bundle.json?v=10')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);
@@ -147,7 +147,7 @@ async function start() {
     }
     // Only a private Tailscale preview has an inference endpoint.
     if (location.hostname.endsWith('.ts.net') && location.protocol === 'https:') {
-        import('./assistant.js?v=7').then(({setup}) => setup(events, (ids, filters) => {
+        import('./assistant.js?v=8').then(({setup}) => setup(events, (ids, filters) => {
             filters.set('records', ids.join(','));
             setFilters(filters);
             rows.querySelector('summary')?.focus();

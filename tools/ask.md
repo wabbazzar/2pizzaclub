@@ -13,7 +13,7 @@ The default scope searches the public event summaries, evidence claims, source l
 
 Use short clauses. Each needs all the significant words in the same entry, with light suffix matching and common variants such as “9/11” and “September 11.” Search treats “and” and “versus” as comparisons and interleaves the matching groups. If a group has no match, try each side separately. A missing match can reflect word choice or a gap in the collection. The tool does not infer that something never happened. Sort or filter dates in the timeline. A source date may be unknown or less precise than a day.
 
-`--json` returns the question, scope, results and a relative timeline link when available. Each result includes text, kind, ID, path, status and sources. Events also carry title, date and published. A timeline link selects **all** events attached to the matching evidence IDs. For local browsing run `python3 -m http.server 8744 --bind 127.0.0.1` and append the link to `http://127.0.0.1:8744`.
+`--json` returns the question, scope, results and a relative timeline link when available. Each result includes text, kind, ID, path, status and sources. Events also carry title, date and published. A date can begin with “before” when that is all the source supports. A timeline link selects **all** events attached to the matching evidence IDs. For local browsing run `python3 -m http.server 8744 --bind 127.0.0.1` and append the link to `http://127.0.0.1:8744`.
 
 ## Separate lead searches
 

@@ -22,13 +22,16 @@ function key(date) {
 export function selectEvents(events, { period, track, query, order, until, records }) {
     const words = (query || '').toLowerCase().trim().split(/\s+/);
     const by = order === 'source' ? 'published' : 'date';
+    // An event known only to come before a day sorts ahead of that day.
+    const when = e => by === 'date' && e.before ? e.date : key(e[by]);
     return events.filter(e => {
         if (records?.length && !records.includes(e.record)) return false;
         if (period && periodOf(e.date) !== period) return false;
         if (track && track !== e.track) return false;
         if (until && (!e.published || through(e.published) > until)) return false;
         const text = [e.title, e.text, e.track, e.date, e.published, e.citation?.label,
-            e.citation?.quote, ...(!until && e.questions ? e.questions.flatMap(q => [q.prompt, q.account, q.gap]) : [])].join(' ').toLowerCase();
+            e.citation?.quote, ...(!until && e.questions ? e.questions.flatMap(q =>
+                [q.prompt, q.answer, q.account, q.table, q.gap].flat()) : [])].join(' ').toLowerCase();
         return words.every(word => text.includes(word));
-    }).sort((a, b) => key(a[by]).localeCompare(key(b[by])));
+    }).sort((a, b) => when(a).localeCompare(when(b)));
 }

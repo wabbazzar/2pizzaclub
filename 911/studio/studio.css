@@ -78,3 +78,20 @@ footer { padding:1rem 0 2rem; font-size:.72rem }
     #questions:not([hidden]) { animation:appear .35s ease-out }
     @keyframes appear { from { opacity:0; transform:translateY(6px) } }
 }
+
+/* A scene with facts lists them below the drawing controls, side by side when
+   there is room. */
+main > #questions { max-width:none; margin:0; padding:1.6rem 0 1.2rem; border-bottom:1px solid var(--ink) }
+main > #questions:not([hidden]) { display:grid; grid-template-columns:1fr 1fr; gap:0 3.5rem }
+main > #questions h2 { grid-column:1/-1; margin:0 0 .6rem; font:bold 1.6rem var(--serif); letter-spacing:-.02em }
+main > #questions .questions { margin:0; min-width:0 }
+/* Hold room for the longer text, so the title stays still beside the drawing. */
+#story.long { text-wrap:pretty }
+@media(min-width:781px) { #story.long { min-height:10em } }
+main > #questions .questions h3 { margin:.5rem 0 .6rem; font:700 .85rem/1.4 var(--mono); letter-spacing:.075em; text-transform:uppercase; color:var(--pencil) }
+@media(max-width:780px) {
+    main > #questions { padding:1.1rem 0 2rem; border:0 }
+    main > #questions:not([hidden]) { display:block }
+    main > #questions h2 { font-size:1.4rem }
+    main > #questions .questions + .questions { margin-top:1.6rem }
+}

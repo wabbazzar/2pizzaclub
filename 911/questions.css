@@ -20,3 +20,29 @@
 .questions .lead { margin:.9rem 0; border-left:2px solid #a5371b; padding-left:.85rem }
 .questions .lead strong { color:#963219; font:bold .79rem var(--mono); text-transform:uppercase; letter-spacing:.06em }
 #passages .questions { padding:1rem; background:var(--paper) }
+
+/* A row shows its answer. Opening it shows the account and its sources. */
+.questions summary > span { text-wrap:balance }
+.questions summary small { display:block; margin-bottom:.12rem; font:.86rem/1.35 'Trebuchet MS',Arial,sans-serif; color:#4b5470 }
+.questions .cited { display:flex; flex-wrap:wrap; gap:.4rem 1.3rem; margin:.7rem 0 1rem }
+.questions .cited a + a { margin:0 }
+.questions .gap { font-size:.92rem; color:#4b5470 }
+.questions table { width:100%; margin:.6rem 0 .8rem; border-collapse:collapse; font-size:.95rem; line-height:1.3 }
+.questions th, .questions td { padding:.42rem 0 .42rem .9rem; border-top:1px solid #18244426; text-align:right; vertical-align:baseline; font-weight:normal; white-space:nowrap }
+.questions th:first-child { padding-left:0; text-align:left; white-space:normal }
+.questions thead th { border-top:0; font:bold .8rem var(--mono); color:#963219 }
+.questions tbody td { font-weight:bold; font-variant-numeric:tabular-nums }
+
+/* A term shows its meaning on hover and focus, and opens as a note below. */
+.questions p:has(.term) { position:relative }
+.questions .term, .questions .back { margin:0; padding:0; border:0; background:none; font:inherit; color:inherit; cursor:pointer }
+.questions .term { position:static; text-decoration:underline dotted #a5371b 2px; text-underline-offset:.22em; cursor:help }
+.questions .term::after { content:attr(data-meaning); display:none; position:absolute; left:var(--x,0); bottom:var(--y,0); z-index:2; box-sizing:border-box; width:max-content; max-width:min(22rem,100%); padding:.5rem .7rem; white-space:normal;
+    background:#101e40; color:#fff8e7; font:.9rem/1.4 'Trebuchet MS',Arial,sans-serif; text-align:left; border-radius:3px; pointer-events:none }
+.questions .term:focus-visible::after { display:block }
+@media(hover:hover) { .questions .term:hover::after { display:block } }
+.questions .term[aria-expanded=true]::after { display:none }
+.questions .together { white-space:nowrap }
+.questions .term:hover, .questions .back:hover { color:#a5371b }
+.questions .note { padding:.5rem .7rem; background:#ffe58a; font-size:.95rem; scroll-margin:5rem; outline:none }
+.questions .back { color:#1b3fb5; font-weight:bold; white-space:nowrap }

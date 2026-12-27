@@ -47,11 +47,13 @@ const before = [
 ];
 // The words both versions share, by page, baseline and edges.
 const shared = [
-    {page:order, y:655.1, l:155.1, r:390.6, from:3950, date:'June 2001'},
-    {page:earlier, y:694.9, l:100, r:335.4, from:5200, date:'July 1997'}
+    {page:order, y:655.1, l:155.1, r:390.6, from:3950, date:'June 2001', note:['NMCC: Pentagon','command center']},
+    {page:earlier, y:694.9, l:100, r:335.4, from:5000, date:'July 1997', note:['exception on page 3']}
 ];
+// The exception, which page 1 states only in 2001.
+const exception = [{page:order, y:626.8, l:303, r:490.2}, {page:order, y:640.9, l:90.1, r:319.5}];
 const typed = [];
-for (const [page, lines, start, time] of [[order,header,1050,95],[order,rule,2850,170],[earlier,before,4450,180]]) {
+for (const [page, lines, start, time] of [[order,header,1050,95],[order,rule,2850,170],[earlier,before,4450,130]]) {
     lines.forEach(([y,l,r,text,size=12], i) =>
         typed.push({page, y, l, r, text, size, from:start+i*time+time*.12, to:start+(i+1)*time}));
 }
@@ -347,7 +349,7 @@ const camera = [
     // matches the size and place of the photograph.
     [0, 0, 1.35, order.x+337, order.y+195],
     [1950, 2750, 1.7, order.x+300, order.y+540],
-    [3500, 4300, 1.7, order.x+300, order.y+764],
+    [3500, 4300, 1.53, order.x+319.5, order.y+764],
     [6150, 6700, .4, -1380, -350],
     [6700, 7350, .176, 50, -1170],
     [12500, 13350, .804, 370, 310.8]
@@ -361,9 +363,17 @@ export default {
     end:19000,
     beats:[
         [0, 'The order', 'June 1, 2001. The Pentagon reissues its hijacking order. Requests for help go to the defense secretary, as in 1997.', 6100],
-        [6300, 'The study', 'A risk study for Silverstein Properties, the future leaseholder, lists an aircraft striking a tower. Its words are in red.', 9400],
-        [9450, 'Insurance', 'The lease requires insurance. The lenders ask for $2.3 billion, then $3.2 billion, then $3.55 billion.', 12300],
-        [12500, 'The keys', 'July 24, 2001. Larry Silverstein holds the ceremonial keys. By September 11, one insurer has issued its final policy.', 19000]
+        [6300, 'The study', 'An undated risk study for Silverstein Properties, the future leaseholder, describes an aircraft striking a tower.', 9400],
+        [9450, 'Insurance', 'The lease requires insurance. The American Lawyer reported that the lenders raised the amount twice before the closing.', 12300],
+        [12500, 'The keys', 'July 24, 2001. The 99-year lease closes. Larry Silverstein holds the ceremonial keys to the World Trade Center.', 19000]
+    ],
+    // Shown at the end, above the records behind the drawing.
+    summary:'In June 2001 the Pentagon kept its 1997 rule: requests for help in a hijacking go to the defense secretary, except for immediate responses. The World Trade Center was leased in July, insured for about $3.5\u00a0billion per occurrence.',
+    // The event behind each beat.
+    records:['hijacking-order','risk-assessment','insurance-requirement','tower-leases'],
+    groups:[
+        ['The hijacking order', ['hijacking-order']],
+        ['The World Trade Center lease', ['risk-assessment','insurance-requirement','insurance-coverage','tower-leases']]
     ],
     photo:{
         src:'silverstein-keys-2001.jpg',
@@ -427,9 +437,9 @@ export default {
                     ctx.fillText(text, 0, 0);
                     ctx.restore();
                 };
-                const reached = (r-l)*u, same = shared.find(s => s.page===page && s.y===y);
+                const reached = (r-l)*u, same = [...shared,...exception].find(s => s.page===page && s.y===y);
                 write(0, reached, y>600 ? .55 : 1);
-                // The shared words are darker than the lines around them.
+                // The shared words and the exception are darker than the rest.
                 if (same && reached > same.l-l) write(same.l-l, Math.min(reached, same.r-l), 1);
             }
         }
@@ -456,12 +466,14 @@ export default {
             const dated = ease(t, 1750, 1980);
             ctx.globalAlpha = 1;
             if (dated) underline(order, 460, 536, 221, dated);
-            for (const {page, y, l, r, from, date} of shared) {
+            for (const {page, y, l, r, from, date, note} of shared) {
                 const u = ease(t, from, from+420);
                 if (!u) continue;
                 ctx.globalAlpha = near;
                 underline(page, l, r, y, u);
-                label(date, page.x+l+16, page.y+y+(page===order ? 53 : 24), u*near, 32);
+                const below = y+(page===order ? 53 : 24);
+                label(date, page.x+l+16, page.y+below, u*near, 32);
+                note.forEach((s,i) => label(s, page.x+l+16, page.y+below+19+i*18, ease(t, from+150, from+450)*near, 26));
             }
         }
         // The study's own words.
@@ -470,10 +482,23 @@ export default {
             const strike = ease(t,8100,8450)*said, fall = ease(t,8750,9100)*said;
             if (strike) ['“possible, but', 'highly unlikely”'].forEach((s,i) => label(s, -1760, -1330+i*170, strike));
             if (fall) ['“the spilled fuel', 'would fall to the', 'Plaza level”'].forEach((s,i) => label(s, -1760, -360+i*160, fall, 26));
+            // A heading for the three figures, which climb up to it.
+            const asked = ease(t,9550,9950)*said;
+            if (asked) ['for the whole complex,', 'the lenders ask for'].forEach((s,i) => label(s, north.r+165, roof-365+i*160, asked, 26));
             for (const {billion, to, text} of amounts) {
                 const u = ease(t,to-120,to+160)*said;
                 if (u) label(text, north.r+165, height(billion)+50, u, 32);
             }
+        }
+        // Name him in the drawing. The name clears before the picture's caption shows.
+        const named = ease(t,16500,16900)*(1-reveal*8);
+        if (named>0) {
+            const a = place({x:452, y:524}), b = place({x:461, y:458});
+            label('Larry Silverstein', 352, 552, named, 28);
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.quadraticCurveTo(a.x-3, b.y+14, b.x, b.y);
+            ctx.stroke();
         }
         // Without the picture, circle the keys in the drawing itself.
         const ring = reveal ? 0 : ease(t,17200,18200);

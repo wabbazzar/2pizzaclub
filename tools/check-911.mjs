@@ -27,6 +27,8 @@ for (const e of events) {
         assert.doesNotMatch(e[field], /\breel\b|the (post|video)\b|@\w|\[\[/i);
     }
     checkDate(e.date, true);
+    // “Before” needs a full day to come before.
+    if (e.before) assert.equal(e.date.length, 10, e.id);
     if (e.published !== null) checkDate(e.published);
     const file = e.record + '.json';
     const r = records[file];
@@ -37,8 +39,22 @@ for (const e of events) {
     assert.deepEqual(s, read('sources/evidence/' + file).sources[e.source], e.id);
     assert.match(s.url, /^https?:\/\//);
     assert.equal(s.url, e.url, 'Check source order or URL for ' + e.id);
+    // Items with answers are statements. An event uses them for all or none.
+    const facts = e.questions?.some(q => q.answer);
     for (const q of e.questions || []) {
-        for (const field of ['prompt','account','credit','gap']) assert(q[field].trim(), e.id);
+        for (const field of ['prompt','account','credit', facts ? 'answer' : 'gap'])
+            assert(q[field]?.trim(), e.id);
+        if (facts) {
+            const said = [q.prompt, q.answer, q.account, q.gap || [], q.table || [], Object.values(q.terms || {})];
+            assert.doesNotMatch(said.flat().join(' '), /\?/, 'State what the records show: ' + e.id);
+        }
+        let from = 0;
+        for (const [term, meaning] of Object.entries(q.terms || {})) {
+            from = q.account.indexOf(term, from);
+            assert(from >= 0 && meaning.trim(), 'Explain a term from the account, in order: ' + term);
+            from += term.length;
+        }
+        if (q.table) assert.equal(new Set(q.table.map(row => row.split(' | ').length)).size, 1, e.id);
         for (const cited of [q, ...(q.also || [])]) {
             const extra = r.sources[cited.source];
             assert(cited.credit.trim(), e.id);
@@ -67,6 +83,7 @@ assert.equal(selectEvents(zim, {until:'2001-10-30'}).length, 0);
 assert.equal(selectEvents(zim, {until:'2001-10-31'}).length, 2);
 assert(!selectEvents(events, {until:'2026-01-01'}).some(e => !e.published));
 assert.equal(selectEvents(events, {order:'source'}).at(-1).published, null);
+assert.deepEqual(selectEvents([{id:'on', date:'2001-07-24'}, {id:'before', date:'2001-07-24', before:true}, {id:'in', date:'2001-07'}], {}).map(e => e.id), ['before','on','in']);
 const day = selectEvents(events, {period:'day'});
 assert.equal(day[0].id, 'flight-11-departure');
 assert(day.findIndex(e => e.id === 'building-7-collapse') > 0);
@@ -79,6 +96,16 @@ for (const [id, {href, length}] of Object.entries(sketches)) {
         // Each event opens one sketch, so its link always leads to the same place.
         assert(!drawn.has(event), 'Already drawn: ' + event);
         drawn.add(event);
+    }
+    if (scene.records) {
+        assert.equal(scene.records.length, scene.beats.length, 'Name a record for each beat: ' + id);
+        assert(scene.records.every(name => covered(id).includes(name)), id);
+    }
+    if (scene.groups) {
+        const listed = scene.groups.flatMap(([, names]) => names);
+        assert.deepEqual([...listed].sort(), [...covered(id)].sort(), 'List each covered event once: ' + id);
+        assert(listed.every(name => events.find(e => e.id === name).questions[0].answer), id);
+        assert.doesNotMatch(scene.summary, /\?|\breel\b|the (post|video)\b|@\w/i);
     }
     assert(href.startsWith('studio/'));
     assert.equal(length, '0:' + scene.end/1000);
