@@ -1,7 +1,27 @@
 # September 11 · The storyboard
 
-**Draft for review · 34 scenes**\
+**Draft for review**\
 One continuous line draws a scene. When the pen stops, a photograph appears and stays available to inspect. Each row pairs the line’s final detail with something to look for in the photograph. The event titles open the corresponding timeline records.
+
+## The cut
+
+Approved on December 29, 2026. The rows below keep their numbers and their notes.
+
+**Drawn:** 01, 02, 16, 25, and 06, 17 and 18 together. The Bowman speech was added.
+
+**Still to draw, nine scenes:**
+
+1. The morning · 10 to 15
+2. Options trading · 08, 09, 30
+3. The luggage and the passport · 22, 23
+4. The BBC report and Barry Jennings · 21, 24
+5. Zim · 04, 07
+6. The art-student report · 05
+7. The wars · 27, 31, 34
+8. The Verizon order · 33
+9. The president at the school · new, notes in `tools/911-scenes.md`
+
+**Timeline only:** 03, 19, 20, 26, 28, 29, 32.
 
 ## 02 · Inside the studio
 

@@ -10,7 +10,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 | 25 | `odigo-haaretz` | Awaiting review. Drawn ahead of 03 by request. | Research copy of the Odigo program. Original page, author and date unconfirmed. |
 | New | `bowman-speech`, with `new-pearl-harbor-report` and `zogby-survey` | Awaiting review. Drawn ahead of 03 by request. | Research copy of a film frame. Camera operator unconfirmed. |
 | New, with 06, 17 and 18 | `hijacking-order`, with `risk-assessment`, `insurance-requirement`, `insurance-coverage` and `tower-leases` | Awaiting review. Drawn ahead of 03 by request. | Research copy of the key ceremony, July 24, 2001. Photographer and reuse status unknown. |
-| 03–34 | All others, in storyboard order. 03 is next. | Not started | See the storyboard and the leads below |
+| Next | The eight scenes in “The cut” in `tools/911-storyboard.md`, and the classroom | Not started | See the storyboard and the leads below |
 
 ## 01 · `clean-break`
 
@@ -66,6 +66,21 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 - **Source gaps.** The 1990 and 1992 documents the 1997 order replaced, the record of the air defense command’s call to the Pentagon that morning, the risk study, the lease, any document from the lenders, the packet sent to insurers and their binders.
 - **Before this goes public.** The photograph shows only in the private preview. Elsewhere the scene ends on the drawing, which names Larry Silverstein in red. The drawing is traced from the photograph, so its credit has to appear there too.
 
+## New · The classroom, Emma E. Booker Elementary
+
+Requested on December 29, 2026: the president at the school, with pictures and the words the class reads. No event, record or drawing yet.
+
+- **Look and listen.** `storyboard/school.html` in the private preview has the tape, a transcript to tap through and the photographs. The full tape, transcripts and photographs are in `~/.local/share/2pizzaclub/sources-911/school/`.
+- **Tape.** White House Television tape 598, 12:57, George W. Bush Presidential Library, `dIc3xqjFvUo` on YouTube, National Archives 6171388. The library says it’s in the public domain. Times below are tape times.
+- **Words.** The class reads kite, kit, steal, playing and must, from 5:14 to 5:55, and the teacher repeats each one. A close view of the page shows the same words. One letter in “steal” is too blurry to read. The story they open next has “I will steal that car.”
+- **“Hit” and “plane.”** Many people hear these in the recording. Three speech models heard “kit” or a near match and none wrote “hit.” The smallest wrote “plain” for the last “playing.” Given “hit” or “kit” for the class’s voices alone, it leaned to “hit.” Show the page and play the sound.
+- **Whisper.** Andrew Card leans in at 6:02, about seven seconds after the last word. The president is on his feet by 11:08. The 9/11 Commission puts the whisper at 9:05 and says he stayed another five to seven minutes.
+- **Photograph to reveal.** Eric Draper’s picture of raised hands, National Archives 5997222. The readers are open, so it follows the whisper. The wall clock reads about 9:13. Draw toward that clock.
+- **Second photograph.** The holding room, National Archives 5997214. The towers are on the television and the wall clock reads about 9:25.
+- **His account.** On December 4, 2001 and January 5, 2002 the president said he’d seen the first plane hit on a television before he went in. The Commission says Karl Rove told him. In March 2004 the Wall Street Journal reported that the television wasn’t plugged in, according to the principal, and that a spokesman called his memory “just mistaken.” Both quotations come from an ArtsJournal column. Find the original before using them.
+- **Source gaps.** The Journal article, the date film of the first impact was first broadcast, the teacher’s presentation book for lesson 60 and the school district’s original camera tape, which has the close view of the page.
+- **Children.** They were minors and are private people. Use views from behind and leave out the first names the teacher calls.
+
 ## New photo leads from the local search
 
 These are frames from reposts. Dates and credits are unknown unless stated.
@@ -74,7 +89,7 @@ These are frames from reposts. Dates and credits are unknown unless stated.
 - **21 · `jennings-evacuation`** — No picture yet. The Internet Archive item `BarryJennings` holds two interview recordings, `1034.Barry_jennings1.mp3` (9:57) and `BarryJenningsUncut.mp3` (20:44). Neither has been checked against an original.
 - **23 · `passport-recovery`** — `DYHf6vexwiv/frames/f036.png` at 1:10. A CNN banner about the passport. Shows the coverage. The storyboard asks for Detective Chin or the recovery area.
 - **09 · `options-review`** — `DYHf6vexwiv/frames/f067.png` at 2:12. C-SPAN coverage of the Commission report’s release. Speaker unidentified.
-- **Nothing usable found** for scenes 03–08, 10, 11, 13, 17, 26, 28 and 30–34.
+- **Nothing usable found** for scenes 04, 05, 07, 08, 10, 11, 13, 30, 31, 33 and 34.
 
 ## Adding a scene
 
