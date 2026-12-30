@@ -13,8 +13,10 @@
         {
             "label": "Foreign Intelligence Surveillance Court — Secondary Order, In re Application of the FBI (No. BR 13-80), signed Judge Roger Vinson, April 25, 2013 (declassified).",
             "type": "court",
-            "url": "https://www.aclu.org/documents/verizon-215-secondary-order",
-            "quote": "all call detail records or \"telephony metadata\" created by Verizon for communications (i) between the United States and abroad; or (ii) wholly within the United States, including local telephone calls."
+            "url": "https://epic.org/wp-content/uploads/privacy/nsa/Section-215-Order-to-Verizon.pdf",
+            "quote": "all call detail records or \"telephony metadata\" created by Verizon for communications (i) between the United States and abroad; or (ii) wholly within the United States, including local telephone calls.",
+            "clip": "clips/2013-verizon-215-order-001-00.png",
+            "clip_status": "ok-exact"
         },
         {
             "label": "The Guardian — \"NSA collecting phone records of millions of Verizon customers daily\" (June 6, 2013).",
@@ -23,5 +25,5 @@
         }
     ],
     "status": "verified",
-    "notes": "Group A. The order itself is the primary artifact — a signed FISC order, marked for declassification in 2038, released by the leak in 2013. The §215 bulk-telephony program it authorized was later ruled unlawful by the Second Circuit (see 2015-aclu-v-clapper-001) and curtailed by the USA Freedom Act in June 2015."
+    "notes": "Group A. The order itself is the primary artifact — a signed FISC order, marked for declassification in 2038, released by the leak in 2013. The §215 bulk-telephony program it authorized was later ruled unlawful by the Second Circuit (see 2015-aclu-v-clapper-001) and curtailed by the USA Freedom Act in June 2015. The ACLU page linked here before is gone, so the link goes to the Electronic Privacy Information Center’s copy of the order (December 30, 2026)."
 }

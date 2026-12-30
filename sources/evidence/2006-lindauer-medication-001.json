@@ -8,7 +8,7 @@
         "prosecution",
         "intelligence"
     ],
-    "claim": "Susan Lindauer, a U.S. citizen, was held roughly seven months at the federal medical center at Carswell in Fort Worth across 2005–2006 for a competency evaluation under 18 U.S.C. § 4241 — the statute governing fitness to stand trial, not a provision of the USA PATRIOT Act. At May 2006 hearings, Assistant U.S. Attorney Edward O'Callaghan asked Judge Michael B. Mukasey to order Lindauer forcibly medicated with antipsychotics to render her competent for trial. Under the standard the Supreme Court set in Sell v. United States (2003) — which permits involuntary medication to restore trial competency only in limited circumstances — Mukasey refused the request and Lindauer was released on bond; a second judge reaffirmed her unfitness in 2008. The mechanism of her confinement was competency-commitment law and a contested forced-medication motion, not a Patriot Act detention.",
+    "claim": "Susan Lindauer, a U.S. citizen, was held for about 11 months from October 2005 to September 2006, seven at the federal medical center at Carswell in Fort Worth and four in a New York jail, over a competency evaluation under 18 U.S.C. § 4241 — the statute governing fitness to stand trial, not a provision of the USA PATRIOT Act. At May 2006 hearings, Assistant U.S. Attorney Edward O'Callaghan asked Judge Michael B. Mukasey to order Lindauer forcibly medicated with antipsychotics to render her competent for trial. Under the standard the Supreme Court set in Sell v. United States (2003) — which permits involuntary medication to restore trial competency only in limited circumstances — Mukasey refused the request and Lindauer was released on bond; a second judge reaffirmed her unfitness in 2008. The mechanism of her confinement was competency-commitment law and a contested forced-medication motion, not a Patriot Act detention.",
     "sources": [
         {
             "label": "Scoop — “Did Justice Order Forced Psych Medication?” (Sept. 2008)",
@@ -27,8 +27,14 @@
             "label": "U.S. Dept. of Justice, Office of the Solicitor General — Sell v. United States, Brief (Merits)",
             "type": "primary",
             "url": "https://www.justice.gov/osg/brief/sell-v-united-states-brief-merits"
+        },
+        {
+            "label": "United States v. Lindauer, defense motion (October 1, 2008), pages 3–4 — how long she was held.",
+            "type": "court",
+            "url": "https://web.archive.org/web/20110515035518/http://electionfraudnews.com/News/sl/Motion_Reconsideration.pdf",
+            "quote": "Lindauer was held at Carswell for seven months, before getting transferred to the Metropolitan Correctional Center (M.C.C.) in New York for four (4) months."
         }
     ],
     "status": "verified",
-    "notes": "Distinct from 2004-lindauer-001 (the indictment + disposition): this record isolates the legal MECHANISM of her detention, to weigh the reel's chyron claim ('first U.S. citizen charged under the Patriot Act to silence what she knew about 9/11') against the actual statutory basis. She was a citizen, so the PATRIOT Act §412 alien-detention provisions never applied; her confinement ran under competency-commitment law (§4241) and the forced-medication question was governed by Sell v. United States, 539 U.S. 166 (2003). Verifiable court substrate only — does not adopt her foreknowledge account or the 'silenced to bury 9/11 knowledge' framing. Surfaced via reel DZW9oUaAfpH; binds to the y2001-aftermath silenced-whistleblower cluster (Edmonds, Kiriakou, Lindauer) on shared themes."
+    "notes": "Distinct from 2004-lindauer-001 (the indictment + disposition): this record isolates the legal MECHANISM of her detention, to weigh the reel's chyron claim ('first U.S. citizen charged under the Patriot Act to silence what she knew about 9/11') against the actual statutory basis. She was a citizen, so the PATRIOT Act §412 alien-detention provisions never applied; her confinement ran under competency-commitment law (§4241) and the forced-medication question was governed by Sell v. United States, 539 U.S. 166 (2003). Verifiable court substrate only — does not adopt her foreknowledge account or the 'silenced to bury 9/11 knowledge' framing. Surfaced via reel DZW9oUaAfpH; binds to the y2001-aftermath silenced-whistleblower cluster (Edmonds, Kiriakou, Lindauer) on shared themes. Corrected 2026-12-30: the four months in the New York jail were missing."
 }

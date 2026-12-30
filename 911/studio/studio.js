@@ -34,7 +34,7 @@ for (const a of document.querySelectorAll('.record')) a.href = record;
 
 let active = -1, elapsed = 0, last = 0, frame, photoReady = false;
 // Keep playback usable while loading the shared event record.
-fetch('../events.json?v=12').then(response => response.json()).then(events => {
+fetch('../events.json?v=13').then(response => response.json()).then(events => {
     const panel = (names, heading) => questionsFor(
         {questions:names.flatMap(name => events.find(e => e.id === name).questions)}, {includeLeads:true, heading});
     if (scene.groups) {

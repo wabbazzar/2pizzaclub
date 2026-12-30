@@ -24,7 +24,7 @@
         {
             "label": "AE911Truth — “118 Witnesses to Explosions in the FDNY Oral Histories” (Graeme MacQueen analysis)",
             "type": "secondary",
-            "url": "https://www.ae911truth.org/evidence/technical-articles/articles-by-ae911truth/128-118-witnesses-to-explosions-in-the-fdny-oral-histories"
+            "url": "https://web.archive.org/web/20210126062752/https://www.ae911truth.org/evidence/technical-articles/articles-by-ae911truth/128-118-witnesses-to-explosions-in-the-fdny-oral-histories"
         },
         {
             "label": "Press Democrat — “Under court order, FDNY gives up hundreds of 9/11 oral histories” (Aug 13, 2005)",
@@ -39,7 +39,7 @@
         {
             "label": "Graeme MacQueen, “118 Witnesses,” Journal of 9/11 Studies 2 (August 2006), page 53 — the count.",
             "type": "secondary",
-            "url": "http://www.journalof911studies.com/articles/Article_5_118Witnesses_WorldTradeCenter.pdf#page=9",
+            "url": "https://www.journalof911studies.com/articles/Article_5_118Witnesses_WorldTradeCenter.pdf#page=9",
             "quote": "We have 118 witnesses out of a pool of 503."
         },
         {
@@ -72,6 +72,14 @@
             "url": "https://www.9-11commission.gov/report/911Report_Ch9.htm",
             "quote": "many surmised that a bomb had exploded",
             "clip": "clips/2005-fdny-oral-histories-001-10.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 550, note 163 — what the staff read.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Notes.htm",
+            "quote": "our review of 500 internal FDNY interview transcripts.",
+            "clip": "clips/2005-fdny-oral-histories-001-11.png",
             "clip_status": "ok-exact"
         }
     ],
