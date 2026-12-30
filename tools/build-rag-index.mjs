@@ -125,16 +125,13 @@ async function main() {
     }
 
     console.log(`[rag] embedding ${units.length} sentences …`);
+    // One sentence at a time. In a batch the quantized model's output for a
+    // sentence shifts with its neighbours, so an edit to one record used to move
+    // the scores of unrelated ones. The browser embeds each query alone too.
     const vectors = [];
-    const BATCH = 64;
-    for (let i = 0; i < inputs.length; i += BATCH) {
-        const batch = inputs.slice(i, i + BATCH);
-        const out = await extractor(batch, { pooling: 'mean', normalize: true });
-        // out is a Tensor [n, DIMS]; slice per row
-        const data = out.data;
-        const n = batch.length;
-        for (let r = 0; r < n; r++) vectors.push(data.slice(r * DIMS, (r + 1) * DIMS));
-        process.stdout.write(`\r[rag]   ${Math.min(i + BATCH, inputs.length)}/${inputs.length}`);
+    for (const input of inputs) {
+        vectors.push((await extractor(input, { pooling: 'mean', normalize: true })).data.slice(0, DIMS));
+        if (vectors.length % 256 === 0) process.stdout.write(`\r[rag]   ${vectors.length}/${inputs.length}`);
     }
     process.stdout.write('\n');
 
