@@ -2,6 +2,8 @@
 
 Working log for the playable sketches. Keyed by event ID in `911/events.json`. Scene numbers follow `tools/911-storyboard.md`. Shared pieces stay loose until the individual drawings are agreed.
 
+**Public since December 29, 2026**, at the owner’s request, on `2pizzaclub.com/911/`. The timeline, the six scenes and the three captures behind them are public. Four pictures stay in the private preview because their credit or reuse terms are unconfirmed: the studio on the 91st floor, the Odigo program, the Bowman film frame and the key ceremony. Those scenes end on the drawing. A picture that is free to reuse goes in `911/studio/pictures/`, and its scene sets `photo.open`. A drawing traced from any other picture needs a `photo.credit`, which shows wherever the picture can’t. The question box works only in the private preview.
+
 | Scene | Event ID | Drawing | Photograph |
 |---|---|---|---|
 | 01 | `clean-break` | Awaiting review | Missing. See below. |
@@ -22,8 +24,8 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 
 ## 16 · `building-7-collapse`
 
-- **Lead.** `DdKUxQDA2lr`, captured December 25, 2026. The video is saved locally only. Run `node tools/publish-media.mjs DdKUxQDA2lr` before this capture goes public.
-- **Picture.** Slide 61 of 250, LC-DIG-ppmsca-02121-0061, Library of Congress, Prints & Photographs Division. The library received the set from the New York District Attorney’s office and lists it as public domain; privacy and publicity rights may apply. The preview copy is the full frame at 2400 pixels, `storyboard/building-7-loc-61.jpg`. The time of day isn’t recorded. The red bracket is ours.
+- **Lead.** `DdKUxQDA2lr`, captured December 25, 2026. Its video is on the `media` release.
+- **Picture.** Slide 61 of 250, LC-DIG-ppmsca-02121-0061, Library of Congress, Prints & Photographs Division. The library received the set from the New York District Attorney’s office and lists it as public domain; privacy and publicity rights may apply. The full frame ships at 2400 pixels as `911/studio/pictures/building-7-loc-61.jpg`. The time of day isn’t recorded. The red bracket is ours.
 - **Fall.** The roof follows the curve the National Institute of Standards and Technology (NIST) fitted to its video measurements in NCSTAR 1A, in real time. One scale, 1.333 units to the foot, is set at the near corner of the roof. The drawing starts with the roofline. The east penthouse sank 6.9 seconds earlier and can’t be seen from this side.
 - **Floor plans.** All 82 columns, plotted from the NIST framing plan. Both models are sped up equally, about three times: one second of the model takes three tenths of a second. The federal one spaces the core columns evenly from 4.8 to 7.4 seconds after column 79; the report gives the range and the east-to-west order.
 - **Separate from the towers.** The 2.25 seconds belongs to Building 7 only.
@@ -32,7 +34,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 
 ## 25 · `odigo-haaretz`
 
-- **Lead.** `DhGRb4Wyg0N`, captured December 25, 2026. It is another edit of the conversation in `Dg8Ap8OQc66`. The reported facts were already in `2001-odigo-001`. The new material is the footage of the Odigo program at 0:07–0:14. The video is saved locally only. Run `node tools/publish-media.mjs DhGRb4Wyg0N` before this capture goes public.
+- **Lead.** `DhGRb4Wyg0N`, captured December 25, 2026. It is another edit of the conversation in `Dg8Ap8OQc66`. The reported facts were already in `2001-odigo-001`. The new material is the footage of the Odigo program at 0:07–0:14. Its video is on the `media` release.
 - **Picture.** The still at 13.1 seconds, kept in the private preview as `storyboard/scene-25.png`. It shows Odigo’s People Finder and a message window with an empty text field, under the heading “Odigo skins”. Find the original page to date it. The interface may differ from the version in use in September 2001. A photograph of the team or the Herzliya office is still wanted.
 - **Clock.** The hands sit near 1:45, which is two hours before 8:46 Eastern in Israeli time that day. The accounts say about two hours and give no clock time.
 - **Drawn as context.** The office, the servers and the overhead lines are generic. The building is the FBI’s headquarters in Washington. The archive doesn’t say which FBI office received the address.
@@ -41,7 +43,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 
 ## New · `bowman-speech`
 
-- **Lead.** `Dg3AV7Xv_gv`, captured December 26, 2026. The video is saved locally only. Run `node tools/publish-media.mjs Dg3AV7Xv_gv` before this capture goes public.
+- **Lead.** `Dg3AV7Xv_gv`, captured December 26, 2026. Its video is on the `media` release.
 - **One scene, three events.** The line goes from the 2004 speech to the sentence it quotes, then to the 2006 survey and back to the hall. The other two events list their questions here and link to this scene from the timeline.
 - **Speech.** The 28-minute recording is `SMqqdL6tbTM` on YouTube, uploaded in 2013. It ends on a card that reads “part 1 of 2”. Part 2 is wanted. The documentary shortens the passage. The record has both versions and their times.
 - **Picture.** One frame at about 9:07 of Massimo Mazzucco’s documentary, from his own upload `CprEo_wozhM`, taken before the film’s caption fades in. It is the whole picture without the black bars, kept in the private preview as `storyboard/bowman-toronto-2004.jpg`. Find who filmed the inquiry in Convocation Hall, then ask for a still. The red ring is ours.
@@ -64,7 +66,7 @@ Working log for the playable sketches. Keyed by event ID in `911/events.json`. S
 - **Verdicts.** The 2006 opinion affirmed both juries. The first decided which insurers were bound to the broker’s form. The court had already held that the form made the attacks one occurrence.
 - **Picture.** `amny.com`, September 2021, credited “Courtesy of Silverstein Properties”. The preview copy is the full frame at 1776 pixels, `storyboard/silverstein-keys-2001.jpg`. The published caption gives the date and says the keys are to the World Trade Center. The file name says “7WTC”. The embedded description names Roger, Lisa, Klara and Larry Silverstein and Lenny Boxer. The scene names only Larry Silverstein. Find the photographer and the reuse terms. The red ring is ours.
 - **Source gaps.** The 1990 and 1992 documents the 1997 order replaced, the record of the air defense command’s call to the Pentagon that morning, the risk study, the lease, any document from the lenders, the packet sent to insurers and their binders.
-- **Before this goes public.** The photograph shows only in the private preview. Elsewhere the scene ends on the drawing, which names Larry Silverstein in red. The drawing is traced from the photograph, so its credit has to appear there too.
+- **Public version.** The photograph shows only in the private preview. Elsewhere the scene ends on the drawing, which names Larry Silverstein in red, with the photograph’s credit under “Read the record.”
 
 ## New · The classroom, Emma E. Booker Elementary
 

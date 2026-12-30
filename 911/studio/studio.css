@@ -10,7 +10,7 @@ header { padding:1.2rem 0; border-bottom:2px solid var(--ink); font-weight:bold;
 .brand { font:bold 1.5rem var(--serif); gap:.6rem; text-decoration:none }
 article { display:grid; grid-template-columns:36% 64%; align-items:center; min-height:clamp(420px,67svh,850px) }
 .copy { position:relative; padding:2rem 0; z-index:1 }
-.date,.place,footer,output,figcaption { font:700 .85rem/1.4 var(--mono); letter-spacing:.075em }
+.date,.place,footer,output,figcaption,.credit { font:700 .85rem/1.4 var(--mono); letter-spacing:.075em }
 .date,.place,footer { text-transform:uppercase }
 .date { color:var(--pencil); display:flex; align-items:center; gap:.65rem; font-size:1rem }
 .date::before { content:''; width:2.7rem; height:2px; background:currentColor }
@@ -19,6 +19,7 @@ h1 em { color:var(--pencil); font-weight:normal }
 .place { font-size:clamp(.68rem,1vw,.83rem) }
 #story { max-width:31ch; min-height:6em; font:clamp(1.1rem,1.62vw,1.48rem)/1.42 var(--serif); margin:1.6rem 0 .7rem }
 .citation { font-weight:bold; font-size:.95rem }
+.credit { max-width:48ch; margin:.9rem 0 0; font-size:.72rem; letter-spacing:0 }
 .paper { position:relative; aspect-ratio:740/560; width:100%; align-self:center }
 canvas { display:block; width:100%; height:100%; touch-action:pan-y; cursor:ew-resize }
 figure { position:absolute; background:#fffef8; margin:0; width:70%; left:15%; top:3%; padding:1.8%; box-shadow:0 9px 24px #51320330,0 1px 3px #51320330; transform-origin:60% 70% }
@@ -51,13 +52,14 @@ footer { padding:1rem 0 2rem; font-size:.72rem }
     header span,footer { display:none }
     article { display:flex; flex-direction:column; min-height:0; padding:1.15rem 0 }
     .copy { display:contents }
-    h1,.date,.place,#story,.citation { align-self:stretch }
+    h1,.date,.place,#story,.citation,.credit { align-self:stretch }
     .date { font-size:.78rem }
     h1 { font-size:clamp(2.15rem,8.8vw,3.6rem); margin:.5rem 0 }
     h1 br { display:none }
     .paper { max-width:32rem; margin:1rem 0 .75rem }
     #story { order:2; font-size:1.1rem; min-height:4.3em; margin:.55rem 0; max-width:none }
     .citation { order:3; font-size:.87rem }
+    .credit { order:3; margin:.5rem 0 0; font-size:.68rem }
     .transport { gap:.85rem }
     #play { width:44px; height:44px }
     #chapters { margin:0 }

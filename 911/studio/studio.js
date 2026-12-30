@@ -5,7 +5,7 @@ import { sketches, covered } from './scenes.js?v=7';
 // Scenes are keyed by event ID. The balcony stays at the plain address.
 const asked = new URLSearchParams(location.search).get('scene');
 const id = Object.hasOwn(sketches, asked) ? asked : 'north-tower-studio';
-const {default:scene} = await import('./scenes/' + id + '.js?v=7');
+const {default:scene} = await import('./scenes/' + id + '.js?v=8');
 const {beats, end} = scene;
 const record = '../#' + id;
 
@@ -20,6 +20,9 @@ const mark = document.querySelector('.mark path');
 const clock = document.querySelector('output');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const privatePreview = location.hostname.endsWith('.ts.net') || ['localhost','127.0.0.1'].includes(location.hostname);
+// A picture that is free to reuse ships with the site. The rest stay in the
+// private preview, and a drawing traced from one carries its credit in words.
+const pictures = scene.photo && (scene.photo.open ? 'pictures/' : privatePreview && '../../storyboard/');
 document.title = document.title.replace(/^/, scene.title.replace(/<[^>]*>/g,'') + ' · ');
 document.querySelector('h1').innerHTML = scene.title;
 document.querySelector('.date').textContent = scene.date;
@@ -62,7 +65,7 @@ const controls = beats.map(([,name], i) => {
     document.querySelector('#chapters').append(b);
     return b;
 });
-if (privatePreview && scene.photo) {
+if (pictures) {
     const img = photo.querySelector('img');
     img.alt = scene.photo.alt;
     photo.querySelector('figcaption').innerHTML = scene.photo.caption;
@@ -84,7 +87,11 @@ if (privatePreview && scene.photo) {
         mark.ownerSVGElement.setAttribute('viewBox', view);
         Object.assign(mark.ownerSVGElement.style, position);
     }
-    img.src = document.querySelector('#frame').href = '../../storyboard/' + scene.photo.src;
+    img.src = document.querySelector('#frame').href = pictures + scene.photo.src;
+} else if (scene.photo?.credit) {
+    const credit = document.querySelector('.credit');
+    credit.textContent = scene.photo.credit;
+    credit.hidden = false;
 }
 function render(t) {
     elapsed = Math.min(end,Math.max(0,t));

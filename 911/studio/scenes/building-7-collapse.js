@@ -253,6 +253,8 @@ export default {
     ],
     photo:{
         src:'building-7-loc-61.jpg',
+        // Public domain, so it ships with the site.
+        open:true,
         alt:'A dark office tower with a satellite dish on its roof, seen from the north on September 11, 2001. White smoke rises behind it. A brick building crosses the foreground and the top of the Verizon Building stands to the right.',
         caption:'September 11, 2001 · Library of Congress<br>The bracket marks the drop at free fall',
         // The drawing was traced from this picture and lies under it.

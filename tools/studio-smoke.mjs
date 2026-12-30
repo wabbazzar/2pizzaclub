@@ -98,7 +98,7 @@ async function check(browser, id, width) {
         assert.equal(await word.evaluate(node => getComputedStyle(node,'::after').display), 'block');
         await checkFit();
     }
-    if (preview && scene.photo) {
+    if (scene.photo?.open || preview && scene.photo) {
         await page.locator('figure img').waitFor();
         assert(await page.locator('figure img').evaluate(img => img.naturalWidth>0));
     } else assert(await page.locator('figure').isHidden());
@@ -125,6 +125,30 @@ async function check(browser, id, width) {
     }
     assert.deepEqual(errors,[]);
     console.log(id,width,'drawing, chapters, drag, replay, questions, reduced motion and evidence link passed');
+    await page.close();
+}
+
+// What a visitor gets at a public address, where only free pictures ship.
+async function open(browser, id, width) {
+    const {default:scene} = await import('../911/studio/scenes/' + id + '.js');
+    const page = await browser.newPage({viewport:{width, height:width===390 ? 844 : 900}, serviceWorkers:'block'});
+    page.setDefaultTimeout(8000);
+    const errors = [];
+    page.on('pageerror', e => errors.push(e.message));
+    page.on('response', r => r.status()<400 || errors.push(r.status() + ' ' + r.url()));
+    await page.goto(new URL(sketches[id].href+'#questions', 'http://public.test:' + base.port + '/911/').href);
+    await page.locator('#questions').waitFor();
+    if (scene.photo?.open) {
+        await page.locator('figure img').waitFor();
+        assert(await page.locator('figure img').evaluate(img => img.naturalWidth>0));
+    } else assert(await page.locator('figure').isHidden());
+    // A drawing traced from a picture never appears without its credit.
+    if (scene.photo?.traced && !scene.photo.open)
+        assert.equal(await page.locator('.credit').innerText(), scene.photo.credit);
+    else assert(await page.locator('.credit').isHidden());
+    assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+    assert.deepEqual(errors, []);
+    console.log(id, width, 'public view passed');
     await page.close();
 }
 
@@ -162,9 +186,12 @@ async function steady(browser, id) {
     await page.close();
 }
 
-const [browser, safari] = await Promise.all([chromium.launch(), webkit.launch()]);
+const [browser, safari] = await Promise.all([
+    chromium.launch({args:['--host-resolver-rules=MAP public.test 127.0.0.1']}), webkit.launch()]);
 try {
-    for (const id of ids) await Promise.all([...[390,1280].map(width => check(browser, id, width)), steady(safari, id)]);
+    for (const id of ids) await Promise.all([
+        ...[390,1280].flatMap(width => [check(browser, id, width), ...(preview ? [] : [open(browser, id, width)])]),
+        steady(safari, id)]);
 } finally {
     await Promise.all([browser.close(), safari.close()]);
 }

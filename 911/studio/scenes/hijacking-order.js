@@ -377,6 +377,7 @@ export default {
     ],
     photo:{
         src:'silverstein-keys-2001.jpg',
+        credit:'The last drawing is traced from a photo courtesy of Silverstein Properties.',
         label:'The keys',
         alt:'Five people stand on the World Trade Center plaza in the sun. Larry Silverstein, in a yellow shirt and tie, and a man in a dark suit hold a large ring of oversized gold keys. The columns of a tower rise behind them.',
         caption:'Photo: Silverstein Properties · Research copy<br>Larry Silverstein, second from right',

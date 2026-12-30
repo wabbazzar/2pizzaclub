@@ -378,6 +378,7 @@ export default {
     ],
     photo:{
         src:'bowman-toronto-2004.jpg',
+        credit:'The last drawing is traced from a frame of The New American Century, a documentary by Massimo Mazzucco.',
         label:'Film frame',
         alt:'A gray-haired man in glasses, a dark suit and a red tie speaks at a carved wooden lectern. Red leather chairs stand to his left under a blue banner that ends in “.org”.',
         caption:'From The New American Century · Research copy<br>Circled: the end of the inquiry’s web address',
