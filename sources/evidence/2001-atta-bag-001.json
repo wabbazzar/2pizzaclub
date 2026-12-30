@@ -7,7 +7,7 @@
         "september-11",
         "fbi"
     ],
-    "claim": "On the morning of September 11, 2001, Mohamed Atta and a companion took an early flight from Portland International Jetport in Maine to Boston Logan International Airport. Because the Portland-to-Boston connection was delayed, two checked bags Atta had originated at Portland did not make the transfer onto American Airlines Flight 11. Recovered at Logan after the attacks, the bags contained airline uniforms, flight manuals, a copy of Atta's last will and testament, and a handwritten three-page document in Arabic — later titled by U.S. authorities 'The Last Night' — containing spiritual and operational instructions applicable to (but not specific to) a martyrdom mission. One bag also contained materials FBI investigators have publicly described as 'the Rosetta stone' of the September 11 investigation: the hijackers' names, their respective flight assignments, and their al-Qaeda connections.",
+    "claim": "Mohamed Atta and Abdul Aziz al Omari flew from Portland, Maine, to Boston on the morning of September 11, 2001, and the two bags checked in Atta’s name in Portland never made it onto American Airlines Flight 11. FBI Director Robert Mueller told Congress in 2002 that they held a three-page letter in Arabic with instructions on how to prepare for a mission, and that copies turned up at the Flight 93 crash site and in a hijacker’s car at Dulles Airport. The 9/11 Commission’s staff said in June 2004 that the bags also held Omari’s passport, a videotape for a Boeing 757 flight simulator, a folding knife and pepper spray. The Commission’s final report doesn’t say the bags missed the flight. In 2006 a retired FBI agent told Newsday that papers in the bags identified all 19 hijackers. The official descriptions cited here don’t mention that.",
     "sources": [
         {
             "label": "Wikipedia — “Mohamed Atta”",
@@ -41,8 +41,54 @@
             "label": "Instagram reel DSvKzhhFCTr — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DSvKzhhFCTr/"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 451, note 1 — the trip to Portland.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Notes.htm",
+            "quote": "No physical, documentary, or analytical evidence provides a convincing explanation of why Atta and Omari drove to Portland, Maine, from Boston on the morning of September 10",
+            "clip": "clips/2001-atta-bag-001-06.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 1 — the checked bags.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+            "quote": "This did not hinder Atta's plans.",
+            "clip": "clips/2001-atta-bag-001-07.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "9/11 Commission, Staff Statement No. 16, “Outline of the 9/11 Plot” (June 16, 2004), page 11 — the luggage.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/staff_statements/staff_statement_16.pdf#page=11",
+            "quote": "In fact, the luggage they checked in Portland failed to make it onto the plane."
+        },
+        {
+            "label": "Statement of FBI Director Robert S. Mueller, House and Senate Intelligence Committees (September 26, 2002) — the letter.",
+            "type": "primary",
+            "url": "https://irp.fas.org/congress/2002_hr/092602mueller.html",
+            "quote": "instructions on how to prepare for a mission applicable, but not specific, to the September 11 operation.",
+            "clip": "clips/2001-atta-bag-001-09.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Statement of FBI Director Robert S. Mueller, House and Senate Intelligence Committees (September 26, 2002) — the copies.",
+            "type": "primary",
+            "url": "https://irp.fas.org/congress/2002_hr/092602mueller.html",
+            "quote": "Copies of this letter were also recovered at the crash site of Flight 93 and in the car registered to Nawaf al-Hazmi",
+            "clip": "clips/2001-atta-bag-001-10.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Newsday, April 17, 2006, republished by Aviation Pros — a retired agent on the papers.",
+            "type": "secondary",
+            "url": "https://www.aviationpros.com/home/news/10400889/luggage-that-didnt-get-put-on-sept-11-jet-provided-lead-to-terrorists",
+            "quote": "the Rosetta stone of the investigation",
+            "clip": "clips/2001-atta-bag-001-11.png",
+            "clip_status": "ok-exact"
         }
     ],
     "status": "verified",
-    "notes": "The bag and its contents are matters of established FBI and 9/11 Commission record. The reel raises the convenience question — that a single piece of luggage, missed by the flight transfer, contained the documentary roadmap to the entire operation including hijacker identities — and frames it alongside the Suqami passport recovery (2001-suqami-passport-001). Both items are independently documented; the inference that their combined recovery is too convenient to be coincidence is the contested editorial proposition. The Atta Portland trip itself remains the subject of the ic911.org Consensus Panel's Point H-1 discussion. [meta tags removed from themes array, kept here for record state: contested]"
+    "notes": "The bag and its contents are matters of established FBI and 9/11 Commission record. The reel raises the convenience question — that a single piece of luggage, missed by the flight transfer, contained the documentary roadmap to the entire operation including hijacker identities — and frames it alongside the Suqami passport recovery (2001-suqami-passport-001). Both items are independently documented; the inference that their combined recovery is too convenient to be coincidence is the contested editorial proposition. The Atta Portland trip itself remains the subject of the ic911.org Consensus Panel's Point H-1 discussion. [meta tags removed from themes array, kept here for record state: contested] Corrected 2026-12-30: the “airline uniforms”, “flight manuals” and will came from secondary accounts, and no official source for them was found. The “Rosetta stone” line is one retired agent, Warren Flagg, repeating what a younger agent told him."
 }

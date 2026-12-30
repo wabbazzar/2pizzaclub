@@ -7,7 +7,7 @@
         "intelligence",
         "september-11"
     ],
-    "claim": "Able Danger was a classified U.S. military intelligence-data-mining program run by U.S. Special Operations Command from approximately 1999 to 2001. Lt. Col. Anthony Shaffer and Navy Captain Scott Phillpott publicly stated that the program had identified Mohamed Atta and three other future 9/11 hijackers as a possible al-Qaeda cell on U.S. soil before the September 11 attacks. The 9/11 Commission did not include this identification in its final report; subsequent Senate hearings and a DOD Inspector General review reached mixed conclusions, with disputed access to underlying records.",
+    "claim": "Able Danger was a classified U.S. military program that mined data to map al Qaeda in 1999 and 2000. On July 12, 2004, ten days before the 9/11 Commission released its report, a Navy officer who had worked on it told Commission staff that it had tied Mohamed Atta to an al Qaeda cell in Brooklyn before the attacks. The staff decided his account wasn’t reliable enough to change the report, and the report mentions neither the program nor the interview. In September 2005 the Defense Department ordered five witnesses not to testify about it to the Senate. In 2006 the department’s inspector general concluded that the team had not identified Atta, and the officer said he was convinced Atta was not on the chart he had seen.",
     "sources": [
         {
             "label": "Wikipedia — “Able Danger”",
@@ -21,8 +21,44 @@
             "label": "news to trust, Instagram reel DYHf6vexwiv (May 9, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DYHf6vexwiv/"
+        },
+        {
+            "label": "Thomas H. Kean and Lee H. Hamilton, statement on Able Danger (August 12, 2005), page 3 — ten days before the report, archived copy.",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20050819153451/http://www.9-11pdp.org/press/2005-08-12_pr.pdf",
+            "quote": "On July 12, 2004, as the drafting and editing process for the Report was coming to an end"
+        },
+        {
+            "label": "Thomas H. Kean and Lee H. Hamilton, statement on Able Danger (August 12, 2005), page 4 — the decision, archived copy.",
+            "type": "primary",
+            "url": "https://web.archive.org/web/20050819153451/http://www.9-11pdp.org/press/2005-08-12_pr.pdf",
+            "quote": "the Commission staff concluded that the officer's account was not sufficiently reliable to warrant revision of the report or further investigation."
+        },
+        {
+            "label": "9/11 Commission staff memorandum, interview with Commander Scott Phillpott (July 13, 2004), National Archives.",
+            "type": "primary",
+            "url": "https://catalog.archives.gov/medialz/legislative/rg-148/2524787/t-0148-911MFR-00934.pdf",
+            "quote": "included material from Februar-April 2000 showing Mohamed Atta to be a member of an al Qaeda cell located in Brooklyn."
+        },
+        {
+            "label": "Senate Judiciary Committee, hearing on Able Danger (September 21, 2005), page 1 — Chairman Arlen Specter.",
+            "type": "primary",
+            "url": "https://www.govinfo.gov/content/pkg/CHRG-109shrg25409/pdf/CHRG-109shrg25409.pdf#page=5",
+            "quote": "I was surprised to find that the Department of Defense has ordered five key witnesses not to testify"
+        },
+        {
+            "label": "Defense Department inspector general, report on Able Danger (September 18, 2006), page 17 — the officer’s last interview.",
+            "type": "primary",
+            "url": "https://media.defense.gov/2018/Aug/16/2001954974/-1/-1/1/R_H05L97905217-PWH.PDF#page=21",
+            "quote": "I'm convinced that Atta was not on that chart, the chart we had."
+        },
+        {
+            "label": "Defense Department inspector general, report on Able Danger (September 18, 2006), page 3 — the finding.",
+            "type": "primary",
+            "url": "https://media.defense.gov/2018/Aug/16/2001954974/-1/-1/1/R_H05L97905217-PWH.PDF#page=7",
+            "quote": "Able Danger team members did not identify Mohammed Atta or any other 9/11 hijacker."
         }
     ],
-    "status": "primary-link-pending",
-    "notes": "Wikipedia URL not yet directly fetched for verbatim. The reel cites Able Danger as one of the elements omitted from the 9/11 Commission Report; this record captures the disputed-but-documented existence of the program and the public testimony of its officers. The DOD IG review's findings and the Senate hearing transcripts are the primary records that should be linked in a verification pass."
+    "status": "verified",
+    "notes": "Wikipedia URL not yet directly fetched for verbatim. The reel cites Able Danger as one of the elements omitted from the 9/11 Commission Report; this record captures the disputed-but-documented existence of the program and the public testimony of its officers. The DOD IG review's findings and the Senate hearing transcripts are the primary records that should be linked in a verification pass. Verified 2026-12-30 against the Commission’s own memo, the Kean–Hamilton statement, the Senate hearing and the inspector general’s report. No chart was ever produced. Don’t write that Lt. Col. Anthony Shaffer told Commission staff about Atta: their 2003 memo has no mention of him and four others at the meeting denied it under oath."
 }

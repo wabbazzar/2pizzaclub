@@ -6,7 +6,7 @@
     "themes": [
         "september-11"
     ],
-    "claim": "In late 2001, the Fire Department of New York compiled 12,000+ pages of oral histories from 503 firefighters, paramedics, and EMTs who responded on September 11, 2001. The city initially withheld the records; following a Freedom-of-Information lawsuit by The New York Times that was upheld by New York's highest court, the FDNY released the histories on August 12, 2005, alongside 15 hours of radio dispatch transmissions. In a subsequent peer-reviewed analysis by Graeme MacQueen (McMaster University, retired), 118 of the 503 interviewed FDNY members were identified as having described witnessing what they characterized as 'explosions' in or around the Twin Towers during the morning of September 11. The 9/11 Commission Report did not address these accounts in its final analysis.",
+    "claim": "The New York City Fire Department recorded interviews with 503 firefighters, paramedics and emergency medical technicians about September 11, 2001. The city withheld them until The New York Times won a freedom-of-information lawsuit, and released more than 12,000 pages on August 12, 2005, along with about 15 hours of radio traffic. Graeme MacQueen, a retired McMaster University professor, read them all and counted 118 people who described what they took to be explosions at the Twin Towers. He wrote that many later came to believe they had been mistaken. The 9/11 Commission’s staff reviewed 500 of the interviews for its account of the evacuation orders. Its report says many firefighters inside the North Tower thought a bomb had gone off when the South Tower fell, and it doesn’t discuss the other accounts.",
     "sources": [
         {
             "label": "Internet Archive — “FDNY 9/11 Oral Histories” (complete document collection mirror)",
@@ -35,8 +35,46 @@
             "label": "Instagram reel DTbiF6ZjudH — surfacing source (a compilation of first-responder testimony excerpts)",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DTbiF6ZjudH/"
+        },
+        {
+            "label": "Graeme MacQueen, “118 Witnesses,” Journal of 9/11 Studies 2 (August 2006), page 53 — the count.",
+            "type": "secondary",
+            "url": "http://www.journalof911studies.com/articles/Article_5_118Witnesses_WorldTradeCenter.pdf#page=9",
+            "quote": "We have 118 witnesses out of a pool of 503."
+        },
+        {
+            "label": "City of New York, interview with Firefighter Richard Banaciski (December 6, 2001), page 3.",
+            "type": "primary",
+            "url": "https://archive.org/download/FDNY_9_11_Oral_Histories/9110253%20-%20Banaciski%2C%20Richard.pdf",
+            "quote": "It seemed like on television they blow up these buildings. It seemed like it was going all the way around like a belt, all these explosions."
+        },
+        {
+            "label": "City of New York, interview with Chief Frank Cruthers (October 31, 2001), page 4.",
+            "type": "primary",
+            "url": "https://archive.org/download/FDNY_9_11_Oral_Histories/9110179%20-%20Cruthers%2C%20Frank.pdf",
+            "quote": "there was what appeared to be at first an explosion. It appeared at the very top, simultaneously from all four sides, materials shot out horizontally."
+        },
+        {
+            "label": "City of New York, interview with Firefighter Kenneth Rogers (December 10, 2001), pages 3–4.",
+            "type": "primary",
+            "url": "https://archive.org/download/FDNY_9_11_Oral_Histories/9110290%20-%20Rogers%2C%20Kenneth.pdf",
+            "quote": "I figured it was a bomb, because it looked like a synchronized deliberate kind of thing."
+        },
+        {
+            "label": "City of New York, interview with Chief Albert Turi (October 23, 2001), page 14.",
+            "type": "primary",
+            "url": "https://archive.org/download/FDNY_9_11_Oral_Histories/9110142%20-%20Turi%2C%20Albert.pdf",
+            "quote": "I later realized that the building had started to collapse already and this was the air being compressed"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 306 — what firefighters inside thought.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Ch9.htm",
+            "quote": "many surmised that a bomb had exploded",
+            "clip": "clips/2005-fdny-oral-histories-001-10.png",
+            "clip_status": "ok-exact"
         }
     ],
     "status": "verified",
-    "notes": "What is documented: the existence of the 503-interview record, its court-ordered release in August 2005, and that 118 of those interviews include first-responder descriptions of 'explosions.' The 9/11 Commission Report's omission of these specific witness accounts is a factual property of that report's text and is the substance of MacQueen's critique. Whether the explosions heard and described amount to evidence of pre-placed explosives, or are explained by collapsing infrastructure / falling debris / failing electrical systems / pressure waves, is the disputed interpretive question NIST and AE911Truth approach from opposite premises."
+    "notes": "What is documented: the existence of the 503-interview record, its court-ordered release in August 2005, and that 118 of those interviews include first-responder descriptions of 'explosions.' The 9/11 Commission Report's omission of these specific witness accounts is a factual property of that report's text and is the substance of MacQueen's critique. Whether the explosions heard and described amount to evidence of pre-placed explosives, or are explained by collapsing infrastructure / falling debris / failing electrical systems / pressure waves, is the disputed interpretive question NIST and AE911Truth approach from opposite premises. Corrected 2026-12-30: the count is MacQueen’s own, published in the Journal of 9/11 Studies, and is described that way. He notes that many of the people he counted later decided they had been mistaken."
 }

@@ -6,7 +6,7 @@
     "themes": [
         "september-11"
     ],
-    "claim": "Barry Jennings, then Deputy Director of the Emergency Services Department for the NYC Housing Authority, was in the Mayor's Office of Emergency Management command center on the 23rd floor of WTC 7 with NYC Corporation Counsel Michael Hess on the morning of September 11, 2001. In recorded interviews Jennings stated that after attempting to descend, he heard 'all kinds of explosions' and reached the WTC 7 lobby to find it 'in total ruins' — before either of the Twin Towers had collapsed. Both Jennings and Hess were trapped on an upper floor and were eventually rescued by firefighters; WTC 7 itself collapsed at 5:20 p.m. that day.",
+    "claim": "Barry Jennings, an emergency official with the New York City Housing Authority, went up to the city’s emergency command center on the 23rd floor of 7 World Trade Center on the morning of September 11, 2001, with the city’s top lawyer, Michael Hess, and found it empty. On live television that day he said that on the way down a “big explosion” blew them back into the 8th floor, where they were stuck until firefighters got them out. In an interview released in 2008 he said it happened while both of the Twin Towers were still standing. The National Institute of Standards and Technology (NIST) says the two men had reached the 6th floor when the North Tower collapsed. Hess told the BBC in 2008 that he hadn’t heard an explosion.",
     "sources": [
         {
             "label": "BBC2, “The Conspiracy Files: 9/11 — The Third Tower” (2008) — broadcast Jennings interview footage",
@@ -30,8 +30,42 @@
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "WABC-TV, live from New York, September 11, 2001 — archived recording, at 0:57.",
+            "type": "primary",
+            "url": "https://archive.org/details/youtube-Qp6QszNTNaM?start=57",
+            "quote": "Big explosion! Blew us back into the 8th floor."
+        },
+        {
+            "label": "Barry Jennings, interview released in 2008, part 2 — archived recording, at 5:08.",
+            "type": "primary",
+            "url": "https://archive.org/details/youtube-kxUj6UgPODo?start=308",
+            "quote": "That's what forced us back to the 8th floor. Both buildings were still standing."
+        },
+        {
+            "label": "NIST NCSTAR 1-9 (November 2008), page 298 — two city employees on the stairs.",
+            "type": "primary",
+            "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NCSTAR/ncstar1-9.pdf#page=342",
+            "quote": "When they got to the 6th floor, WTC 1 collapsed, the lights went out in the staircase"
+        },
+        {
+            "label": "NIST, Questions and Answers about the WTC 7 investigation — question 36.",
+            "type": "primary",
+            "url": "https://www.nist.gov/world-trade-center-investigation/study-faqs/wtc-7-investigation",
+            "quote": "An emergency responder caught in WTC 7 between the 6th and 8th floors said he heard two loud booms.",
+            "clip": "clips/2001-jennings-001-07.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Mike Rudin, BBC The Editors, “Caught up in a conspiracy theory” (October 2008) — the second man.",
+            "type": "secondary",
+            "url": "https://www.bbc.co.uk/blogs/theeditors/2008/10/caught_up_in_a_conspiracy_theo.html",
+            "quote": "Hess says all the lights went out and he felt the building shake like an earthquake and he adds that he did not hear explosions.",
+            "clip": "clips/2001-jennings-001-08.png",
+            "clip_status": "ok-exact"
         }
     ],
-    "status": "primary-link-pending",
-    "notes": "Jennings's lobby-explosion account is a recorded public statement, documented on video. NIST's investigation interpreted his account as describing an explosion-like impact caused by the North Tower collapse and falling debris on WTC 7. The recorded testimony itself (what Jennings said) is uncontested; the *interpretation* (what caused the lobby damage) is contested. AE911Truth source is partisan; Internet Archive collection holds the underlying clips. URLs not yet directly fetched."
+    "status": "verified",
+    "notes": "Jennings's lobby-explosion account is a recorded public statement, documented on video. NIST's investigation interpreted his account as describing an explosion-like impact caused by the North Tower collapse and falling debris on WTC 7. The recorded testimony itself (what Jennings said) is uncontested; the *interpretation* (what caused the lobby damage) is contested. AE911Truth source is partisan; Internet Archive collection holds the underlying clips. URLs not yet directly fetched. Corrected 2026-12-30: an earlier version said Jennings found the lobby in ruins before either tower fell. In the interview he reaches the lobby only when firefighters bring him down, after both towers had fallen. Only the stairwell explosion comes first. The words were checked against both recordings."
 }

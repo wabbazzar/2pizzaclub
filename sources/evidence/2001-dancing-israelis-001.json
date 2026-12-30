@@ -9,7 +9,7 @@
         "mossad",
         "fbi"
     ],
-    "claim": "Five Israeli nationals working for Urban Moving Systems Inc. — Sivan Kurzberg, Paul Kurzberg, Omer Marmari, Yaron Shmuel, and Oded Ellner — were detained by New Jersey police on September 11, 2001 after being observed in a Weehawken parking lot photographing and apparently celebrating while WTC 1 burned. A search of their van turned up approximately $4,700 in cash, multiple foreign passports, and a box cutter. They were held for over two months before being deported to Israel on immigration violations. Urban Moving Systems' owner, Dominik Suter, fled to Israel before further FBI questioning. The five later appeared on Israeli television and Oded Ellner stated their purpose 'was to document the event.'",
+    "claim": "Five Israeli men who worked for a New Jersey moving company, Urban Moving Systems, were pulled over and detained on the afternoon of September 11, 2001. A neighbor had seen three of them on top of a van in a Union City parking lot, photographing the burning tower, and told the FBI they “smiled, hugged one another, and gave ‘high fives.’” ABC News reported that police found $4,700 in cash, foreign passports and a box cutter. FBI headquarters wrote on September 24 that none of the men had any prior knowledge of the attacks. In October the FBI’s New York office said a gas station tape might place one of their vans near the spot before the first crash. The closing memo in 2003 used a news helicopter in the men’s own photographs to place them there after it. They were held for about ten weeks on immigration violations and sent back to Israel in November. The owner left for Israel before the FBI could question him again.",
     "sources": [
         {
             "label": "ABC News 20/20 — “Were Israelis Detained on Sept. 11 Spies?” (Jun 21, 2002)",
@@ -33,8 +33,40 @@
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "ABC News 20/20, “Were Israelis Detained on Sept. 11 Spies?” (June 21, 2002) — the neighbor.",
+            "type": "secondary",
+            "url": "https://abcnews.com/2020/story?id=123885&page=1",
+            "quote": "They didn't look shocked to me.",
+            "clip": "clips/2001-dancing-israelis-001-04.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "ABC News 20/20, “Were Israelis Detained on Sept. 11 Spies?” (June 21, 2002) — the deportation.",
+            "type": "secondary",
+            "url": "https://abcnews.com/2020/story?id=123885&page=1",
+            "quote": "after 71 days, the five Israelis were taken out of jail, put on a plane, and deported back home."
+        },
+        {
+            "label": "FBI Newark, closing memorandum (July 10, 2003), page 5, released file section 6 — what the neighbor saw.",
+            "type": "primary",
+            "url": "https://archive.org/details/DancingIsraelisFBIReport",
+            "quote": "All of the males appeared to be jovial in that they smiled, hugged one another, and gave \"high fives.\""
+        },
+        {
+            "label": "FBI headquarters letter (September 24, 2001), released file section 5 — no prior knowledge.",
+            "type": "primary",
+            "url": "https://archive.org/details/DancingIsraelisFBIReport",
+            "quote": "none of the Israelis had any information or prior knowledge regarding the bombing of the World Trade Centers."
+        },
+        {
+            "label": "FBI New York (October 17, 2001), serial 325 — the gas station tape.",
+            "type": "primary",
+            "url": "https://www.israellobby.org/UrbanMoving/1169683-001%20---%20303A-NY-C237934-Serial%20325%20---%20Section%201%20(1037758).pdf",
+            "quote": "could support a witness testimony that places one or more of the individuals at a viewing position in place before the first World Trade Tower was hit"
         }
     ],
-    "status": "primary-link-pending",
-    "notes": "Underlying events (arrest, $4,700 cash, deportation, Suter fleeing, Israeli-TV statement) are well-documented across mainstream and partisan sources. ABC 20/20 (2002) is the most-cited mainstream primary news source. The Ha'aretz article URL pending. The conspiratorial framing — that the men had foreknowledge or were intelligence assets — is contested; the underlying arrest and statements are documented. [meta tags removed from themes array, kept here for record state: contested]"
+    "status": "verified",
+    "notes": "Underlying events (arrest, $4,700 cash, deportation, Suter fleeing, Israeli-TV statement) are well-documented across mainstream and partisan sources. ABC 20/20 (2002) is the most-cited mainstream primary news source. The Ha'aretz article URL pending. The conspiratorial framing — that the men had foreknowledge or were intelligence assets — is contested; the underlying arrest and statements are documented. [meta tags removed from themes array, kept here for record state: contested] Corrected 2026-12-30: the parking lot was in Union City, and the company’s office was in Weehawken. The box cutter is in ABC’s account and isn’t in the FBI’s property list. The five men’s names were taken out of the claim because the FBI cleared them."
 }

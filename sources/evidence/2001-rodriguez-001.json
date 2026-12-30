@@ -25,6 +25,30 @@
             "label": "@paulotik0tok (Paul Dixon), Instagram reel DR7WsCwjfGy (Dec 6, 2025) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DR7WsCwjfGy/"
+        },
+        {
+            "label": "James Gordon Meek, New York Daily News, June 15, 2004 — the meeting with the Commission, archived copy.",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20061221094612/http://www.nydailynews.com/front/story/203065p-175130c.html",
+            "quote": "William Rodriguez, 43, of Jersey City met with the commission for the first time last week.",
+            "clip": "clips/2001-rodriguez-001-03.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Voices Center for Resilience, “William Rodriguez’s Story” — what he says came of it.",
+            "type": "secondary",
+            "url": "https://voicescenter.org/living-memorial/911-stories/william-rodriguezs-story",
+            "quote": "I met with the 9/11 Commission behind closed doors and they essentially discounted everything I said regarding the use of explosives to bring down the north tower.",
+            "clip": "clips/2001-rodriguez-001-04.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "CNN NewsNight, September 11, 2002, transcript — his account a year later.",
+            "type": "primary",
+            "url": "https://transcripts.cnn.com/show/se/date/2002-09-11/segment/48",
+            "quote": "the ball of fire came down the duct of the elevator itself",
+            "clip": "clips/2001-rodriguez-001-05.png",
+            "clip_status": "ok-exact"
         }
     ],
     "status": "verified",

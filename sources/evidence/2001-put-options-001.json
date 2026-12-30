@@ -8,7 +8,7 @@
         "sec",
         "finance"
     ],
-    "claim": "On September 6, 2001, put-option volume for UAL, the parent company of United Airlines, exceeded call-option volume by more than 20 to 1. The 9/11 Commission reported that one U.S. investment adviser placed 95 percent of that day's UAL put volume as part of a broader airline-trading strategy. The Securities and Exchange Commission and FBI investigated the UAL and American Airlines trades and reported no evidence of illicit trading or advance knowledge of the attacks.",
+    "claim": "On September 6, 2001, five days before the attacks, one U.S. investment adviser bought 95 percent of that day’s put options on UAL, the parent company of United Airlines. A put pays off when a stock falls. The 9/11 Commission Report says the adviser had “no conceivable ties to al Qaeda” and that its strategy included buying 115,000 shares of American Airlines on September 10. The Securities and Exchange Commission (SEC) review that the report cites says that the adviser also sold short 117,000 shares of United that day. The SEC and the FBI investigated and reported no evidence that anyone traded on advance knowledge of the attacks.",
     "sources": [
         {
             "label": "National Commission on Terrorist Attacks Upon the United States (9/11 Commission) — Staff Monograph, “The Financing of the 9/11 Plot” (Appendix A)",
@@ -38,8 +38,36 @@
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 499, note 130 — the one investor.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Notes.htm",
+            "quote": "A single U.S.-based institutional investor with no conceivable ties to al Qaeda purchased 95 percent of the UAL puts on September 6",
+            "clip": "clips/2001-put-options-001-05.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 499, note 130 — how the trading looked.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Notes.htm",
+            "quote": "highly suspicious trading on its face.",
+            "clip": "clips/2001-put-options-001-06.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Securities and Exchange Commission, “Pre-September 11, 2001 Trading Review” (May 15, 2002), page 9 — the same firm on September 10.",
+            "type": "primary",
+            "url": "https://unredacted.com/wp-content/uploads/2010/04/9-11-sec-report.pdf#page=9",
+            "quote": "On September 10, it purchased 115,000 shares of AMR, believing the price reflected recently released financial information and sold short 117,000 shares of UAL."
+        },
+        {
+            "label": "9/11 Commission staff memorandum, calls with the SEC (May 11, 2004) — the numbers.",
+            "type": "primary",
+            "url": "https://catalog.archives.gov/medialz/legislative/rg-148/2524787/t-0148-911MFR-00138.pdf",
+            "quote": "As to the 87 UAL call figure for 9/6, they professed no idea of where their number came from"
         }
     ],
     "status": "verified",
-    "notes": "The record preserves both documented parts: the unusual UAL put-to-call ratio and the 9/11 Commission staff's reported SEC/FBI finding of no illicit or foreknowledge trading. Primary source is the Commission's Terrorist Financing Staff Monograph, Appendix A."
+    "notes": "The record preserves both documented parts: the unusual UAL put-to-call ratio and the 9/11 Commission staff's reported SEC/FBI finding of no illicit or foreknowledge trading. Primary source is the Commission's Terrorist Financing Staff Monograph, Appendix A. Corrected 2026-12-30: the “more than 20 to 1” ratio is out of the claim. It rests on the SEC’s 2,075 puts and 87 calls. The Commission’s own memo of May 11, 2004 says the put figure should have been 1,575 and that the SEC couldn’t reconstruct the call figure. The SEC said neither error changed its conclusion."
 }

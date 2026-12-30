@@ -6,7 +6,7 @@
     "themes": [
         "september-11"
     ],
-    "claim": "Barry Jennings died on August 19, 2008, at age 53. The only formal notification was a one-line announcement at his workplace; no public cause of death, autopsy, or death certificate has been released. Two days later, on August 21, 2008, the National Institute of Standards and Technology (NIST) released its draft report on the collapse of 7 World Trade Center (NCSTAR 1A) for public comment. The final version followed that November. A companion volume (NCSTAR 1-9) describes two unnamed city employees trapped on the 8th floor and rescued, and does not include Jennings's account of explosions.",
+    "claim": "Barry Jennings, the New York City Housing Authority official who had described an explosion inside 7 World Trade Center, died in the summer of 2008 at age 53. A spokesperson for the agency confirmed his death and gave no details. The article that reported it put the date at August 19, citing online comments. On August 21 the National Institute of Standards and Technology (NIST) released its draft report on the collapse of the building for public comment, and the final version followed that November. A companion volume (NCSTAR 1-9) describes two unnamed city employees trapped on the 8th floor and rescued, and does not include his account of an explosion.",
     "sources": [
         {
             "label": "BanderasNews — “Key Witness to WTC 7 Explosions Dead at 53”",
@@ -38,6 +38,6 @@
             "quote": "The two men went back to the 8th floor, broke out two windows, and called for help."
         }
     ],
-    "status": "primary-link-pending",
-    "notes": "Documented: date of death (Aug 19 2008), absence of public death record, proximity (2 days) to the release of NIST's WTC 7 draft report. The reel narrates Jennings's death as a murder by 'heart attack pellet' — this is fictional within the artist's confessional frame, not in any documented record. The record here documents what IS public: the timing coincidence and the absence of a death certificate. Corrected 2026-12-25: August 21, 2008 was the draft for public comment and the final report came out that November (NIST FAQ; NIST news release, Nov 25, 2008). [meta tags removed from themes array, kept here for record state: contested]"
+    "status": "verified",
+    "notes": "Documented: date of death (Aug 19 2008), absence of public death record, proximity (2 days) to the release of NIST's WTC 7 draft report. The reel narrates Jennings's death as a murder by 'heart attack pellet' — this is fictional within the artist's confessional frame, not in any documented record. The record here documents what IS public: the timing coincidence and the absence of a death certificate. Corrected 2026-12-25: August 21, 2008 was the draft for public comment and the final report came out that November (NIST FAQ; NIST news release, Nov 25, 2008). [meta tags removed from themes array, kept here for record state: contested] Corrected 2026-12-30: August 19 comes from online comments quoted by the 2008 article, and no support was found for the “one-line announcement at his workplace” in the earlier version."
 }
