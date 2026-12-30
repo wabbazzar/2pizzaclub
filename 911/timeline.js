@@ -136,7 +136,7 @@ async function read(url) {
 }
 
 async function start() {
-    const [entries, bundle] = await Promise.all([read('events.json?v=12'), read('../bundle.json?v=11')]);
+    const [entries, bundle] = await Promise.all([read('events.json?v=12'), read('../bundle.json?v=12')]);
     events = entries.map(e => {
         const citation = bundle.records[e.record + '.json'].sources[e.source];
         if (!citation || citation.type === 'reel' || citation.url !== e.url) throw Error(e.id);
