@@ -6,7 +6,7 @@
     "themes": [
         "september-11"
     ],
-    "claim": "Multiple flight instructors who worked with Hani Hanjour — the alleged pilot of American Airlines Flight 77 (which struck the Pentagon) — publicly stated that his piloting and English skills were 'well below standard.' The 9/11 Commission Report notes Hanjour was repeatedly advised to discontinue training. In February 2001, an Arizona flight school alerted the Federal Aviation Administration that Hanjour's skills did not match the commercial pilot certificate he already held. In August 2001, instructors at Freeway Airport in Maryland refused to rent him a Cessna after three test flights.",
+    "claim": "The 9/11 Commission names Hani Hanjour as the pilot of American Airlines Flight 77, which made a 330-degree turn and hit the Pentagon at about 530 miles an hour. In early 2001 a simulator instructor in Arizona found his work “well below standard and discouraged him from continuing,” the Commission’s report says. An instructor in New Jersey turned down a second flight with him because of “poor piloting skills.” A note at the back of the report says he passed “a challenging certification flight” in Maryland, landing at a small airport with “a difficult approach.” In February 2001 an Arizona flight school alerted the Federal Aviation Administration that Hanjour’s skills did not match the commercial pilot certificate he already held. In August 2001 Freeway Airport in Maryland declined to rent him a Cessna after three flights with its instructors. “His flying skills were so poor overall,” its chief flight instructor told The Gazette, a Maryland newspaper, that September. He told Newsday that Hanjour “could have pointed that plane at a building and hit it.”",
     "sources": [
         {
             "label": "9/11 Commission, “Final Report of the National Commission on Terrorist Attacks Upon the United States” (2004) — Hanjour passages, esp. pp. 225–226 and notes",
@@ -35,8 +35,72 @@
             "label": "Haley Press / @strategichaley, Instagram reel DVOtv6QCTFf (Feb 26, 2026) — surfacing source",
             "type": "reel",
             "url": "https://www.instagram.com/reel/DVOtv6QCTFf/"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 10 — Flight 77 hits the Pentagon.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+            "quote": "At 9:37:46, American Airlines Flight 77 crashed into the Pentagon, traveling at approximately 530 miles per hour.",
+            "clip": "clips/2001-hanjour-001-05.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 9 — the last turn.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Ch1.htm",
+            "quote": "At the end of the turn, it was descending through 2,200 feet, pointed toward the Pentagon and downtown Washington. The hijacker pilot then advanced the throttles to maximum power and dove toward the Pentagon.",
+            "clip": "clips/2001-hanjour-001-06.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 226 — a simulator instructor in Arizona.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Ch7.htm",
+            "quote": "An instructor there found his work well below standard and discouraged him from continuing.",
+            "clip": "clips/2001-hanjour-001-07.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 242 — an instructor in New Jersey.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Ch7.htm",
+            "quote": "his instructor declined a second request because of what he considered Hanjour's poor piloting skills.",
+            "clip": "clips/2001-hanjour-001-08.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 531, note 170 — a certification flight in Maryland.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Notes.htm",
+            "quote": "landing at a small airport with a difficult approach.",
+            "clip": "clips/2001-hanjour-001-09.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The 9/11 Commission Report (2004), page 531, note 170 — what that instructor thought.",
+            "type": "primary",
+            "url": "https://www.9-11commission.gov/report/911Report_Notes.htm",
+            "quote": "The instructor thought Hanjour may have had training from a military pilot because he used a terrain recognition system for navigation.",
+            "clip": "clips/2001-hanjour-001-10.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "The Gazette (Maryland), Joel Furfari, “Freeway Airport thrust into spotlight amid terrorist investigation” (September 21, 2001) — chief flight instructor Marcel Bernard.",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20030908034933/http://www.gazette.net:80/200138/greenbelt/news/72196-1.html",
+            "quote": "His flying skills were so poor overall that [instructors] declined to rent a plane to him without future training,",
+            "clip": "clips/2001-hanjour-001-11.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Newsday (September 23, 2001) — Marcel Bernard on hitting a building.",
+            "type": "secondary",
+            "url": "https://web.archive.org/web/20041208221914/http://www.newsday.com:80/ny-usflight232380680sep23.story",
+            "quote": "There's no doubt in my mind that once that [hijacked jet] got going, he could have pointed that plane at a building and hit it,",
+            "clip": "clips/2001-hanjour-001-12.png",
+            "clip_status": "ok-exact"
         }
     ],
     "status": "primary-link-pending",
-    "notes": "The flight-instructor concerns are documented in the 9/11 Commission Report and contemporaneous NYT coverage. URLs for the 9/11 Commission Report and the NYT piece are stable but not yet fetched and verbatim-confirmed in this pass. The reel uses this fact (instructor concerns about Hanjour's piloting) to advance the 'remote-controlled planes' conspiracy frame; the underlying instructor reports are documented, but they do not corroborate the remote-control claim. [meta tags removed from themes array, kept here for record state: contested]"
+    "notes": "The flight-instructor concerns are documented in the 9/11 Commission Report and contemporaneous NYT coverage. The NYT piece has not been read. The reel uses this fact (instructor concerns about Hanjour's piloting) to advance the 'remote-controlled planes' conspiracy frame; the underlying instructor reports are documented, but they do not corroborate the remote-control claim. [meta tags removed from themes array, kept here for record state: contested] The Commission passages were read and matched on December 29, 2026. “Well below standard” is the report’s wording about one simulator instructor in Mesa, Arizona; the claim had credited it to several instructors speaking in public. The Freeway Airport passages come from the Internet Archive’s copies of The Gazette (September 21, 2001) and Newsday (September 23, 2001), read the same day. Both count three flights with instructors."
 }
