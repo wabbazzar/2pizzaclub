@@ -70,8 +70,8 @@ The four checks in `CLAUDE.md` §"Timeline quality bar" are a gate, not a style
 suggestion: (1) no source-video reference — grep new claims for
 `reel|the post|the video|@\w` before committing; (2) chapter header matches its
 cards, no empty anchors; (3) acronyms glossed on first reader-facing use, no raw
-database ids in prose; (4) flat voice, no "we", no rhetorical kickers, official
-accounts attributed never adopted. The `tools/hooks/quality-guard.mjs`
+database ids in prose; (4) the point is stated, in the owner's voice, with no
+rhetorical kickers, and official accounts are attributed, never adopted. The `tools/hooks/quality-guard.mjs`
 PostToolUse hook enforces brand fonts/palette + the no-reel-reference rule at
 edit time (exit 2 = violation) — a hook block is a failed gate, fix the content
 not the hook.

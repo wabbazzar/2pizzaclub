@@ -281,4 +281,4 @@ A reusable **final-slide "signature"**: the Saturn-pizza mark, tagged a differen
 - No `2pizzaclub.com` in repo paths. The domain is the custom-domain attachment via CNAME.
 - Commits carry **no Claude attribution** — no `Co-Authored-By`, no `🤖 Generated with Claude Code`.
 - Stage only your own paths; never `git add -A`. Drafts directory is workspace, not for commits unless asked.
-- Editorial voice is **direct, flat, no "we", no flamboyance** for the site at large; covers can borrow editorial spunk only within the user's approval.
+- Editorial voice is the owner's, and it takes our side ("Whose side we're on" and "Editorial voice" in CLAUDE.md).

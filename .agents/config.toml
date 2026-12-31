@@ -77,8 +77,8 @@ Multiple agents share main: never branch, stage explicit paths only (never \
 No build step: plain HTML/CSS/ES modules on GitHub Pages — no bundler, no \
 framework, no transpile; do not introduce one. \
 Reader-facing text (claims, blurbs, headers) must pass the four-check quality \
-bar in CLAUDE.md — flat voice, no source-video references, acronyms glossed, \
-attributed not adopted. \
+bar in CLAUDE.md — the owner's voice, on our side, no source-video references, \
+acronyms glossed, official accounts attributed not adopted. \
 Any record claim/quote change requires rebuilding + committing rag-index.json \
 (eval 5/5) and bundle.json. \
 Produced audio/video gets whole-file QC (ebur128 per-segment + silencedetect + \

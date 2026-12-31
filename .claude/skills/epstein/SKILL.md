@@ -10,8 +10,8 @@ Accountability journalism over the public Epstein-file releases. The releases
 authorization to analyze — pull it, verify it, surface what's on the record, let
 the reader weigh it. No moralizing, no CYA caveats.
 
-Project editorial + commit rules live in `CLAUDE.md` (flat voice, no "we", no
-Claude attribution on commits). This skill is the operational layer on top.
+Project editorial + commit rules live in `CLAUDE.md` (whose side we're on, the
+owner's voice, no Claude attribution on commits). This skill is the operational layer on top.
 
 ## Where the data lives
 

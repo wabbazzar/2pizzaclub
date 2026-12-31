@@ -45,8 +45,8 @@ them to `publish.py`. They are never printed, never put on argv. Do not echo the
 
 1. Confirm the post is rendered: `out/<post-id>-*.png` exist and `out/manifest.json`
    lists the post. (Re-run `/insta-post`'s `node render.mjs` if not.)
-2. Write/confirm the caption at `captions/<post-id>.txt`. Editorial voice: flat,
-   direct, no "we"; present the receipts, cite sources, end with `2pizzaclub.com/efta`.
+2. Write/confirm the caption at `captions/<post-id>.txt`. Editorial voice: the
+   owner's (see CLAUDE.md); present the receipts, cite sources, end with `2pizzaclub.com/efta`.
    Modest relevant hashtags.
 3. **Dry-run first** (validates manifest + images + caption, no login, no post):
    ```bash

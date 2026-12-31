@@ -53,15 +53,15 @@ the cover card while the audio is tamer; that's a Group-C tell.)
 Every distinct claim → exactly one group. Count with a **strict hand**; the
 gallery cinema sorts by `a/(a+b+c)`, so `a` must be hard to earn.
 
-- **A (verifiable)** — independently verified **true**, backed by a
-  `status:"verified"` evidence record, AND not the reel's disputed framing. A
-  record that merely documents someone *said* X, or one still `draft` /
-  `primary-link-pending` / `contested-*`, is **not** A.
-- **B (disputed)** — real but contested in mainstream sources, OR any
-  conspiracy / false-flag / inside-job / foreknowledge framing, OR any claim
-  whose record is non-verified. **When torn between A and B, choose B.**
-- **C (invented)** — asserted with no primary trace. No evidence record. Lives
-  only in `implied_frame` / `notes`.
+- **A (checks out)** — the source backs the claim as the reel states it, with a
+  `status:"verified"` evidence record. One source is enough when nobody
+  disputes it, and the record says there's only one. If the reel says X
+  happened and all we can show is that somebody said so, it's B.
+- **B (disputed or unconfirmed)** — somebody disputes it and you can **name
+  them**, or you couldn't confirm it, or it's a reading of the facts (who did
+  it, why, who knew). A verified fact inside an inside-job reel is still A.
+- **C (invented)** — you searched and there's no trace. Say where you looked,
+  in `notes`. No evidence record. "I couldn't confirm it" is B.
 
 Decomposition is **factual only** — never inject moral labels
 ("antisemitic" / CYA caveats) into the split. Record the counts as
