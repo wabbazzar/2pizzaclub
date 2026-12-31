@@ -6,14 +6,14 @@ Goal: minimum-token, deterministic-where-possible, predictable artifacts.
 
 ## House style — public-facing voice
 
-**The site is consumer-facing. Every field that the gallery or main page surfaces to a reader must be written in third-person factual prose. No exceptions.**
+**The site is consumer-facing. Every field that the gallery or main page surfaces to a reader is finished copy, in the voice CLAUDE.md sets. No exceptions.**
 
 This means, anywhere a reader can see it:
 
 - No `TODO:` markers, no `// FIXME`, no "left as a follow-on pass."
 - No second-person address ("you", "if you want"). No "Per the user…" or "the user explicitly asked…".
 - No references to internal repo structure ("see meta.json `field_X`", "in sources/…", evidence-record IDs in prose).
-- No first-person ("I clipped this", "I traced…"). Editorial framing reads in the third person ("the reel claims…", "Maher concluded…", "AAP rated this false").
+- No workflow talk ("I clipped this", "I traced…"). "We" is fine for our read of the evidence. A verdict belongs to whoever gave it ("Maher concluded…", "AAP rated this false") and doesn't settle anything for us.
 - Tools, models, and capture methods may appear in dedicated metadata fields (e.g. `capture_method`, `audio_transcription_status`), but they should read as neutral archival metadata, not as a workflow log.
 
 Where to put backstage notes: inside an evidence record's `notes` field (the gallery and the main page do NOT render `notes`), or in a sidecar markdown file under `sources/captures/<id>/` not named `transcript.txt` (the gallery only renders `transcript.txt`).

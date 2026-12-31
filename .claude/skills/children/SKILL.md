@@ -41,4 +41,4 @@ Never call a scene/page **done**, **wired**, or **legible** from reading the cod
 `cd /home/wabbazzar/code/2pizzaclub && python3 -m http.server 8744` → open `http://localhost:8744/eating/` (or trigger the egg at `/`). Reachable over Tailscale at `http://wabbazzar-ice.taila666cc.ts.net:8744/`. The dev-browser caches hard — hard-refresh / bump `?v=` after edits.
 
 ## Conventions (from CLAUDE.md)
-No `2pizzaclub.com` in repo paths. Commits carry **no Claude attribution**. Flat editorial voice.
+No `2pizzaclub.com` in repo paths. Commits carry **no Claude attribution**. Whose side we're on and the owner's voice are in CLAUDE.md.

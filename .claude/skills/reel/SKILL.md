@@ -8,7 +8,7 @@ description: Ingest an Instagram reel into the 2pizzaclub timeline — capture +
 The user drops Instagram reel URLs; this turns each one into a sourced,
 A/B/C-decomposed addition to the timeline. The full mechanical procedure and
 all editorial law live in `CLAUDE.md` ("Reel ingest — the standard procedure",
-"Editorial voice", "No official story as truth", theme + site-mechanics
+"Whose side we're on", "Editorial voice", "No official story is ground truth", theme + site-mechanics
 sections) — **read those rules, don't restate them in your head wrong.** This
 skill is the operational checklist + the two output blocks that must appear
 **every** time, so ingests stay consistent across agents and sessions.

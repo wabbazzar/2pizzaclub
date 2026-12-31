@@ -173,8 +173,8 @@ When pulling spoken clips out of a longer source:
 - **House register:** Big Shot — friendly/bouncy graphics carrying grim receipts.
   Brand palette: ink `#07070b`, cream `#FFF8E7`, mustard `#FFD93D`, navy `#1B3FB5`,
   planet-red `#E63946`. Font Quicksand. Saturn brand chip + `2pizzaclub.com`.
-- **Editorial:** flat copy, reader-chooses, no source-video reference, attribute
-  contested claims as testimony (not asserted fact). See project CLAUDE.md.
+- **Editorial:** the owner's voice, on our side, no source-video reference. A claim
+  only one person makes is theirs, by name. See project CLAUDE.md.
 
 ## Final audio spec — REQUIRED before any Signal preview (user rule, 2026-06-06)
 
