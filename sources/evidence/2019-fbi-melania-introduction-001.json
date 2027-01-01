@@ -8,7 +8,7 @@
         "trump",
         "fbi"
     ],
-    "claim": "On July 12, 2019, six days after Jeffrey Epstein was arrested, a former model who’d worked as his assistant sat down in West Palm Beach, Florida with the FBI and federal prosecutors. The agents’ typed report says, “EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.” It doesn’t say how she knew, and her name is blacked out. Raw Story read the handwritten notes from the same interview and says they muddy it, because there the person who made the introduction is only “he,” and it reads like Paolo Zampolli, the modeling agent who has always said it was him. Melania Trump says Epstein had nothing to do with it and she met her husband by chance at a New York City party in 1998. The Justice Department put the typed report out on January 30, 2026. That April 9 she stood in the White House and said, “My name has never appeared in court documents, depositions, victim statements, or FBI interviews surrounding the Epstein matter.”",
+    "claim": "On July 12, 2019, six days after Jeffrey Epstein was arrested, a former model who’d worked as his assistant sat down in West Palm Beach, Florida with the FBI and federal prosecutors, and two documents came out of it that don’t agree. The agents’ typed report says, “EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.” The handwritten notes from the same interview say, “he introduced Melania Trump to Pres.,” and the “he” is Paolo Zampolli, the modeling agent who has always said he introduced them. The line above has that same man “trying to buy Elite Models w/ JE,” JE being Epstein, and the name of Zampolli’s agency, ID Models, is written in the margin right next to it. Raw Story asked the FBI why the two don’t match and the FBI sent them to the Justice Department, which never answered. Melania Trump says she met her husband by chance at a New York City party in 1998. On April 9, 2026 she stood in the White House and said, “My name has never appeared in court documents, depositions, victim statements, or FBI interviews surrounding the Epstein matter.” It’s in the typed report and it’s in the notes.",
     "sources": [
         {
             "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00090776 (in the file EFTA00090773) — FBI interview report (form FD-302), case 31E-NY-3027571, interview of July 12, 2019, page 2 of 11. The report misspells Zampolli.",
@@ -16,6 +16,14 @@
             "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00090773.pdf",
             "quote": "ZEMPOLI was trying to buy Elite Models with EPSTEIN. EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.",
             "clip_status": "quote-not-found"
+        },
+        {
+            "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00105201 (page 7 of the 51-page file EFTA00105195) — handwritten notes of the July 12, 2019 interview. “Zempoli” is Zampolli, “JE” is Jeffrey Epstein and “Pres.” is Donald Trump.",
+            "type": "primary",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00105195.pdf",
+            "quote": "he trying to buy Elite Models w/ JE … he introduced Melania Trump to Pres. … thinks he ambassador now",
+            "clip": "clips/2019-fbi-melania-introduction-001-01.png",
+            "clip_status": "page-image-crop"
         },
         {
             "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00159321 — a second released copy of the same report.",
@@ -29,7 +37,7 @@
             "type": "primary",
             "url": "https://www.whitehouse.gov/briefings-statements/2026/04/first-lady-melania-trump-statement/",
             "quote": "My name has never appeared in court documents, depositions, victim statements, or FBI interviews surrounding the Epstein matter.",
-            "clip": "clips/2019-fbi-melania-introduction-001-02.png",
+            "clip": "clips/2019-fbi-melania-introduction-001-03.png",
             "clip_status": "ok-exact"
         },
         {
@@ -56,5 +64,5 @@
         }
     ],
     "status": "verified",
-    "notes": "Corpus hit, read on the page image as well as in the text. The report spells Zampolli 'ZEMPOLI'. Interview date 07/12/2019, drafted 07/22/2019, entered 11/26/2019. The interview was under a proffer agreement. The witness is redacted in the release and stays unnamed here, though Raw Story names her. The handwritten notes are NOT in our corpus under any phrase tried (buy elite, ambassador now, JE introduced, introduced melania, zampoli, zempoli), so their wording rests on Raw Story; the FBI sent Raw Story to DOJ and DOJ did not answer. Finding the notes would settle what the typed sentence is based on. The House Judiciary Democrats' report also quotes Amanda Ungaro, Zampolli's former partner, saying it was Epstein; that quote traces to the Daily Beast, June 1, 2026, and was not read at the source. Who actually made the introduction is Group B. What is verified is that the report says it and that the April 9 statement says no FBI interview has her name."
+    "notes": "Corrected January 1, 2027, after the handwritten notes were found in our own corpus. The first version led with the typed sentence and leaned on Raw Story for the notes. The notes are EFTA00105195, pages 6-26 (EFTA00105200-EFTA00105220), read on the page image; OCR of the handwriting is unusable, which is why phrase searches missed them. Why 'he' is Zampolli: the passage starts 'agent Paolo Zempoli / ID Models', then 'had affair w/ agent', 'he trying to buy Elite Models w/ JE', 'he introduced Melania Trump to Pres.' with 'ID Models' in the margin beside it, 'thinks he ambassador now'. Dominica named Zampolli a UN ambassador in 2013 (Wikipedia). When the writer means Epstein the notes say 'JE', or 'he (JE)' a few lines down. So the notes don't support the typed sentence that Epstein made the introduction; they support Zampolli's account. Nobody has explained the change, so the card doesn't say how it happened. The prosecution's list of witness material (EFTA00082212, p. 10) has exhibit 3524-010, '2019.07.12 Notes', given to the Maxwell defense October 11, 2021. By page numbers it was 21 pages (EFTA_00009330-9350), the same length as these notes; the stamped copy is not with the rest of that witness's exhibits at EFTA00159238-159467. The handwriting in the next set, 3524-012 (September 10, 2019, EFTA00159344 pp. 1-19), is fully blacked out. Typed report: interview 07/12/2019, drafted 07/22/2019, entered 11/26/2019, spells Zampolli 'ZEMPOLI'. The witness is redacted in both documents and stays unnamed here, though press reports name her. The House Judiciary Democrats' report (October 26, 2026) uses the typed report to dispute Zampolli and doesn't mention the notes; it also quotes his former partner Amanda Ungaro, traced to the Daily Beast, June 1, 2026, not read at the source. Who made the introduction stays Group B. Verified: what each document says, and that her name is in both after she said no FBI interview had it."
 }
