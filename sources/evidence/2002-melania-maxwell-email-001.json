@@ -1,0 +1,53 @@
+{
+    "id": "2002-melania-maxwell-email-001",
+    "anchor": "y2019",
+    "year": 2002,
+    "era": "iv",
+    "themes": [
+        "epstein",
+        "maxwell",
+        "trump"
+    ],
+    "claim": "On October 23, 2002, Ghislaine Maxwell got an email with the subject line “HI!” It said, “Nice story about JE in NY mag. You look great on the picture.” It asked how Palm Beach was and said, “I cannot wait to go down. Give me a call when you are back in NY.” It was signed, “Love, Melania.” Maxwell wrote back, “Sweet pea - thanks for your message.” The story was New York magazine’s profile of Jeffrey Epstein, the one where Donald Trump calls him a “terrific guy.” After the Justice Department released the emails in 2026, Melania Trump said she never had a relationship with Epstein or Maxwell, and she called hers “my polite reply to her email.” In the released copies she’s the one who wrote first, and the polite reply is Maxwell’s.",
+    "sources": [
+        {
+            "label": "DOJ Epstein Files Transparency Act production, Data Set 11, Bates EFTA02332411 (production stamp EFTA_R1_01278206) — the first email, October 23, 2002, subject “HI!”",
+            "type": "primary",
+            "url": "https://www.justice.gov/epstein/files/DataSet%2011/EFTA02332411.pdf",
+            "quote": "Nice story about JE in NY mag. You look great on the picture.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00579769 — “G. Max” replying, subject “Re: HI!”, with the first email quoted underneath.",
+            "type": "primary",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00579769.pdf",
+            "quote": "Sweet pea - thanks for your message.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "The White House, Office of the First Lady — “First Lady Melania Trump’s Statement,” April 9, 2026.",
+            "type": "primary",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/04/first-lady-melania-trump-statement/",
+            "quote": "My polite reply to her email doesn’t amount to anything more than a trivial note.",
+            "clip": "clips/2002-melania-maxwell-email-001-02.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "BBC News — Bernd Debusmann Jr. on the statement and the 2002 email, April 10, 2026.",
+            "type": "secondary",
+            "url": "https://www.bbc.com/news/articles/c3ex07l1qvpo"
+        },
+        {
+            "label": "New York magazine — Landon Thomas Jr., “Jeffrey Epstein: International Moneyman of Mystery,” October 28, 2002.",
+            "type": "primary",
+            "url": "https://nymag.com/nymetro/news/people/n_7912/"
+        },
+        {
+            "label": "Ingestion record — capture DhoaV8UBe8Y.",
+            "type": "reel",
+            "url": "https://www.instagram.com/reel/DhoaV8UBe8Y/"
+        }
+    ],
+    "status": "verified",
+    "notes": "Both copies read directly. The Data Set 11 copy has the subject 'HI!' with no 'Re:', sent Wed 10/23/2002 7:40:52 PM UTC, which matches Maxwell's quoted header (03:40 PM -0400). Maxwell's 'plans changed again' suggests they had been in touch before, so an earlier message from Maxwell could exist outside the release; the card says 'in the released copies' for that reason. The address lines are redacted; the First Lady's statement treats the email as hers."
+}

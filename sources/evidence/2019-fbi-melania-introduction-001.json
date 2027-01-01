@@ -1,0 +1,60 @@
+{
+    "id": "2019-fbi-melania-introduction-001",
+    "anchor": "y2019",
+    "year": 2019,
+    "era": "iv",
+    "themes": [
+        "epstein",
+        "trump",
+        "fbi"
+    ],
+    "claim": "On July 12, 2019, six days after Jeffrey Epstein was arrested, a former model who’d worked as his assistant sat down in West Palm Beach, Florida with the FBI and federal prosecutors. The agents’ typed report says, “EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.” It doesn’t say how she knew, and her name is blacked out. Raw Story read the handwritten notes from the same interview and says they muddy it, because there the person who made the introduction is only “he,” and it reads like Paolo Zampolli, the modeling agent who has always said it was him. Melania Trump says Epstein had nothing to do with it and she met her husband by chance at a New York City party in 1998. The Justice Department put the typed report out on January 30, 2026. That April 9 she stood in the White House and said, “My name has never appeared in court documents, depositions, victim statements, or FBI interviews surrounding the Epstein matter.”",
+    "sources": [
+        {
+            "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00090776 (in the file EFTA00090773) — FBI interview report (form FD-302), case 31E-NY-3027571, interview of July 12, 2019, page 2 of 11. The report misspells Zampolli.",
+            "type": "primary",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00090773.pdf",
+            "quote": "ZEMPOLI was trying to buy Elite Models with EPSTEIN. EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00159321 — a second released copy of the same report.",
+            "type": "primary",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00159321.pdf",
+            "quote": "EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "The White House, Office of the First Lady — “First Lady Melania Trump’s Statement,” April 9, 2026.",
+            "type": "primary",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/04/first-lady-melania-trump-statement/",
+            "quote": "My name has never appeared in court documents, depositions, victim statements, or FBI interviews surrounding the Epstein matter.",
+            "clip": "clips/2019-fbi-melania-introduction-001-02.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Raw Story — Jordan Green on the typed report and the handwritten notes, May 20, 2026.",
+            "type": "secondary",
+            "url": "https://www.rawstory.com/raw-investigates/paolo-zampolli-melania/",
+            "quote": "Those notes only reference the person who made the introduction as “he.\" The notations preceding and immediately following it suggest that the “he” is Zampolli"
+        },
+        {
+            "label": "The Daily Beast — Julia Ornedo on the newly released FBI document, February 2, 2026.",
+            "type": "secondary",
+            "url": "https://www.thedailybeast.com/epstein-assistant-told-feds-he-introduced-melania-to-trump-files-reveal/",
+            "quote": "The 11-page, heavily redacted document was published in Friday’s dump of three million Epstein files and uncovered on Monday."
+        },
+        {
+            "label": "House Judiciary Committee Democrats — staff report on Trump and Epstein, October 26, 2026, pp. 12–13 (PDF).",
+            "type": "doc",
+            "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-10.hjc-dems-staff-report-epstein-and-trump.pdf"
+        },
+        {
+            "label": "Ingestion record — capture DhoaV8UBe8Y.",
+            "type": "reel",
+            "url": "https://www.instagram.com/reel/DhoaV8UBe8Y/"
+        }
+    ],
+    "status": "verified",
+    "notes": "Corpus hit, read on the page image as well as in the text. The report spells Zampolli 'ZEMPOLI'. Interview date 07/12/2019, drafted 07/22/2019, entered 11/26/2019. The interview was under a proffer agreement. The witness is redacted in the release and stays unnamed here, though Raw Story names her. The handwritten notes are NOT in our corpus under any phrase tried (buy elite, ambassador now, JE introduced, introduced melania, zampoli, zempoli), so their wording rests on Raw Story; the FBI sent Raw Story to DOJ and DOJ did not answer. Finding the notes would settle what the typed sentence is based on. The House Judiciary Democrats' report also quotes Amanda Ungaro, Zampolli's former partner, saying it was Epstein; that quote traces to the Daily Beast, June 1, 2026, and was not read at the source. Who actually made the introduction is Group B. What is verified is that the report says it and that the April 9 statement says no FBI interview has her name."
+}

@@ -1,0 +1,40 @@
+{
+    "id": "DhoaV8UBe8Y",
+    "url": "https://www.instagram.com/reel/DhoaV8UBe8Y/",
+    "platform": "instagram",
+    "captured_at": "2027-01-01",
+    "handle": "@keithedwards",
+    "author_display_name": "Keith Edwards",
+    "posted_at": "2026-12-31",
+    "engagement": {
+        "likes": 10002,
+        "comments": 538
+    },
+    "caption": "Biographer: Melania had s*x with Epstein",
+    "hashtags": [],
+    "audio_track_actual": "Keith Edwards to camera, cut with a clip of Andrew Lownie speaking at the University of Cambridge and a clip of Melania Trump’s April 9, 2026 statement.",
+    "video_overlay_text_observed": "Opening card: \"biographer: epstein was melania's lover\". Word-by-word captions throughout. 0:10–0:36: Lownie at a University of Cambridge lectern with an Alumni Festival sign behind him, credited \"leaked talk\", and a Mar-a-Lago photograph. 0:38–0:42: BBC headline \"Melania Trump threatens to sue Hunter Biden for $1bn over Epstein claim\". 0:42–0:46: The Hill, \"Publisher apologizes to Melania Trump, recalls book over Epstein claim\". 0:50: the cover of Entitled. 0:52–1:20: the cut passage, highlighted line by line. 1:28: Radar, \"My source has proved to be reliable on everything he gave me\". 1:30–1:40: Melania Trump, \"To be clear, I never had a relationship with Epstein or his accomplice, Maxwell.\"",
+    "audio_content_summary": "Edwards opens by saying Melania Trump had sex with Jeffrey Epstein and that it’s how Donald Trump met her, and credits Andrew Lownie, Prince Andrew’s biographer. Lownie tells a Cambridge audience that Epstein \"had actually been her lover before Trump\", that Trump ordered it taken out of the book, and that about 60,000 copies had already been printed. Edwards says she threatened a billion-dollar lawsuit and that HarperCollins pulled the passage, called it unverified and apologized. He reads the passage, in which Epstein tells an author in 2007 that he brought the couple together and had been with her first. He says Lownie’s source interviewed Epstein for a documentary that never came out, \"so these are Epstein’s own claims\", and ends on her denial and Lownie standing by it.",
+    "implied_frame": "The opening states the affair as fact; the rest of the video walks it back to what one biographer says an unnamed source says Epstein said. Verified and recorded: about 60,000 copies of Entitled were printed with the passage; the passage had Epstein saying he \"facilitated\" the couple’s relationship; HarperCollins UK cut it as unverified, pulled the copies and apologized; Radar reported the billion-dollar threat against the book; Lownie says his source interviewed Epstein for an unmade documentary; Lownie stands by it; she denies it. Group B: that she had a sexual relationship with Epstein (Lownie says so, from an unnamed source relaying Epstein; she says she \"never had a relationship with Epstein\", and the publisher withdrew it); that Epstein is how she met Donald Trump (a 2019 FBI interview report says he introduced them; she and the modeling agent Paolo Zampolli say otherwise); and that Donald Trump ordered the passage out (Lownie says so in the talk, but told Radar the publisher did it \"to avoid the nuisance of a lawsuit\", and the threat Radar reports was hers). Nothing in Group C. The BBC headline shown for the lawsuit is about Hunter Biden, not the book. Our own files add two things the video doesn’t have: the FBI report, which has her name in it after she said no FBI interview did, and a 2002 email in which she writes to Maxwell first. Not checked separately: the date of the Cambridge talk and the photograph he puts up.",
+    "capture_method": "Pristine original media + metadata pulled from Instagram's CDN via yt-dlp; delivery webm derived once (VP9 video copied, audio normalized to -16 LUFS / -1.5 dBTP off the source AAC — no re-recording, no in-place re-encode).",
+    "video_download_status": "Original pulled via yt-dlp (~7.2 MB); delivery ~7.6 MB webm.",
+    "audio_transcription_status": "Transcribed with openai-whisper.",
+    "evidence_records": [
+        "2019-fbi-melania-introduction-001",
+        "2016-epstein-melania-weekend-email-001",
+        "2002-melania-maxwell-email-001",
+        "2025-lownie-entitled-retraction-001"
+    ],
+    "supporting_research_links": [
+        "https://corbettreport.com/the-royal-familys-pedophile-problem/",
+        "https://www.alternet.org/melania-trump-epstein/",
+        "https://www.rawstory.com/raw-investigates/paolo-zampolli-melania/",
+        "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-document/2026-10.hjc-dems-staff-report-epstein-and-trump.pdf"
+    ],
+    "editorial_split": {
+        "a": 7,
+        "b": 3,
+        "c": 0
+    },
+    "notes": "User asked for this to be filed under Epstein. The whisper transcript spells Lownie \"Lowney\" and \"Laoni\", and \"no way\" at the end of the Cambridge clip is \"anyway\". Lownie’s full Cambridge wording is transcribed in Corbett Report episode 488 (December 3, 2025), which links a November 19, 2025 Substack post."
+}

@@ -1,0 +1,71 @@
+{
+    "id": "2025-lownie-entitled-retraction-001",
+    "anchor": "y2019",
+    "year": 2025,
+    "era": "iv",
+    "themes": [
+        "epstein",
+        "trump",
+        "journalism"
+    ],
+    "claim": "In August 2025 HarperCollins UK put out “Entitled,” Andrew Lownie’s biography of Prince Andrew, and about 60,000 copies were printed with a passage where Jeffrey Epstein tells another author in 2007 that he “facilitated” Donald and Melania Trump getting together. Radar reported that she threatened a billion-dollar lawsuit. On October 7 the publisher said it had cut passages with “unverified claims” about her, pulled the copies and apologized. She says Epstein didn’t introduce them. Lownie says it came from somebody who interviewed Epstein for a documentary that never got made, and “I wouldn’t have put it in if I didn’t think it was true.” He says the publisher took it out “just to avoid the nuisance of a lawsuit.” Less than four months after the apology, the Justice Department released a 2019 FBI interview that says Epstein introduced them.",
+    "sources": [
+        {
+            "label": "Fox News — the HarperCollins UK statement, October 7, 2025.",
+            "type": "secondary",
+            "url": "https://www.foxnews.com/media/harpercollins-uk-apologizes-melania-trump-removes-claims-about-her-from-book-following-legal-threat",
+            "quote": "Copies of the book that include those references are being permanently removed from distribution.",
+            "clip": "clips/2025-lownie-entitled-retraction-001-00.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Radar Online (via AOL) — Andrew Lownie defends the passage, December 4, 2025.",
+            "type": "secondary",
+            "url": "https://www.aol.com/articles/exclusive-author-andrew-lownie-defends-201354625.html",
+            "quote": "They took it out just to avoid the nuisance of a lawsuit, and we haven't had another word since.",
+            "clip": "clips/2025-lownie-entitled-retraction-001-01.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "AlterNet — Lownie on his source, from his interview with Tara Palmeri, December 23, 2026.",
+            "type": "secondary",
+            "url": "https://www.alternet.org/melania-trump-epstein/",
+            "quote": "The documentary never happened in the end, but I think the source is pretty reliable.",
+            "clip": "clips/2025-lownie-entitled-retraction-001-02.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "Newsweek — Khaleda Rahman on the cut passage and the 60,000 copies, October 8, 2025.",
+            "type": "secondary",
+            "url": "https://www.newsweek.com/publisher-harpercollins-uk-removes-melania-trump-claims-book-issues-apology-10844442",
+            "quote": "It included a claim that Epstein had introduced Trump to his wife, which was published in about 60,000 copies"
+        },
+        {
+            "label": "Paris Match Belgique — what the passage said, August 21, 2025 (in French).",
+            "type": "secondary",
+            "url": "https://www.parismatch.be/actualites/monde/2025/08/21/affaire-epstein-le-biographe-du-prince-andrew-supprime-un-passage-sensible-sur-melania-et-donald-trump-UBYGMMGIZJH7XDWJTWQIEGRD3Q/"
+        },
+        {
+            "label": "The White House, Office of the First Lady — “First Lady Melania Trump’s Statement,” April 9, 2026.",
+            "type": "primary",
+            "url": "https://www.whitehouse.gov/briefings-statements/2026/04/first-lady-melania-trump-statement/",
+            "quote": "Epstein did not introduce me to Donald Trump.",
+            "clip": "clips/2025-lownie-entitled-retraction-001-05.png",
+            "clip_status": "ok-exact"
+        },
+        {
+            "label": "DOJ Epstein Files Transparency Act production, Data Set 9, Bates EFTA00090776 (in the file EFTA00090773) — FBI interview report, July 12, 2019.",
+            "type": "primary",
+            "url": "https://www.justice.gov/epstein/files/DataSet%209/EFTA00090773.pdf",
+            "quote": "EPSTEIN introduced MELANIA TRUMP to DONALD TRUMP.",
+            "clip_status": "quote-not-found"
+        },
+        {
+            "label": "Ingestion record — capture DhoaV8UBe8Y.",
+            "type": "reel",
+            "url": "https://www.instagram.com/reel/DhoaV8UBe8Y/"
+        }
+    ],
+    "status": "verified",
+    "notes": "What is verified is the publication, the cut, the apology and what each side says about it. The passage also had Epstein claiming a sexual relationship with Melania Trump before she met Donald Trump (Paris Match summarizes it; the page is on screen in the capture at about 0:53-1:20), and Lownie told a Cambridge audience Epstein 'had actually been her lover before Trump' (transcript in Corbett Report episode 488). That claim rests on an unnamed person relaying Epstein. She denies any relationship and the publisher withdrew it. Kept off the card and out of the assistant's answers; original wording is in the capture meta. What would change that: the source on the record, the 2007 interview tape, or a document. The billion-dollar threat against this book is Radar's reporting alone; Fox and the BBC tie that figure to Hunter Biden and Michael Wolff. A Washington Examiner report said the passages would stay in other editions, not checked. Jan 30, 2026 release date from the Daily Beast ('Friday's dump', article dated Monday Feb 2)."
+}
